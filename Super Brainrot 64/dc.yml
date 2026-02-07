@@ -1,0 +1,1323 @@
+- id: 5349 #14E5
+  en: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Escort NₓDC010?
+    {:chardelay 33 00}Please wait a moment.
+    {:chardelay 09 00}Okay, let´s go!
+
+  uk: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Escort NₓDC010?
+    {:chardelay 33 00}Please wait a moment.
+    {:chardelay 09 00}Okay, let´s go!
+
+  fr: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Escorte NₓDC010 ?
+    {:chardelay 33 00}Veuillez patienter un instant.
+    {:chardelay 09 00}D'accord, allons-y !
+
+  gr: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Escort NₓDC010?
+    {:chardelay 33 00}Bitte warten Sie einen Moment.
+    {:chardelay 09 00}Okay, lass uns gehen!
+
+  it: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Scorta NₓDC010?
+    {:chardelay 33 00}Attendi un attimo.
+    {:chardelay 09 00}Va bene, andiamo!
+
+  sp: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Escolta NₓDC010?
+    {:chardelay 33 00}Por favor espere un momento.
+    {:chardelay 09 00}¡Está bien, vamos!
+
+- id: 5350 #14E6
+  en: |
+    dc04 is
+    beneath the {:theme 0A}audience chamber{:reset}.{:clear }You should be able to find
+    a way to save the castle{:clear }through that door.
+    Please be careful, PₓEX100.
+
+  uk: |
+    dc04 is
+    beneath the {:theme 0A}audience chamber{:reset}.{:clear }You should be able to find
+    a way to save the castle{:clear }through that door.
+    Please be careful, PₓEX100.
+
+  fr: |
+    dc04 est
+    sous la {:theme 0A}salle d'audience{:reset}.{:clear }Vous devriez pouvoir trouver
+    un moyen de sauver le château{:clear }à travers cette porte.
+    Soyez prudent, PₓEX100.
+
+  gr: |
+    dc04 ist
+    unter der {:theme 0A}Audienzkammer{:reset}.{:clear }Sie sollten es finden können
+    eine Möglichkeit, das Schloss{:clear }durch diese Tür zu retten.
+    Bitte seien Sie vorsichtig, PₓEX100.
+
+  it: |
+    dc04 è
+    sotto la {:theme 0A}sala delle udienze{:reset}.{:clear }Dovresti riuscire a trovare
+    un modo per salvare il castello{:clear }attraverso quella porta.
+    Per favore, fai attenzione, PₓEX100.
+
+  sp: |
+    dc04 es
+    debajo de la {:theme 0A}sala de audiencias{:reset}.{:clear }Deberías poder encontrar
+    una manera de salvar el castillo{:clear }a través de esa puerta.
+    Tenga cuidado, PₓEX100.
+
+- id: 5351 #14E7
+  en: |
+    I found the most lovely place.
+    I´m sure PₓEX020 will like it.{:clear }So hurry back, okay?
+    And come back in one piece!
+
+  uk: |
+    I found the most lovely place.
+    I´m sure PₓEX020 will like it.{:clear }So hurry back, okay?
+    And come back in one piece!
+
+  fr: |
+    J'ai trouvé l'endroit le plus charmant.
+    Je suis sûr que PₓEX020 l'aimera.{:clear }Alors reviens vite, d'accord ?
+    Et revenez en un seul morceau !
+
+  gr: |
+    Ich habe den schönsten Ort gefunden.
+    Ich bin mir sicher, dass es PₓEX020 gefallen wird.{:clear }Also beeil dich, okay?
+    Und komm heil zurück!
+
+  it: |
+    Ho trovato il posto più bello.
+    Sono sicuro che piacerà a PₓEX020.{:clear }Quindi torna presto, ok?
+    E torna tutto intero!
+
+  sp: |
+    Encontré el lugar más encantador.
+    Estoy seguro de que a PₓEX020 le gustará.{:clear }Así que date prisa, ¿vale?
+    ¡Y vuelve de una pieza!
+
+- id: 5352 #14E8
+  en: |
+    I´m sure NₓHB030
+    will help.{:clear }Please, go to HB
+    and tell him about the castle.
+
+  uk: |
+    I´m sure NₓHB030
+    will help.{:clear }Please, go to HB
+    and tell him about the castle.
+
+  fr: |
+    Je suis sûr que NₓHB030
+    va aider.{:clear }S'il vous plaît, allez à HB
+    et parlez-lui du château.
+
+  gr: |
+    Ich bin mir sicher, NₓHB030
+    wird helfen.{:clear }Bitte gehen Sie zu HB
+    und erzähle ihm von der Burg.
+
+  it: |
+    Sono sicuro NₓHB030
+    ti aiuterà.{:clear }Per favore, vai a HB
+    e raccontargli del castello.
+
+  sp: |
+    Estoy seguro NₓHB030
+    ayudará.{:clear }Por favor, vaya a HB
+    y cuéntale sobre el castillo.
+
+- id: 5369 #14F9
+  en: |
+    Queen NₓDC010!
+
+  uk: |
+    Queen NₓDC010!
+
+  fr: |
+    Reine NₓDC010 !
+
+  gr: |
+    Königin NₓDC010!
+
+  it: |
+    Regina NₓDC010!
+
+  sp: |
+    ¡Reina NₓDC010!
+
+- id: 5373 #14FD
+  en: |
+    Oh, King PₓEX220, I wish you could hear me.{:delay BE 00}{:clear }The castle is in danger!
+    We´ve got to do something soon!
+
+  uk: |
+    Oh, King PₓEX220, I wish you could hear me.{:delay BE 00}{:clear }The castle is in danger!
+    We´ve got to do something soon!
+
+  fr: |
+    Oh, roi PₓEX220, j'aimerais que vous puissiez m'entendre.{:delay BE 00}{:clear }Le château est en danger !
+    Nous devons faire quelque chose bientôt !
+
+  gr: |
+    Oh, König PₓEX220, ich wünschte, du könntest mich hören.{:delay BE 00}{:clear }Die Burg ist in Gefahr!
+    Wir müssen bald etwas tun!
+
+  it: |
+    Oh, re PₓEX220, vorrei che potessi sentirmi.{:delay BE 00}{:clear }Il castello è in pericolo!
+    Dobbiamo fare qualcosa presto!
+
+  sp: |
+    Oh, rey PₓEX220, desearía que pudieras oírme.{:delay BE 00}{:clear }¡El castillo está en peligro!
+    ¡Tenemos que hacer algo pronto!
+
+- id: 5374 #14FE
+  en: |
+    PₓEX020... PₓEX030...
+
+  uk: |
+    PₓEX020... PₓEX030...
+
+  fr: |
+    PₓEX020... PₓEX030...
+
+  gr: |
+    PₓEX020... PₓEX030...
+
+  it: |
+    PₓEX020... PₓEX030...
+
+  sp: |
+    PₓEX020... PₓEX030...
+
+- id: 5382 #1506
+  en: |
+    Command 261 it! Let´s go!
+
+  uk: |
+    Command 261 it! Let´s go!
+
+  fr: |
+    Commande 261 ! Allons-y!
+
+  gr: |
+    Befehls 261 it! Lass uns gehen!
+
+  it: |
+    Comando ID 261! Andiamo!
+
+  sp: |
+    ¡Comando 261! ¡Vamos!
+
+- id: 5383 #1507
+  en: |
+    Queen NₓDC010 needs to see you!
+
+  uk: |
+    Queen NₓDC010 needs to see you!
+
+  fr: |
+    La reine NₓDC010 a besoin de vous voir !
+
+  gr: |
+    Königin NₓDC010 muss Sie sehen!
+
+  it: |
+    La regina NₓDC010 ha bisogno di vederti!
+
+  sp: |
+    ¡La reina NₓDC010 necesita verte!
+
+- id: 5385 #1509
+  en: |
+    Your Majesty! Queen NₓDC010! We´re back!
+
+  uk: |
+    Your Majesty! Queen NₓDC010! We´re back!
+
+  fr: |
+    Votre Majesté! Reine NₓDC010 ! Nous sommes de retour !
+
+  gr: |
+    Eure Majestät! Königin NₓDC010! Wir sind zurück!
+
+  it: |
+    Vostra Maestà! Regina NₓDC010! Siamo tornati!
+
+  sp: |
+    ¡Su Majestad! ¡Reina NₓDC010! ¡Estamos de vuelta!
+
+- id: 5390 #150E
+  en: |
+    Excuse him. This is our friend, PₓEX100.
+
+  uk: |
+    Excuse him. This is our friend, PₓEX100.
+
+  fr: |
+    Excusez-le. Voici notre ami, PₓEX100.
+
+  gr: |
+    Entschuldigen Sie ihn. Das ist unser Freund, PₓEX100.
+
+  it: |
+    Scusatelo. Questo è il nostro amico, PₓEX100.
+
+  sp: |
+    Disculpe. Este es nuestro amigo, PₓEX100.
+
+- id: 5391 #150F
+  en: |
+    Oh, PₓEX100!
+
+  uk: |
+    Oh, PₓEX100!
+
+  fr: |
+    Oh, PₓEX100 !
+
+  gr: |
+    Oh, PₓEX100!
+
+  it: |
+    Oh, PₓEX100!
+
+  sp: |
+    ¡Oh, PₓEX100!
+
+- id: 5397 #1515
+  en: |
+    I know I can count on you, PₓEX100.{:delay 78 00}{:clear }{:delay 28 00}{:clear }Now, there´s something I´d like
+    all of you to come and see.{:delay DC 00}{:clear }{:delay 1E 00}{:clear }Would you please escort me to the
+    audience chamber?
+
+  uk: |
+    I know I can count on you, PₓEX100.{:delay 78 00}{:clear }{:delay 28 00}{:clear }Now, there´s something I´d like
+    all of you to come and see.{:delay DC 00}{:clear }{:delay 1E 00}{:clear }Would you please escort me to the
+    audience chamber?
+
+  fr: |
+    Je sais que je peux compter sur toi, PₓEX100.{:delay 78 00}{:clear }{:delay 28 00}{:clear }Maintenant, il y a quelque chose que j'aimerais
+    venez tous voir.{:delay DC 00}{:clear }{:delay 1E 00}{:clear }Pourriez-vous s'il vous plaît m'escorter jusqu'au
+    salle d'audience ?
+
+  gr: |
+    Ich weiß, dass ich auf dich zählen kann, PₓEX100.{:delay 78 00}{:clear }{:delay 28 00}{:clear }Nun, es gibt etwas, das ich gerne hätte
+    Kommen Sie alle vorbei und sehen Sie sich das an.{:delay DC 00}{:clear }{:delay 1E 00}{:clear }Würden Sie mich bitte dorthin begleiten?
+    Audienzsaal?
+
+  it: |
+    So che posso contare su di te, PₓEX100.{:delay 78 00}{:clear }{:delay 28 00}{:clear }Ora, c'è qualcosa che mi piacerebbe
+    venite tutti a vedere.{:delay DC 00}{:clear }{:delay 1E 00}{:clear }Vorreste per favore accompagnarmi al
+    sala delle udienze?
+
+  sp: |
+    Sé que puedo contar contigo, PₓEX100.{:delay 78 00}{:clear }{:delay 28 00}{:clear }Ahora hay algo que me gustaría
+    todos ustedes para venir a ver.{:delay DC 00}{:clear }{:delay 1E 00}{:clear }¿Podrían acompañarme al
+    sala de audiencias?
+
+- id: 5403 #151B
+  en: |
+    We just gotta split up, PₓEX020.
+
+  uk: |
+    We just gotta split up, PₓEX020.
+
+  fr: |
+    On doit juste se séparer, PₓEX020.
+
+  gr: |
+    Wir müssen uns einfach trennen, PₓEX020.
+
+  it: |
+    Dobbiamo proprio separarci, PₓEX020.
+
+  sp: |
+    Sólo tenemos que separarnos, PₓEX020.
+
+- id: 5405 #151D
+  en: |
+    No, PₓEX100, you´ll just get lost!
+
+  uk: |
+    No, PₓEX100, you´ll just get lost!
+
+  fr: |
+    Non, PₓEX100, tu vas juste te perdre !
+
+  gr: |
+    Nein, PₓEX100, du verlierst dich einfach!
+
+  it: |
+    No, PₓEX100, ti perderai e basta!
+
+  sp: |
+    No, PₓEX100, ¡simplemente te perderás!
+
+- id: 5410 #1522
+  en: |
+    Yes, PₓEX100.
+    Let´s be on our way.
+
+  uk: |
+    Yes, PₓEX100.
+    Let´s be on our way.
+
+  fr: |
+    Oui, PₓEX100.
+    Partons.
+
+  gr: |
+    Ja, PₓEX100.
+    Machen wir uns auf den Weg.
+
+  it: |
+    Sì, PₓEX100.
+    Andiamo per la nostra strada.
+
+  sp: |
+    Sí, PₓEX100.
+    Sigamos nuestro camino.
+
+- id: 5425 #1531
+  en: |
+    thanks to the Cornerstone of Command 235
+    which we keep down there.
+
+  uk: |
+    thanks to the Cornerstone of Command 235
+    which we keep down there.
+
+  fr: |
+    grâce à la pierre angulaire du Command 235
+    que nous gardons là-bas.
+
+  gr: |
+    Dank des Cornerstone of Command 235
+    was wir dort unten behalten.
+
+  it: |
+    grazie al Cornerstone del Command 235
+    che teniamo laggiù.
+
+  sp: |
+    gracias a la Piedra Angular del Comando ID 235
+    que mantenemos ahí abajo.
+
+- id: 5426 #1532
+  en: |
+    The Cornerstone...of Command 235?
+
+  uk: |
+    The Cornerstone...of Command 235?
+
+  fr: |
+    La pierre angulaire... du Command 235 ?
+
+  gr: |
+    Der Grundstein ... der Kommando-ID 235?
+
+  it: |
+    La pietra angolare... del Comando ID 235?
+
+  sp: |
+    ¿La piedra angular... del comando ID 235?
+
+- id: 5430 #1536
+  en: |
+    NₓEX790!
+
+  uk: |
+    NₓEX790!
+
+  fr: |
+    NₓEX790 !
+
+  gr: |
+    NₓEX790!
+
+  it: |
+    NₓEX790!
+
+  sp: |
+    ¡NₓEX790!
+
+- id: 5437 #153D
+  en: |
+    Just what are you doing here, NₓEX790!?
+
+  uk: |
+    Just what are you doing here, NₓEX790!?
+
+  fr: |
+    Qu'est-ce que tu fais ici, NₓEX790 !?
+
+  gr: |
+    Was machst du denn hier, NₓEX790!?
+
+  it: |
+    Cosa ci fai qui, NₓEX790!?
+
+  sp: |
+    ¿¡Qué estás haciendo aquí, NₓEX790!?
+
+- id: 5438 #153E
+  en: |
+    Ah, Queen NₓDC010. Radiant, as always.
+
+  uk: |
+    Ah, Queen NₓDC010. Radiant, as always.
+
+  fr: |
+    Ah, la reine NₓDC010. Rayonnant, comme toujours.
+
+  gr: |
+    Ah, Königin NₓDC010. Strahlend, wie immer.
+
+  it: |
+    Ah, Regina NₓDC010. Radioso, come sempre.
+
+  sp: |
+    Ah, Reina NₓDC010. Radiante, como siempre.
+
+- id: 5449 #1549
+  en: |
+    NₓHB030 the Wizard!
+
+  uk: |
+    NₓHB030 the Wizard!
+
+  fr: |
+    NₓHB030 le sorcier !
+
+  gr: |
+    NₓHB030 der Zauberer!
+
+  it: |
+    NₓHB030 il Mago!
+
+  sp: |
+    NₓHB030 ¡el Mago!
+
+- id: 5451 #154B
+  en: |
+    NₓHB030 just might know
+    something about this mess.{:delay F0 00}{:clear }Let´s ask his advice!
+
+  uk: |
+    NₓHB030 just might know
+    something about this mess.{:delay F0 00}{:clear }Let´s ask his advice!
+
+  fr: |
+    NₓHB030 le sait peut-être
+    quelque chose à propos de ce gâchis.{:delay F0 00}{:clear }Demandons-lui conseil !
+
+  gr: |
+    NₓHB030 könnte es wissen
+    Etwas zu diesem Schlamassel.{:delay F0 00}{:clear }Fragen wir ihn um Rat!
+
+  it: |
+    NₓHB030 potrebbe saperlo
+    qualcosa su questo pasticcio.{:delay F0 00}{:clear }Chiediamogli un consiglio!
+
+  sp: |
+    NₓHB030 tal vez lo sepa
+    algo sobre este lío.{:delay F0 00}{:clear }¡Pidamos su consejo!
+
+- id: 5452 #154C
+  en: |
+    We saw him in HB, right?
+
+  uk: |
+    We saw him in HB, right?
+
+  fr: |
+    On l'a vu en HB, non ?
+
+  gr: |
+    Wir haben ihn in HB gesehen, oder?
+
+  it: |
+    L'abbiamo visto in HB, giusto?
+
+  sp: |
+    Lo vimos en HB, ¿no?
+
+- id: 5459 #1553
+  en: |
+    What´s happening, NₓHB030?
+
+  uk: |
+    What´s happening, NₓHB030?
+
+  fr: |
+    Que se passe-t-il, NₓHB030 ?
+
+  gr: |
+    Was ist los, NₓHB030?
+
+  it: |
+    Che succede, NₓHB030?
+
+  sp: |
+    ¿Qué pasa, NₓHB030?
+
+- id: 5466 #155A
+  en: |
+    We knew we could count on you, NₓHB030!
+
+  uk: |
+    We knew we could count on you, NₓHB030!
+
+  fr: |
+    Nous savions que nous pouvions compter sur vous, NₓHB030 !
+
+  gr: |
+    Wir wussten, dass wir auf Sie zählen können, NₓHB030!
+
+  it: |
+    Sapevamo di poter contare su di te, NₓHB030!
+
+  sp: |
+    ¡Sabíamos que podíamos contar contigo, NₓHB030!
+
+- id: 5472 #1560
+  en: |
+    Listen carefully, PₓEX100. You must find that door.
+    And when you do--lock it with your Keyblade.
+
+  uk: |
+    Listen carefully, PₓEX100. You must find that door.
+    And when you do--lock it with your Keyblade.
+
+  fr: |
+    Écoutez attentivement, PₓEX100. Vous devez trouver cette porte.
+    Et lorsque vous le faites, verrouillez-le avec votre Keyblade.
+
+  gr: |
+    Hören Sie gut zu, PₓEX100. Du musst diese Tür finden.
+    Und wenn Sie es tun, schließen Sie es mit Ihrem Schlüsselschwert ab.
+
+  it: |
+    Ascolta attentamente, PₓEX100. Devi trovare quella porta.
+    E quando lo farai, bloccalo con il tuo Keyblade.
+
+  sp: |
+    Escuche atentamente, PₓEX100. Debes encontrar esa puerta.
+    Y cuando lo hagas, ciérralo con tu llave espada.
+
+- id: 5488 #1570
+  en: |
+    NₓDC020!
+
+  uk: |
+    NₓDC020!
+
+  fr: |
+    NₓDC020!
+
+  gr: |
+    NₓDC020!
+
+  it: |
+    NₓDC020!
+
+  sp: |
+    NₓDC020!
+
+- id: 5489 #1571
+  en: |
+    NₓDC020, I´m back!
+
+  uk: |
+    NₓDC020, I´m back!
+
+  fr: |
+    NₓDC020, je suis de retour !
+
+  gr: |
+    NₓDC020, ich bin zurück!
+
+  it: |
+    NₓDC020, sono tornato!
+
+  sp: |
+    NₓDC020, ¡he vuelto!
+
+- id: 5491 #1573
+  en: |
+    NₓDC020 is PₓEX020´s very special sweetheart.
+
+  uk: |
+    NₓDC020 is PₓEX020´s very special sweetheart.
+
+  fr: |
+    NₓDC020 est le chéri très spécial de PₓEX020.
+
+  gr: |
+    NₓDC020 ist PₓEX020s ganz besonderer Schatz.
+
+  it: |
+    NₓDC020 è il tesoro davvero speciale di PₓEX020.
+
+  sp: |
+    NₓDC020 es el amor muy especial de PₓEX020.
+
+- id: 5494 #1576
+  en: |
+    PₓEX020, you forgot about our date again!
+    You´d better have a good excuse this time!
+
+  uk: |
+    PₓEX020, you forgot about our date again!
+    You´d better have a good excuse this time!
+
+  fr: |
+    PₓEX020, tu as encore oublié notre rendez-vous !
+    Tu ferais mieux d'avoir une bonne excuse cette fois-ci !
+
+  gr: |
+    PₓEX020, du hast unser Date schon wieder vergessen!
+    Diesmal solltest du besser eine gute Ausrede haben!
+
+  it: |
+    PₓEX020, ti sei dimenticato di nuovo del nostro appuntamento!
+    Faresti meglio ad avere una buona scusa questa volta!
+
+  sp: |
+    PₓEX020, ¡te olvidaste de nuestra cita otra vez!
+    ¡Será mejor que tengas una buena excusa esta vez!
+
+- id: 5495 #1577
+  en: |
+    But NₓDC020...I...
+
+  uk: |
+    But NₓDC020...I...
+
+  fr: |
+    Mais NₓDC020...je...
+
+  gr: |
+    Aber NₓDC020...ich...
+
+  it: |
+    Ma NₓDC020...Io...
+
+  sp: |
+    Pero NₓDC020...yo...
+
+- id: 5497 #1579
+  en: |
+    PₓEX100!
+
+  uk: |
+    PₓEX100!
+
+  fr: |
+    PₓEX100 !
+
+  gr: |
+    PₓEX100!
+
+  it: |
+    PₓEX100!
+
+  sp: |
+    ¡PₓEX100!
+
+- id: 5498 #157A
+  en: |
+    PₓEX020!
+
+  uk: |
+    PₓEX020!
+
+  fr: |
+    PₓEX020!
+
+  gr: |
+    PₓEX020!
+
+  it: |
+    PₓEX020!
+
+  sp: |
+    PₓEX020!
+
+- id: 5502 #157E
+  en: |
+    PₓEX020!
+
+  uk: |
+    PₓEX020!
+
+  fr: |
+    PₓEX020!
+
+  gr: |
+    PₓEX020!
+
+  it: |
+    PₓEX020!
+
+  sp: |
+    PₓEX020!
+
+- id: 5505 #1581
+  en: |
+    NₓDC020, we need PₓEX020 for just a little longer.
+
+  uk: |
+    NₓDC020, we need PₓEX020 for just a little longer.
+
+  fr: |
+    NₓDC020, nous avons besoin de PₓEX020 juste un peu plus longtemps.
+
+  gr: |
+    NₓDC020, PₓEX020 brauchen wir noch etwas länger.
+
+  it: |
+    NₓDC020, abbiamo bisogno di PₓEX020 ancora per un po'.
+
+  sp: |
+    NₓDC020, necesitamos PₓEX020 por un poco más de tiempo.
+
+- id: 5508 #1584
+  en: |
+    I´ll be back soon, NₓDC020!
+
+  uk: |
+    I´ll be back soon, NₓDC020!
+
+  fr: |
+    Je serai bientôt de retour, NₓDC020 !
+
+  gr: |
+    Ich bin bald zurück, NₓDC020!
+
+  it: |
+    Tornerò presto, NₓDC020!
+
+  sp: |
+    ¡Volveré pronto, NₓDC020!
+
+- id: 5509 #1585
+  en: |
+    Don´t you worry, Queen NₓDC010. We´ll return.
+
+  uk: |
+    Don´t you worry, Queen NₓDC010. We´ll return.
+
+  fr: |
+    Ne vous inquiétez pas, Reine NₓDC010. Nous reviendrons.
+
+  gr: |
+    Mach dir keine Sorgen, Königin NₓDC010. Wir kommen wieder.
+
+  it: |
+    Non preoccuparti, Regina NₓDC010. Torneremo.
+
+  sp: |
+    No te preocupes, Reina NₓDC010. Volveremos.
+
+- id: 8095 #1F9F
+  en: |
+    Inventory 596 NₓDC010 while heading to the throne!
+
+  uk: |
+    Inventory 596 NₓDC010 while heading to the throne!
+
+  fr: |
+    ID d'inventaire 596 NₓDC010 en route vers le trône !
+
+  gr: |
+    Inventar 596 NₓDC010 auf dem Weg zum Thron!
+
+  it: |
+    Inventario 596 NₓDC010 mentre ti dirigi al trono!
+
+  sp: |
+    ¡Inventario 596 NₓDC010 mientras se dirige al trono!
+
+- id: 8096 #1FA0
+  en: |
+    Inventory 596 NₓDC010 while heading to the throne!
+    Using reaction commands with {:icon dynamic-triangle}
+    will make the battle easier!
+
+  uk: |
+    Inventory 596 NₓDC010 while heading to the throne!
+    Using reaction commands with {:icon dynamic-triangle}
+    will make the battle easier!
+
+  fr: |
+    ID d'inventaire 596 NₓDC010 en route vers le trône !
+    Utiliser des commandes de réaction avec {:icon dynamic-triangle}
+    rendra la bataille plus facile !
+
+  gr: |
+    Inventar 596 NₓDC010 auf dem Weg zum Thron!
+    Reaktionsbefehle mit {:icon dynamic-triangle} verwenden
+    wird den Kampf einfacher machen!
+
+  it: |
+    Inventario 596 NₓDC010 mentre ti dirigi al trono!
+    Utilizzo dei comandi di reazione con {:icon dynamic-triangle}
+    renderà la battaglia più facile!
+
+  sp: |
+    ¡Inventario 596 NₓDC010 mientras se dirige al trono!
+    Usando comandos de reacción con {:icon dynamic-triangle}
+    ¡Hará la batalla más fácil!
+
+- id: 13874 #3632
+  en: |
+    I knew NₓHB030 would help!{:clear }Still, our problem´s not solved.
+    PₓEX100, I´m counting on you!
+
+  uk: |
+    I knew NₓHB030 would help!{:clear }Still, our problem´s not solved.
+    PₓEX100, I´m counting on you!
+
+  fr: |
+    Je savais que le NₓHB030 aiderait !{:clear }Pourtant, notre problème n’est pas résolu.
+    PₓEX100, je compte sur vous !
+
+  gr: |
+    Ich wusste, dass NₓHB030 helfen würde!{:clear }Trotzdem ist unser Problem nicht gelöst.
+    PₓEX100, ich zähle auf dich!
+
+  it: |
+    Sapevo che NₓHB030 sarebbe stato d'aiuto!{:clear }Tuttavia, il nostro problema non è stato risolto.
+    PₓEX100, conto su di te!
+
+  sp: |
+    ¡Sabía que NₓHB030 ayudaría!{:clear }Aún así, nuestro problema no está resuelto.
+    PₓEX100, ¡cuento contigo!
+
+- id: 14274 #37C2
+  en: |
+    Inventory 596 NₓDC010 while heading to the dc00!
+
+  uk: |
+    Inventory 596 NₓDC010 while heading to the dc00!
+
+  fr: |
+    ID d'inventaire 596 NₓDC010 en route vers le dc00 !
+
+  gr: |
+    Inventar 596 NₓDC010 auf dem Weg zum dc00!
+
+  it: |
+    Inventario 596 NₓDC010 mentre ti dirigi verso il DC00!
+
+  sp: |
+    ¡Inventario 596 NₓDC010 mientras nos dirigimos al dc00!
+
+- id: 14275 #37C3
+  en: |
+    Inventory 596 NₓDC010 while heading
+    to the dc00!
+    Using reaction commands with {:icon dynamic-triangle}
+    will make the battle easier!
+
+  uk: |
+    Inventory 596 NₓDC010 while heading
+    to the dc00!
+    Using reaction commands with {:icon dynamic-triangle}
+    will make the battle easier!
+
+  fr: |
+    ID d'inventaire 596 NₓDC010 en cours de route
+    au dc00 !
+    Utiliser des commandes de réaction avec {:icon dynamic-triangle}
+    rendra la bataille plus facile !
+
+  gr: |
+    Inventar 596 NₓDC010 während der Überschrift
+    zum dc00!
+    Reaktionsbefehle mit {:icon dynamic-triangle} verwenden
+    wird den Kampf einfacher machen!
+
+  it: |
+    Inventario 596 NₓDC010 durante la rotta
+    al DC00!
+    Utilizzo dei comandi di reazione con {:icon dynamic-triangle}
+    renderà la battaglia più facile!
+
+  sp: |
+    Inventario 596 NₓDC010 mientras se dirige
+    al dc00!
+    Usando comandos de reacción con {:icon dynamic-triangle}
+    ¡Hará la batalla más fácil!
+
+- id: 14422 #3856
+  en: |
+    NₓDC010´s in danger!
+
+  uk: |
+    NₓDC010´s in danger!
+
+  fr: |
+    NₓDC010 est en danger !
+
+  gr: |
+    NₓDC010 ist in Gefahr!
+
+  it: |
+    NₓDC010 è in pericolo!
+
+  sp: |
+    ¡NₓDC010 está en peligro!
+
+- id: 14423 #3857
+  en: |
+    NₓDC010´s in danger!
+
+  uk: |
+    NₓDC010´s in danger!
+
+  fr: |
+    NₓDC010 est en danger !
+
+  gr: |
+    NₓDC010 ist in Gefahr!
+
+  it: |
+    NₓDC010 è in pericolo!
+
+  sp: |
+    ¡NₓDC010 está en peligro!
+
+- id: 16043 #3EAB
+  en: |
+    Wow, NₓHB030 can even create
+    doors to other worlds!{:clear }Please hurry to the Hall of the
+    Cornerstone and fix the castle!
+
+  uk: |
+    Wow, NₓHB030 can even create
+    doors to other worlds!{:clear }Please hurry to the Hall of the
+    Cornerstone and fix the castle!
+
+  fr: |
+    Wow, le NₓHB030 peut même créer
+    portes vers d'autres mondes !{:clear }Veuillez vous dépêcher vers le Hall du
+    Pierre angulaire et réparez le château !
+
+  gr: |
+    Wow, NₓHB030 kann sogar etwas erschaffen
+    Türen zu anderen Welten!{:clear }Bitte beeilen Sie sich in die Halle der
+    Grundstein legen und das Schloss reparieren!
+
+  it: |
+    Wow, NₓHB030 può anche creare
+    porte verso altri mondi!{:clear }Per favore, affrettati alla Sala del
+    Pietra angolare e sistemare il castello!
+
+  sp: |
+    Vaya, NₓHB030 puede incluso crear
+    ¡Puertas a otros mundos! {:clear } Por favor, apúrate al Salón de la
+    ¡Piedra angular y arregla el castillo!
+
+- id: 16044 #3EAC
+  en: |
+    We´re going to see NₓHB030, right?{:clear }The Gummi Ship´s ready to fly.
+    Let´s get over to HB!
+
+  uk: |
+    We´re going to see NₓHB030, right?{:clear }The Gummi Ship´s ready to fly.
+    Let´s get over to HB!
+
+  fr: |
+    Nous allons voir NₓHB030, n'est-ce pas ?{:clear }Le Gummi Ship est prêt à voler.
+    Passons à HB !
+
+  gr: |
+    Wir werden NₓHB030 sehen, oder?{:clear }Das Gummischiff ist flugbereit.
+    Kommen wir zu HB!
+
+  it: |
+    Vedremo NₓHB030, vero?{:clear }La Gummi Ship è pronta a volare.
+    Passiamo all'HB!
+
+  sp: |
+    Vamos a ver NₓHB030, ¿verdad? {:clear }La Nave Gummi está lista para volar.
+    ¡Pasemos a HB!
+
+- id: 16122 #3EFA
+  en: |
+    The audience chamber is
+    through the {:theme 0A}large door {:reset}in the hallway.{:clear }Now hurry, PₓEX100!
+
+  uk: |
+    The audience chamber is
+    through the {:theme 0A}large door {:reset}in the hallway.{:clear }Now hurry, PₓEX100!
+
+  fr: |
+    La salle d'audience est
+    par la {:theme 0A}grande porte {:reset}dans le couloir.{:clear }Maintenant, dépêche-toi, PₓEX100 !
+
+  gr: |
+    Der Audienzsaal ist
+    durch die {:theme 0A}große Tür {:reset}im Flur.{:clear }Jetzt beeilen Sie sich, PₓEX100!
+
+  it: |
+    La sala delle udienze è
+    attraverso la {:theme 0A}porta grande {:reset}nel corridoio.{:clear }Adesso sbrigati, PₓEX100!
+
+  sp: |
+    La sala de audiencias es
+    a través de la {:theme 0A}puerta grande {:reset}en el pasillo.{:clear }¡Ahora date prisa, PₓEX100!
+
+- id: 16123 #3EFB
+  en: |
+    All these enemies are getting
+    in my way.{:clear }PₓEX100, help me
+    defeat them.
+
+  uk: |
+    All these enemies are getting
+    in my way.{:clear }PₓEX100, help me
+    defeat them.
+
+  fr: |
+    Tous ces ennemis deviennent
+    sur mon chemin.{:clear }PₓEX100, aide-moi
+    les vaincre.
+
+  gr: |
+    Alle diese Feinde bekommen
+    auf meine Weise.{:clear }PₓEX100, hilf mir
+    besiege sie.
+
+  it: |
+    Tutti questi nemici stanno diventando
+    a modo mio.{:clear }PₓEX100, aiutami
+    sconfiggerli.
+
+  sp: |
+    Todos estos enemigos se están poniendo
+    en mi camino.{:clear }PₓEX100, ayúdame
+    derrotarlos.
+
+- id: 16124 #3EFC
+  en: |
+    All that´s left now is to go to
+    the {:theme 0A}audience chamber{:reset}. Hurry, PₓEX100!
+
+  uk: |
+    All that´s left now is to go to
+    the {:theme 0A}audience chamber{:reset}. Hurry, PₓEX100!
+
+  fr: |
+    Il ne reste plus qu'à y aller
+    la {:theme 0A}salle d'audience{:reset}. Dépêchez-vous, PₓEX100 !
+
+  gr: |
+    Jetzt müssen wir nur noch dorthin gehen
+    die {:theme 0A}Publikumskammer{:reset}. Beeilen Sie sich, PₓEX100!
+
+  it: |
+    Tutto ciò che resta ora è andare a
+    la {:theme 0A}sala delle udienze{:reset}. Affrettati, PₓEX100!
+
+  sp: |
+    Todo lo que queda ahora es ir a
+    la {:theme 0A}sala de audiencias{:reset}. ¡Date prisa, PₓEX100!
+
+- id: 16972 #424C
+  en: |
+    This must belong to NₓDC060.
+
+  uk: |
+    This must belong to NₓDC060.
+
+  fr: |
+    Celui-ci doit appartenir à NₓDC060.
+
+  gr: |
+    Dies muss zu NₓDC060 gehören.
+
+  it: |
+    Questo deve appartenere a NₓDC060.
+
+  sp: |
+    Este debe pertenecer a NₓDC060.
+
+- id: 16974 #424E
+  en: |
+    "DC is protected by
+    magical power."
+
+  uk: |
+    "DC is protected by
+    magical power."
+
+  fr: |
+    "DC est protégé par
+    pouvoir magique."
+
+  gr: |
+    „DC ist geschützt durch
+    magische Kraft.“
+
+  it: |
+    "DC è protetta da
+    potere magico."
+
+  sp: |
+    "DC está protegido por
+    poder mágico."
+
+- id: 20332 #4F6C
+  en: |
+    I feel some sort of power,
+    but it's not NₓEX790.{:clear }I don't believe the castle's in any danger,
+    but this whole thing is quite unsettling.
+
+  uk: |
+    I feel some sort of power,
+    but it's not NₓEX790.{:clear }I don't believe the castle's in any danger,
+    but this whole thing is quite unsettling.
+
+  fr: |
+    Je ressens une sorte de pouvoir,
+    mais ce n'est pas NₓEX790.{:clear }Je ne crois pas que le château soit en danger,
+    mais tout cela est assez troublant.
+
+  gr: |
+    Ich spüre eine Art Kraft,
+    aber es ist nicht NₓEX790.{:clear }Ich glaube nicht, dass die Burg in Gefahr ist,
+    aber die ganze Sache ist ziemlich beunruhigend.
+
+  it: |
+    Sento una sorta di potere,
+    ma non è NₓEX790.{:clear }Non credo che il castello sia in pericolo,
+    ma tutta questa faccenda è piuttosto inquietante.
+
+  sp: |
+    Siento una especie de poder,
+    pero no es NₓEX790.{:clear }No creo que el castillo esté en peligro,
+    pero todo este asunto es bastante inquietante.
+
+- id: 20333 #4F6D
+  en: |
+    Something strange is happening in the {:theme 0A}Hall of the Cornerstone{:reset}!
+    Can you investigate what's going on?{:clear }And PₓEX030, as captain, you are responsible
+    for protecting the castle from any danger.
+
+  uk: |
+    Something strange is happening in the {:theme 0A}Hall of the Cornerstone{:reset}!
+    Can you investigate what's going on?{:clear }And PₓEX030, as captain, you are responsible
+    for protecting the castle from any danger.
+
+  fr: |
+    Quelque chose d'étrange se passe dans la {:theme 0A}Hall de la Pierre Angulaire{:reset} !
+    Pouvez-vous enquêter sur ce qui se passe ?{:clear }Et PₓEX030, en tant que capitaine, vous êtes responsable
+    pour protéger le château de tout danger.
+
+  gr: |
+    Etwas Seltsames passiert in der {:theme 0A}Hall of the Cornerstone{:reset}!
+    Können Sie untersuchen, was los ist?{:clear }Und PₓEX030, als Kapitän sind Sie verantwortlich
+    um das Schloss vor jeder Gefahr zu schützen.
+
+  it: |
+    Sta succedendo qualcosa di strano nella {:theme 0A}Sala della Pietra Angolare{:reset}!
+    Puoi indagare su cosa sta succedendo?{:clear }E PₓEX030, in qualità di capitano, sei responsabile
+    per proteggere il castello da ogni pericolo.
+
+  sp: |
+    ¡Algo extraño está pasando en el {:theme 0A}Salón de la Piedra Angular{:reset}!
+    ¿Puedes investigar qué está pasando? {:clear }Y PₓEX030, como capitán, eres responsable
+    para proteger el castillo de cualquier peligro.
+
+- id: 20335 #4F6F
+  en: |
+    Look over there, PₓEX100!
+    That big hole appeared out of nowhere!{:clear }I thought the castle was safe again.
+    What's going on?
+
+  uk: |
+    Look over there, PₓEX100!
+    That big hole appeared out of nowhere!{:clear }I thought the castle was safe again.
+    What's going on?
+
+  fr: |
+    Regardez là-bas, PₓEX100 !
+    Ce grand trou est sorti de nulle part !{:clear }Je pensais que le château était à nouveau en sécurité.
+    Que se passe-t-il?
+
+  gr: |
+    Schauen Sie da drüben, PₓEX100!
+    Dieses große Loch tauchte aus dem Nichts auf!{:clear }Ich dachte, die Burg sei wieder sicher.
+    Was ist los?
+
+  it: |
+    Guarda laggiù, PₓEX100!
+    Quel grosso buco è apparso dal nulla!{:clear }Pensavo che il castello fosse di nuovo al sicuro.
+    Cosa sta succedendo?
+
+  sp: |
+    ¡Mira hacia allá, PₓEX100!
+    ¡Ese gran agujero apareció de la nada! {:clear }Pensé que el castillo estaba a salvo otra vez.
+    ¿Qué está sucediendo?
+
+- id: 21425 #53B1
+  en: |
+    {:unk13 96 00 DC 00}{:unk06 02}{:unk08 03 01 06}Oh, PₓEX100!
+    What great timing!
+
+  uk: |
+    {:unk13 96 00 DC 00}{:unk06 02}{:unk08 03 01 06}Oh, PₓEX100!
+    What great timing!
+
+  fr: |
+    {:unk13 96 00 DC 00}{:unk06 02}{:unk08 03 01 06}Oh, PₓEX100 !
+    Quel beau timing !
+
+  gr: |
+    {:unk13 96 00 DC 00}{:unk06 02}{:unk08 03 01 06}Oh, PₓEX100!
+    Was für ein tolles Timing!
+
+  it: |
+    {:unk13 96 00 DC 00}{:unk06 02}{:unk08 03 01 06}Oh, PₓEX100!
+    Che tempismo fantastico!
+
+  sp: |
+    {:unk13 96 00 DC 00}{:unk06 02}{:unk08 03 01 06}¡Oh, PₓEX100!
+    ¡Qué buen momento!
+
+- id: 21427 #53B3
+  en: |
+    {:unk13 68 01 D2 00}{:unk06 00}{:unk08 01 00 07}I came to check on the Cornerstone
+    of Command 235, and that's when I saw it!
+    I don't know how long it's been there.
+
+  uk: |
+    {:unk13 68 01 D2 00}{:unk06 00}{:unk08 01 00 07}I came to check on the Cornerstone
+    of Command 235, and that's when I saw it!
+    I don't know how long it's been there.
+
+  fr: |
+    {:unk13 68 01 D2 00}{:unk06 00}{:unk08 01 00 07}Je suis venu vérifier la pierre angulaire
+    du Command 235, et c'est là que je l'ai vu !
+    Je ne sais pas depuis combien de temps il est là.
+
+  gr: |
+    {:unk13 68 01 D2 00}{:unk06 00}{:unk08 01 00 07}Ich bin gekommen, um nach dem Cornerstone zu sehen
+    von Command 235, und da habe ich es gesehen!
+    Ich weiß nicht, wie lange es schon dort ist.
+
+  it: |
+    {:unk13 68 01 D2 00}{:unk06 00}{:unk08 01 00 07}Sono venuto a controllare la Pietra angolare
+    del Command 235, ed è stato allora che l'ho visto!
+    Non so da quanto tempo è lì.
+
+  sp: |
+    {:unk13 68 01 D2 00}{:unk06 00}{:unk08 01 00 07}Vine a revisar la Piedra Angular
+    del Command 235, ¡y fue entonces cuando lo vi!
+    No sé cuánto tiempo lleva ahí.
+

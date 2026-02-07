@@ -1,0 +1,3532 @@
+- id: 5004 #138C
+  en: |
+    PₓEX100! PₓEX020! PₓEX030!
+
+  uk: |
+    PₓEX100! PₓEX020! PₓEX030!
+
+  fr: |
+    PₓEX100 ! PₓEX020! PₓEX030!
+
+  gr: |
+    PₓEX100! PₓEX020! PₓEX030!
+
+  it: |
+    PₓEX100! PₓEX020! PₓEX030!
+
+  sp: |
+    ¡PₓEX100! PₓEX020! PₓEX030!
+
+- id: 5008 #1390
+  en: |
+    Den you boys got to practice!
+    You follow NₓLM060--he show you what to do.
+
+  uk: |
+    Den you boys got to practice!
+    You follow NₓLM060--he show you what to do.
+
+  fr: |
+    Den, vous les garçons, vous devez vous entraîner !
+    Vous suivez NₓLM060 : il vous montre quoi faire.
+
+  gr: |
+    Denn ihr Jungs müsst üben!
+    Du folgst NₓLM060 – er zeigt dir, was zu tun ist.
+
+  it: |
+    Allora voi ragazzi dovete esercitarvi!
+    Segui NₓLM060: ti mostrerà cosa fare.
+
+  sp: |
+    ¡Entonces ustedes muchachos tienen que practicar!
+    Sigues a NₓLM060; él te muestra qué hacer.
+
+- id: 5009 #1391
+  en: |
+    C´mon, PₓEX100, you can do it!
+
+  uk: |
+    C´mon, PₓEX100, you can do it!
+
+  fr: |
+    Allez, PₓEX100, vous pouvez le faire !
+
+  gr: |
+    Komm schon, PₓEX100, du schaffst es!
+
+  it: |
+    Dai, PₓEX100, puoi farcela!
+
+  sp: |
+    ¡Vamos, PₓEX100, puedes hacerlo!
+
+- id: 5016 #1398
+  en: |
+    {:unk13 2C 01 64 00}{:unk08 01 01 05}Please say yes!
+    NₓLM030´s been actin´ strange lately.{:clear }But she might settle down and
+    practice if you´re dere, too.
+
+  uk: |
+    {:unk13 2C 01 64 00}{:unk08 01 01 05}Please say yes!
+    NₓLM030´s been actin´ strange lately.{:clear }But she might settle down and
+    practice if you´re dere, too.
+
+  fr: |
+    {:unk13 2C 01 64 00}{:unk08 01 01 05}S'il vous plaît, dites oui !
+    NₓLM030 se comporte bizarrement ces derniers temps.{:clear }Mais elle pourrait s'installer et
+    entraînez-vous aussi si vous êtes là.
+
+  gr: |
+    {:unk13 2C 01 64 00}{:unk08 01 01 05}Bitte sagen Sie Ja!
+    NₓLM030 hat sich in letzter Zeit seltsam verhalten.{:clear }Aber sie könnte sich beruhigen und
+    Üben Sie auch, wenn Sie da sind.
+
+  it: |
+    {:unk13 2C 01 64 00}{:unk08 01 01 05}Per favore, di' di sì!
+    NₓLM030 si comporta in modo strano ultimamente.{:clear }Ma potrebbe calmarsi e
+    esercitati se ci sei anche tu.
+
+  sp: |
+    {:unk13 2C 01 64 00}{:unk08 01 01 05}¡Por favor diga que sí!
+    NₓLM030 ha estado actuando extraño últimamente.{:clear }Pero podría calmarse y
+    Practica si estás aquí también.
+
+- id: 5027 #13A3
+  en: |
+    {:unk13 AA 00 46 00}{:unk08 01 01 06}Command 485 a fin!
+
+  uk: |
+    {:unk13 AA 00 46 00}{:unk08 01 01 06}Command 485 a fin!
+
+  fr: |
+    {:unk13 AA 00 46 00}{:unk08 01 01 06}Commande 485 un aileron !
+
+  gr: |
+    {:unk13 AA 00 46 00}{:unk08 01 01 06}Befehls 485 a fin!
+
+  it: |
+    {:unk13 AA 00 46 00}{:unk08 01 01 06}Comando ID 485 una pinna!
+
+  sp: |
+    {:unk13 AA 00 46 00}{:unk08 01 01 06}Command 485 ¡una aleta!
+
+- id: 5029 #13A5
+  en: |
+    PₓEX100, you were amazing!
+
+  uk: |
+    PₓEX100, you were amazing!
+
+  fr: |
+    PₓEX100, tu étais incroyable !
+
+  gr: |
+    PₓEX100, du warst großartig!
+
+  it: |
+    PₓEX100, sei stato fantastico!
+
+  sp: |
+    PₓEX100, ¡estuviste increíble!
+
+- id: 5037 #13AD
+  en: |
+    We may need your help after all...{:delay 8D 00}{:clear }You see, I´m afraid NₓLM030´s still
+    infatuated with the human world.{:delay 27 01}{:clear }A busy rehearsal schedule might
+    be just the thing she needs{:delay C8 00}{:clear }to stop thinking about life up on the surface.
+
+  uk: |
+    We may need your help after all...{:delay 8D 00}{:clear }You see, I´m afraid NₓLM030´s still
+    infatuated with the human world.{:delay 27 01}{:clear }A busy rehearsal schedule might
+    be just the thing she needs{:delay C8 00}{:clear }to stop thinking about life up on the surface.
+
+  fr: |
+    Nous aurons peut-être besoin de votre aide après tout...{:delay 8D 00}{:clear }Vous voyez, j'ai bien peur que NₓLM030 soit toujours
+    entiché du monde humain.{:delay 27 01}{:clear }Un programme de répétition chargé pourrait
+    être exactement ce dont elle a besoin{:delay C8 00}{:clear }pour arrêter de penser à la vie en surface.
+
+  gr: |
+    Möglicherweise brauchen wir doch Ihre Hilfe...{:delay 8D 00}{:clear }Sehen Sie, ich fürchte, NₓLM030 ist immer noch da
+    verliebt in die menschliche Welt.{:delay 27 01}{:clear }Ein voller Probenplan könnte sein
+    sei genau das, was sie braucht{:delay C8 00}{:clear }um nicht mehr über das Leben an der Oberfläche nachzudenken.
+
+  it: |
+    Dopotutto potremmo aver bisogno del tuo aiuto...{:delay 8D 00}{:clear }Vedi, temo che NₓLM030 sia ancora
+    infatuato del mondo umano.{:delay 27 01}{:clear }Un fitto programma di prove potrebbe
+    essere proprio ciò di cui ha bisogno{:delay C8 00}{:clear } per smettere di pensare alla vita in superficie.
+
+  sp: |
+    Es posible que necesitemos tu ayuda después de todo...{:delay 8D 00}{:clear }Verás, me temo que NₓLM030 todavía está
+    enamorado del mundo humano.{:delay 27 01}{:clear }Una apretada agenda de ensayos podría
+    ser justo lo que necesita{:delay C8 00}{:clear }para dejar de pensar en la vida en la superficie.
+
+- id: 5042 #13B2
+  en: |
+    NₓLM030?
+
+  uk: |
+    NₓLM030?
+
+  fr: |
+    NₓLM030?
+
+  gr: |
+    NₓLM030?
+
+  it: |
+    NₓLM030?
+
+  sp: |
+    NₓLM030?
+
+- id: 5046 #13B6
+  en: |
+    No! NₓLM030!
+
+  uk: |
+    No! NₓLM030!
+
+  fr: |
+    Non! NₓLM030!
+
+  gr: |
+    NEIN! NₓLM030!
+
+  it: |
+    NO! NₓLM030!
+
+  sp: |
+    ¡No! NₓLM030!
+
+- id: 5047 #13B7
+  en: |
+    I´ve got an idea,
+    NₓLM050.
+
+  uk: |
+    I´ve got an idea,
+    NₓLM050.
+
+  fr: |
+    J'ai une idée,
+    NₓLM050.
+
+  gr: |
+    Ich habe eine Idee,
+    NₓLM050.
+
+  it: |
+    Ho un'idea
+    NₓLM050.
+
+  sp: |
+    tengo una idea,
+    NₓLM050.
+
+- id: 5049 #13B9
+  en: |
+    I know how to
+    cheer NₓLM030 up!{:delay 60 00}{:clear }C´mon, follow me!
+
+  uk: |
+    I know how to
+    cheer NₓLM030 up!{:delay 60 00}{:clear }C´mon, follow me!
+
+  fr: |
+    Je sais comment
+    Bravo NₓLM030 !{:delay 60 00}{:clear }Allez, suivez-moi !
+
+  gr: |
+    Ich weiß, wie es geht
+    Kopf hoch, NₓLM030!{:delay 60 00}{:clear }Komm, folge mir!
+
+  it: |
+    So come farlo
+    tifo NₓLM030 su!{:delay 60 00}{:clear }Dai, seguimi!
+
+  sp: |
+    yo se como
+    ¡Anima a NₓLM030! {:delay 60 00}{:clear } ¡Vamos, sígueme!
+
+- id: 5053 #13BD
+  en: |
+    {:unk13 C4 00 DD 00}{:unk08 01 01 00}I found it after that storm--
+    And I bet it´s from a shipwreck.{:clear }Don´t ya think NₓLM030´s
+    gonna love it?
+
+  uk: |
+    {:unk13 C4 00 DD 00}{:unk08 01 01 00}I found it after that storm--
+    And I bet it´s from a shipwreck.{:clear }Don´t ya think NₓLM030´s
+    gonna love it?
+
+  fr: |
+    {:unk13 C4 00 DD 00}{:unk08 01 01 00}Je l'ai trouvé après cette tempête--
+    Et je parie que ça vient d'un naufrage.{:clear }Tu ne penses pas que c'est le NₓLM030
+    tu vas adorer ?
+
+  gr: |
+    {:unk13 C4 00 DD 00}{:unk08 01 01 00}Ich habe es nach diesem Sturm gefunden--
+    Und ich wette, es stammt von einem Schiffswrack.{:clear }Glauben Sie nicht, dass es sich um NₓLM030 handelt
+    Wird es dir gefallen?
+
+  it: |
+    {:unk13 C4 00 DD 00}{:unk08 01 01 00}L'ho trovato dopo quel temporale--
+    E scommetto che proviene da un naufragio.{:clear }Non pensi che NₓLM030 sia
+    lo adorerai?
+
+  sp: |
+    {:unk13 C4 00 DD 00}{:unk08 01 01 00}Lo encontré después de esa tormenta--
+    Y apuesto que es de un naufragio.{:clear }No creas que NₓLM030
+    ¿Te va a encantar?
+
+- id: 5058 #13C2
+  en: |
+    NₓLM030!
+
+  uk: |
+    NₓLM030!
+
+  fr: |
+    NₓLM030!
+
+  gr: |
+    NₓLM030!
+
+  it: |
+    NₓLM030!
+
+  sp: |
+    NₓLM030!
+
+- id: 5059 #13C3
+  en: |
+    We´d like ya to come with us, NₓLM030.
+
+  uk: |
+    We´d like ya to come with us, NₓLM030.
+
+  fr: |
+    Nous aimerions que tu viennes avec nous, NₓLM030.
+
+  gr: |
+    Wir möchten, dass du mitkommst, NₓLM030.
+
+  it: |
+    Vorremmo che tu venissi con noi, NₓLM030.
+
+  sp: |
+    Nos gustaría que vinieras con nosotros, NₓLM030.
+
+- id: 5065 #13C9
+  en: |
+    NₓLM030...{:delay 44 00}{:clear }We´re here to help you, you know.
+
+  uk: |
+    NₓLM030...{:delay 44 00}{:clear }We´re here to help you, you know.
+
+  fr: |
+    NₓLM030...{:delay 44 00}{:clear }Nous sommes là pour vous aider, vous savez.
+
+  gr: |
+    NₓLM030...{:delay 44 00}{:clear }Wir sind hier, um Ihnen zu helfen.
+
+  it: |
+    NₓLM030...{:delay 44 00}{:clear }Siamo qui per aiutarti, lo sai.
+
+  sp: |
+    NₓLM030...{:delay 44 00}{:clear }Estamos aquí para ayudarte, ¿sabes?
+
+- id: 5070 #13CE
+  en: |
+    {:unk13 72 01 5A 00}{:unk08 01 00 05}You´re late, NₓLM050.
+    Is something wrong?
+
+  uk: |
+    {:unk13 72 01 5A 00}{:unk08 01 00 05}You´re late, NₓLM050.
+    Is something wrong?
+
+  fr: |
+    {:unk13 72 01 5A 00}{:unk08 01 00 05}Vous êtes en retard, NₓLM050.
+    Quelque chose ne va pas ?
+
+  gr: |
+    {:unk13 72 01 5A 00}{:unk08 01 00 05}Du bist spät dran, NₓLM050.
+    Stimmt etwas nicht?
+
+  it: |
+    {:unk13 72 01 5A 00}{:unk08 01 00 05}Sei in ritardo, NₓLM050.
+    C'è qualcosa che non va?
+
+  sp: |
+    {:unk13 72 01 5A 00}{:unk08 01 00 05}Llegas tarde, NₓLM050.
+    ¿Pasa algo mal?
+
+- id: 5076 #13D4
+  en: |
+    {:unk13 8C 00 2C 01}{:unk08 01 01 01}Will it get NₓLM030´s mind
+    off the human world?
+
+  uk: |
+    {:unk13 8C 00 2C 01}{:unk08 01 01 01}Will it get NₓLM030´s mind
+    off the human world?
+
+  fr: |
+    {:unk13 8C 00 2C 01}{:unk08 01 01 01}Est-ce que cela attirera l'esprit de NₓLM030
+    hors du monde humain ?
+
+  gr: |
+    {:unk13 8C 00 2C 01}{:unk08 01 01 01}Wird es NₓLM030 in den Sinn bringen?
+    aus der menschlichen Welt?
+
+  it: |
+    {:unk13 8C 00 2C 01}{:unk08 01 01 01}Conquisterà la mente di NₓLM030
+    fuori dal mondo umano?
+
+  sp: |
+    {:unk13 8C 00 2C 01}{:unk08 01 01 01}¿Entrará en la mente de NₓLM030?
+    fuera del mundo humano?
+
+- id: 5085 #13DD
+  en: |
+    {:unk13 2C 01 2C 01}{:unk08 01 01 01}Hey, it´s NₓLM050.
+
+  uk: |
+    {:unk13 2C 01 2C 01}{:unk08 01 01 01}Hey, it´s NₓLM050.
+
+  fr: |
+    {:unk13 2C 01 2C 01}{:unk08 01 01 01}Hé, c'est NₓLM050.
+
+  gr: |
+    {:unk13 2C 01 2C 01}{:unk08 01 01 01}Hey, es ist NₓLM050.
+
+  it: |
+    {:unk13 2C 01 2C 01}{:unk08 01 01 01}Ehi, sono NₓLM050.
+
+  sp: |
+    {:unk13 2C 01 2C 01}{:unk08 01 01 01}Hola, es NₓLM050.
+
+- id: 5092 #13E4
+  en: |
+    So what do you think, NₓLM030?
+
+  uk: |
+    So what do you think, NₓLM030?
+
+  fr: |
+    Alors qu’en pensez-vous, NₓLM030 ?
+
+  gr: |
+    Was denken Sie also, NₓLM030?
+
+  it: |
+    Allora cosa ne pensi, NₓLM030?
+
+  sp: |
+    Entonces, ¿qué opinas, NₓLM030?
+
+- id: 5093 #13E5
+  en: |
+    Oh, I think it´s a great song, NₓLM050.{:delay 7E 00}{:clear }It´s just...
+    it´s not what I wanna sing.
+
+  uk: |
+    Oh, I think it´s a great song, NₓLM050.{:delay 7E 00}{:clear }It´s just...
+    it´s not what I wanna sing.
+
+  fr: |
+    Oh, je pense que c'est une super chanson, NₓLM050.{:delay 7E 00}{:clear }C'est juste...
+    ce n'est pas ce que je veux chanter.
+
+  gr: |
+    Oh, ich finde es ein tolles Lied, NₓLM050.{:delay 7E 00}{:clear }Es ist einfach...
+    Es ist nicht das, was ich singen möchte.
+
+  it: |
+    Oh, penso che sia una canzone fantastica, NₓLM050.{:delay 7E 00}{:clear }È semplicemente...
+    non è quello che voglio cantare.
+
+  sp: |
+    Oh, creo que es una gran canción, NₓLM050.{:delay 7E 00}{:clear }Es simplemente...
+    No es lo que quiero cantar.
+
+- id: 5097 #13E9
+  en: |
+    A-NₓLM030!
+
+  uk: |
+    A-NₓLM030!
+
+  fr: |
+    A-NₓLM030 !
+
+  gr: |
+    A-NₓLM030!
+
+  it: |
+    A-NₓLM030!
+
+  sp: |
+    ¡A-NₓLM030!
+
+- id: 5100 #13EC
+  en: |
+    NₓLM030´s in love with a human!?
+
+  uk: |
+    NₓLM030´s in love with a human!?
+
+  fr: |
+    NₓLM030 est amoureux d'un humain !?
+
+  gr: |
+    NₓLM030 ist in einen Menschen verliebt!?
+
+  it: |
+    NₓLM030 è innamorato di un essere umano!?
+
+  sp: |
+    ¿¡NₓLM030 está enamorado de un humano!?
+
+- id: 5112 #13F8
+  en: |
+    This is great, PₓEX100. I know he´ll
+    be happy to have this back.
+
+  uk: |
+    This is great, PₓEX100. I know he´ll
+    be happy to have this back.
+
+  fr: |
+    C'est génial, PₓEX100. Je sais qu'il le fera
+    je serai heureux de retrouver ça.
+
+  gr: |
+    Das ist großartig, PₓEX100. Ich weiß, dass er es tun wird
+    sei froh, das wieder zu haben.
+
+  it: |
+    È fantastico, PₓEX100. Lo so
+    sii felice di riaverlo indietro.
+
+  sp: |
+    Esto es genial, PₓEX100. sé que lo hará
+    Estaré feliz de tener esto de vuelta.
+
+- id: 5115 #13FB
+  en: |
+    NₓLM030, you know how dangerous humans are!
+
+  uk: |
+    NₓLM030, you know how dangerous humans are!
+
+  fr: |
+    NₓLM030, vous savez à quel point les humains sont dangereux !
+
+  gr: |
+    NₓLM030, Sie wissen, wie gefährlich Menschen sind!
+
+  it: |
+    NₓLM030, sai quanto sono pericolosi gli umani!
+
+  sp: |
+    NₓLM030, ¡sabes lo peligrosos que somos los humanos!
+
+- id: 5122 #1402
+  en: |
+    {:unk13 40 01 54 01}{:unk08 01 01 03}NₓLM030, you poor child!
+
+  uk: |
+    {:unk13 40 01 54 01}{:unk08 01 01 03}NₓLM030, you poor child!
+
+  fr: |
+    {:unk13 40 01 54 01}{:unk08 01 01 03}NₓLM030, pauvre enfant !
+
+  gr: |
+    {:unk13 40 01 54 01}{:unk08 01 01 03}NₓLM030, du armes Kind!
+
+  it: |
+    {:unk13 40 01 54 01}{:unk08 01 01 03}NₓLM030, povero bambino!
+
+  sp: |
+    {:unk13 40 01 54 01}{:unk08 01 01 03}NₓLM030, ¡pobre niño!
+
+- id: 5123 #1403
+  en: |
+    {:unk13 B3 00 42 00}{:unk08 01 00 05}You´re NₓLM270--the sea witch!
+    Didn´t my father banish you?
+
+  uk: |
+    {:unk13 B3 00 42 00}{:unk08 01 00 05}You´re NₓLM270--the sea witch!
+    Didn´t my father banish you?
+
+  fr: |
+    {:unk13 B3 00 42 00}{:unk08 01 00 05}Vous êtes NₓLM270, la sorcière des mers !
+    Mon père ne t'a-t-il pas banni ?
+
+  gr: |
+    {:unk13 B3 00 42 00}{:unk08 01 00 05}Du bist NₓLM270 – die Meereshexe!
+    Hat mein Vater dich nicht verbannt?
+
+  it: |
+    {:unk13 B3 00 42 00}{:unk08 01 00 05}Sei NₓLM270, la strega del mare!
+    Mio padre non ti ha bandito?
+
+  sp: |
+    {:unk13 B3 00 42 00}{:unk08 01 00 05}Eres NₓLM270, ¡la bruja del mar!
+    ¿No te desterró mi padre?
+
+- id: 5132 #140C
+  en: |
+    {:unk13 63 01 82 00}{:unk08 01 00 06}Dis is terrible! NₓLM060!
+    You gotta go tell de King!
+
+  uk: |
+    {:unk13 63 01 82 00}{:unk08 01 00 06}Dis is terrible! NₓLM060!
+    You gotta go tell de King!
+
+  fr: |
+    {:unk13 63 01 82 00}{:unk08 01 00 06}Dis est terrible ! NₓLM060!
+    Tu dois aller le dire à De King !
+
+  gr: |
+    {:unk13 63 01 82 00}{:unk08 01 00 06}Dis ist schrecklich! NₓLM060!
+    Du musst es de King sagen!
+
+  it: |
+    {:unk13 63 01 82 00}{:unk08 01 00 06}Dis è terribile! NₓLM060!
+    Devi andare a dirlo a de King!
+
+  sp: |
+    {:unk13 63 01 82 00}{:unk08 01 00 06}¡Esto es terrible! NₓLM060!
+    ¡Tienes que ir a decírselo a De King!
+
+- id: 5139 #1413
+  en: |
+    {:unk13 D6 00 44 00}{:unk08 01 01 05}I suppose you might find
+    my terms a little tough.{:clear }After all, you ARE King
+    NₓLM040ₓRTN´s daughter.{:clear }Adored by all of LM!{:clear }Why, you´re practically
+    guaranteed a happy life.{:clear }Are you sure you won´t
+    listen to your daddy?{:clear }All it´ll cost you is
+    your true love.{:clear }Come on, sweetie pie.
+    This is your last chance.{:clear }But far be it from little old
+    me to twist your arm.
+
+  uk: |
+    {:unk13 D6 00 44 00}{:unk08 01 01 05}I suppose you might find
+    my terms a little tough.{:clear }After all, you ARE King
+    NₓLM040ₓRTN´s daughter.{:clear }Adored by all of LM!{:clear }Why, you´re practically
+    guaranteed a happy life.{:clear }Are you sure you won´t
+    listen to your daddy?{:clear }All it´ll cost you is
+    your true love.{:clear }Come on, sweetie pie.
+    This is your last chance.{:clear }But far be it from little old
+    me to twist your arm.
+
+  fr: |
+    {:unk13 D6 00 44 00}{:unk08 01 01 05}Je suppose que vous pourriez trouver
+    mes conditions sont un peu dures.{:clear }Après tout, tu es roi
+    La fille de NₓLM040ₓRTN.{:clear }Adorée par tout LM !{:clear }Eh bien, tu es pratiquement
+    garanti une vie heureuse.{:clear }Êtes-vous sûr de ne pas le faire
+    écoute ton papa ?{:clear }Tout ce que ça te coûtera c'est
+    ton véritable amour.{:clear }Allez, ma chérie.
+    C'est votre dernière chance.{:clear }Mais loin d'être un petit vieux
+    je vais te tordre le bras.
+
+  gr: |
+    {:unk13 D6 00 44 00}{:unk08 01 01 05}Ich nehme an, Sie finden es vielleicht
+    Meine Bedingungen sind etwas streng.{:clear }Immerhin bist du König
+    Tritons Tochter.{:clear }Von ganz LM verehrt!{:clear }Na ja, das bist du praktisch
+    Garantiert ein glückliches Leben.{:clear }Sind Sie sicher, dass Sie das nicht tun werden?
+    Hören Sie auf Ihren Vater?{:clear }Alles, was es Sie kosten wird, ist
+    deine wahre Liebe.{:clear }Komm schon, Süße.
+    Das ist deine letzte Chance.{:clear }Aber es ist noch lange nicht alt
+    Ich soll dir den Arm verdrehen.
+
+  it: |
+    {:unk13 D6 00 44 00}{:unk08 01 01 05}Suppongo che potresti trovarlo
+    le mie condizioni sono un po' dure.{:clear }Dopo tutto, tu SEI il Re
+    La figlia di Tritone.{:clear }Adorata da tutti gli LM!{:clear }Perché, sei praticamente
+    ti garantiamo una vita felice.{:clear }Sei sicuro di no
+    ascolti il tuo papà?{:clear }Tutto quello che ti costerà è
+    il tuo vero amore.{:clear }Dai, tesoro.
+    Questa è la tua ultima possibilità.{:clear }Ma lungi dall'essere una cosa vecchia
+    di torcerti il braccio.
+
+  sp: |
+    {:unk13 D6 00 44 00}{:unk08 01 01 05}Supongo que podrías encontrar
+    mis términos son un poco duros.{:clear }Después de todo, tú ERES Rey
+    La hija de Tritón.{:clear }¡Adorada por todo LM!{:clear }Pues, prácticamente eres
+    Garantiza una vida feliz.{:clear }¿Estás seguro de que no lo harás?
+    ¿Escuchas a tu papá?{:clear }Todo lo que te costará es
+    tu verdadero amor.{:clear }Vamos, cariño.
+    Esta es tu última oportunidad.{:clear }Pero lejos de ser un pequeño
+    que te torciera el brazo.
+
+- id: 5140 #1414
+  en: |
+    {:unk13 72 01 50 00}{:unk08 01 00 05}Don´t listen
+    to her, NₓLM030!
+
+  uk: |
+    {:unk13 72 01 50 00}{:unk08 01 00 05}Don´t listen
+    to her, NₓLM030!
+
+  fr: |
+    {:unk13 72 01 50 00}{:unk08 01 00 05}Ne pas écouter
+    à elle, NₓLM030 !
+
+  gr: |
+    {:unk13 72 01 50 00}{:unk08 01 00 05}Hör nicht zu
+    zu ihr, NₓLM030!
+
+  it: |
+    {:unk13 72 01 50 00}{:unk08 01 00 05}Non ascoltare
+    a lei, NₓLM030!
+
+  sp: |
+    {:unk13 72 01 50 00}{:unk08 01 00 05}No escuches
+    para ella, NₓLM030!
+
+- id: 5147 #141B
+  en: |
+    NₓLM030! Don´t!
+
+  uk: |
+    NₓLM030! Don´t!
+
+  fr: |
+    NₓLM030! Ne le faites pas!
+
+  gr: |
+    NₓLM030! Nicht!
+
+  it: |
+    NₓLM030! Non!
+
+  sp: |
+    NₓLM030! ¡No!
+
+- id: 5148 #141C
+  en: |
+    PₓEX100, please!
+    You got to stop her, mon!
+
+  uk: |
+    PₓEX100, please!
+    You got to stop her, mon!
+
+  fr: |
+    PₓEX100, s'il vous plaît !
+    Tu dois l'arrêter, mon gars !
+
+  gr: |
+    PₓEX100, bitte!
+    Du musst sie aufhalten, Mann!
+
+  it: |
+    PₓEX100, per favore!
+    Devi fermarla, amico!
+
+  sp: |
+    ¡PₓEX100, por favor!
+    ¡Tienes que detenerla, amigo!
+
+- id: 5167 #142F
+  en: |
+    {:unk13 AA 00 2C 01}{:unk08 01 01 01}We could make NₓLM270
+    fix all of this.
+
+  uk: |
+    {:unk13 AA 00 2C 01}{:unk08 01 01 01}We could make NₓLM270
+    fix all of this.
+
+  fr: |
+    {:unk13 AA 00 2C 01}{:unk08 01 01 01}Nous pourrions fabriquer du NₓLM270
+    arrange tout ça.
+
+  gr: |
+    {:unk13 AA 00 2C 01}{:unk08 01 01 01}Wir könnten NₓLM270 herstellen
+    das alles reparieren.
+
+  it: |
+    {:unk13 AA 00 2C 01}{:unk08 01 01 01}Potremmo realizzare NₓLM270
+    sistemare tutto questo.
+
+  sp: |
+    {:unk13 AA 00 2C 01}{:unk08 01 01 01}Podríamos hacer NₓLM270
+    arreglar todo esto.
+
+- id: 5170 #1432
+  en: |
+    {:unk13 76 01 46 00}{:unk08 01 01 05}Hmm...
+    You may be right.{:clear }It´s gotta be better
+    dan doing nothin´.{:clear }Can I trust you to
+    take care of NₓLM270?
+
+  uk: |
+    {:unk13 76 01 46 00}{:unk08 01 01 05}Hmm...
+    You may be right.{:clear }It´s gotta be better
+    dan doing nothin´.{:clear }Can I trust you to
+    take care of NₓLM270?
+
+  fr: |
+    {:unk13 76 01 46 00}{:unk08 01 01 05}Hmm...
+    Vous avez peut-être raison.{:clear }Ça doit être mieux
+    et je ne fais rien.{:clear }Puis-je te faire confiance pour
+    prendre soin du NₓLM270 ?
+
+  gr: |
+    {:unk13 76 01 46 00}{:unk08 01 01 05}Hmm...
+    Möglicherweise haben Sie recht.{:clear }Es muss besser sein
+    Dann tue ich nichts.{:clear }Kann ich dir vertrauen?
+    kümmern sich um NₓLM270?
+
+  it: |
+    {:unk13 76 01 46 00}{:unk08 01 01 05}Hmm...
+    Potresti avere ragione.{:clear }Dev'essere migliore
+    e non fare niente.{:clear }Posso fidarmi di te
+    prendersi cura di NₓLM270?
+
+  sp: |
+    {:unk13 76 01 46 00}{:unk08 01 01 05}Hmm...
+    Puede que tengas razón.{:clear }Tiene que ser mejor
+    dan sin hacer nada.{:clear }¿Puedo confiar en ti para
+    cuidar de NₓLM270?
+
+- id: 5172 #1434
+  en: |
+    Hey!
+    Where´s NₓLM050?
+
+  uk: |
+    Hey!
+    Where´s NₓLM050?
+
+  fr: |
+    Hé!
+    Où est le NₓLM050 ?
+
+  gr: |
+    Hey!
+    Wo ist NₓLM050?
+
+  it: |
+    EHI!
+    Dov'è NₓLM050?
+
+  sp: |
+    ¡Ey!
+    ¿Dónde está NₓLM050?
+
+- id: 5174 #1436
+  en: |
+    I wonder if it´s about NₓLM030.
+
+  uk: |
+    I wonder if it´s about NₓLM030.
+
+  fr: |
+    Je me demande s'il s'agit du NₓLM030.
+
+  gr: |
+    Ich frage mich, ob es um NₓLM030 geht.
+
+  it: |
+    Mi chiedo se si tratti di NₓLM030.
+
+  sp: |
+    Me pregunto si se trata de NₓLM030.
+
+- id: 5176 #1438
+  en: |
+    What about NₓLM270?
+
+  uk: |
+    What about NₓLM270?
+
+  fr: |
+    Qu’en est-il du NₓLM270 ?
+
+  gr: |
+    Was ist mit NₓLM270?
+
+  it: |
+    Che ne dici di NₓLM270?
+
+  sp: |
+    ¿Qué pasa con el NₓLM270?
+
+- id: 5178 #143A
+  en: |
+    Well, how´s NₓLM030 doing? She´s only
+    got until sunset tomorrow, right?
+
+  uk: |
+    Well, how´s NₓLM030 doing? She´s only
+    got until sunset tomorrow, right?
+
+  fr: |
+    Eh bien, comment va le NₓLM030 ? Elle est seulement
+    j'ai jusqu'au coucher du soleil demain, non ?
+
+  gr: |
+    Na, wie geht es NₓLM030? Sie ist nur
+    Noch bis morgen Sonnenuntergang, oder?
+
+  it: |
+    Bene, come va NₓLM030? Lei è solo
+    ho tempo fino al tramonto di domani, vero?
+
+  sp: |
+    Bueno, ¿cómo va el NₓLM030? ella es solo
+    Tenemos hasta el atardecer de mañana, ¿verdad?
+
+- id: 5184 #1440
+  en: |
+    Well, I think we oughta get back
+    to lookin´ for NₓLM270.
+
+  uk: |
+    Well, I think we oughta get back
+    to lookin´ for NₓLM270.
+
+  fr: |
+    Eh bien, je pense que nous devrions revenir
+    chercher du NₓLM270.
+
+  gr: |
+    Nun, ich denke, wir sollten zurückkommen
+    auf der Suche nach NₓLM270.
+
+  it: |
+    Beh, penso che dovremmo tornare indietro
+    cercare NₓLM270.
+
+  sp: |
+    Bueno, creo que deberíamos regresar.
+    a buscar NₓLM270.
+
+- id: 5186 #1442
+  en: |
+    No sign of NₓLM270 anywhere...
+
+  uk: |
+    No sign of NₓLM270 anywhere...
+
+  fr: |
+    Aucun signe de NₓLM270 nulle part...
+
+  gr: |
+    Nirgendwo eine Spur von NₓLM270...
+
+  it: |
+    Nessun segno di NₓLM270 da nessuna parte...
+
+  sp: |
+    No hay señales de NₓLM270 por ninguna parte...
+
+- id: 5189 #1445
+  en: |
+    NₓLM030´s been crying for a long time.
+
+  uk: |
+    NₓLM030´s been crying for a long time.
+
+  fr: |
+    NₓLM030 pleure depuis longtemps.
+
+  gr: |
+    NₓLM030 hat schon lange geweint.
+
+  it: |
+    NₓLM030 piange da molto tempo.
+
+  sp: |
+    NₓLM030 lleva mucho tiempo llorando.
+
+- id: 5193 #1449
+  en: |
+    {:unk13 FA 00 54 01}It´s NₓLM270! She...she must´ve turned
+    herself into that girl!
+
+  uk: |
+    {:unk13 FA 00 54 01}It´s NₓLM270! She...she must´ve turned
+    herself into that girl!
+
+  fr: |
+    {:unk13 FA 00 54 01}C'est NₓLM270 ! Elle... elle a dû se retourner
+    elle-même dans cette fille !
+
+  gr: |
+    {:unk13 FA 00 54 01}Es ist NₓLM270! Sie... sie muss sich umgedreht haben
+    sich in dieses Mädchen hinein!
+
+  it: |
+    {:unk13 FA 00 54 01}È NₓLM270! Lei... deve essersi girata
+    se stessa in quella ragazza!
+
+  sp: |
+    {:unk13 FA 00 54 01}¡Es NₓLM270! Ella... ella debe haberse vuelto
+    ella misma en esa chica!
+
+- id: 5200 #1450
+  en: |
+    Oh, NₓLM030. I´m sorry I didn´t
+    figure it out sooner.{:delay 4A 01}{:clear }You´re the one I love.
+
+  uk: |
+    Oh, NₓLM030. I´m sorry I didn´t
+    figure it out sooner.{:delay 4A 01}{:clear }You´re the one I love.
+
+  fr: |
+    Oh, NₓLM030. Je suis désolé de ne pas l'avoir fait
+    découvre-le plus tôt.{:delay 4A 01}{:clear }Tu es celui que j'aime.
+
+  gr: |
+    Oh, NₓLM030. Es tut mir leid, dass ich es nicht getan habe
+    Finde es früher heraus.{:delay 4A 01}{:clear }Du bist derjenige, den ich liebe.
+
+  it: |
+    Oh, NₓLM030. Mi dispiace di non averlo fatto
+    scoprilo prima.{:delay 4A 01}{:clear }Sei tu la persona che amo.
+
+  sp: |
+    Ah, NₓLM030. Lo siento, no lo hice
+    descúbrelo antes.{:delay 4A 01}{:clear }Tú eres a quien amo.
+
+- id: 5205 #1455
+  en: |
+    NₓLM030!
+
+  uk: |
+    NₓLM030!
+
+  fr: |
+    NₓLM030!
+
+  gr: |
+    NₓLM030!
+
+  it: |
+    NₓLM030!
+
+  sp: |
+    NₓLM030!
+
+- id: 5206 #1456
+  en: |
+    Command 230!
+
+  uk: |
+    Command 230!
+
+  fr: |
+    Commande 230 !
+
+  gr: |
+    Befehls 230!
+
+  it: |
+    Comando 230!
+
+  sp: |
+    ¡Comando 230!
+
+- id: 5216 #1460
+  en: |
+    Wait, NₓLM270...{:delay 66 00}{:clear }You win. Just promise you´ll
+    let my daughter go.
+
+  uk: |
+    Wait, NₓLM270...{:delay 66 00}{:clear }You win. Just promise you´ll
+    let my daughter go.
+
+  fr: |
+    Attendez, NₓLM270...{:delay 66 00}{:clear }Vous gagnez. Promets-moi juste que tu le feras
+    laisse ma fille partir.
+
+  gr: |
+    Warten Sie, NₓLM270...{:delay 66 00}{:clear }Sie haben gewonnen. Versprich es einfach
+    lass meine Tochter gehen.
+
+  it: |
+    Aspetta, NₓLM270...{:delay 66 00}{:clear }Hai vinto. Promettilo e basta
+    lascia andare mia figlia.
+
+  sp: |
+    Espera, NₓLM270...{:delay 66 00}{:clear }Tú ganas. Sólo prométeme que lo harás
+    Deja ir a mi hija.
+
+- id: 5231 #146F
+  en: |
+    It´s over, NₓLM270!
+
+  uk: |
+    It´s over, NₓLM270!
+
+  fr: |
+    C'est fini, NₓLM270 !
+
+  gr: |
+    Es ist vorbei, NₓLM270!
+
+  it: |
+    È finita, NₓLM270!
+
+  sp: |
+    ¡Se acabó, NₓLM270!
+
+- id: 5235 #1473
+  en: |
+    NₓLM030?
+
+  uk: |
+    NₓLM030?
+
+  fr: |
+    NₓLM030?
+
+  gr: |
+    NₓLM030?
+
+  it: |
+    NₓLM030?
+
+  sp: |
+    NₓLM030?
+
+- id: 5248 #1480
+  en: |
+    {:unk13 8C 00 2C 01}{:unk08 01 00 02}How´d it go with
+    your father, NₓLM030?
+
+  uk: |
+    {:unk13 8C 00 2C 01}{:unk08 01 00 02}How´d it go with
+    your father, NₓLM030?
+
+  fr: |
+    {:unk13 8C 00 2C 01}{:unk08 01 00 02}Comment ça s'est passé avec
+    ton père, NₓLM030 ?
+
+  gr: |
+    {:unk13 8C 00 2C 01}{:unk08 01 00 02}Wie ist es gelaufen?
+    Dein Vater, NₓLM030?
+
+  it: |
+    {:unk13 8C 00 2C 01}{:unk08 01 00 02}Com'è andata?
+    tuo padre, NₓLM030?
+
+  sp: |
+    {:unk13 8C 00 2C 01}{:unk08 01 00 02}¿Cómo te fue?
+    tu padre, NₓLM030?
+
+- id: 5251 #1483
+  en: |
+    {:unk13 C8 00 50 00}{:unk08 01 00 05}I almost forgot, NₓLM050!{:clear }NₓLM040ₓRTN said this year´s
+    festival is so important{:clear }that the musical better
+    be your best ever!
+
+  uk: |
+    {:unk13 C8 00 50 00}{:unk08 01 00 05}I almost forgot, NₓLM050!{:clear }NₓLM040ₓRTN said this year´s
+    festival is so important{:clear }that the musical better
+    be your best ever!
+
+  fr: |
+    {:unk13 C8 00 50 00}{:unk08 01 00 05}J'ai presque oublié, NₓLM050 !{:clear }Le roi NₓLM040ₓRTN a dit que cette année
+    le festival est si important{:clear }que la comédie musicale est meilleure
+    soyez le meilleur de votre vie !
+
+  gr: |
+    {:unk13 C8 00 50 00}{:unk08 01 00 05}Ich hätte es fast vergessen, NₓLM050!{:clear }König NₓLM040ₓRTN sagte dieses Jahr
+    Festival ist so wichtig{:clear }dass das Musical besser wird
+    Sei dein Bestes!
+
+  it: |
+    {:unk13 C8 00 50 00}{:unk08 01 00 05}Quasi dimenticavo, NₓLM050!{:clear }NₓLM040ₓRTN ha detto che quest'anno
+    il festival è così importante{:clear }che il musical è migliore
+    sii il migliore di sempre!
+
+  sp: |
+    {:unk13 C8 00 50 00}{:unk08 01 00 05}Casi lo olvido, NₓLM050!{:clear }El Rey Tritón dijo que este año
+    festival es tan importante{:clear }que el musical mejor
+    ¡sé el mejor de todos!
+
+- id: 5262 #148E
+  en: |
+    PₓEX100, what´s happening?
+
+  uk: |
+    PₓEX100, what´s happening?
+
+  fr: |
+    PₓEX100, que se passe-t-il ?
+
+  gr: |
+    PₓEX100, was ist los?
+
+  it: |
+    PₓEX100, cosa sta succedendo?
+
+  sp: |
+    PₓEX100, ¿qué está pasando?
+
+- id: 5273 #1499
+  en: |
+    Command 373 Tutorial
+
+  uk: |
+    Command 373 Tutorial
+
+  fr: |
+    Tutoriel Commande 373
+
+  gr: |
+    Befehls 373-Tutorial
+
+  it: |
+    Esercitazione con Comando 373
+
+  sp: |
+    Tutorial de Comando 373
+
+- id: 5314 #14C2
+  en: |
+    NₓLM270´s Revenge
+
+  uk: |
+    NₓLM270´s Revenge
+
+  fr: |
+    La vengeance du NₓLM270
+
+  gr: |
+    Die Rache des NₓLM270
+
+  it: |
+    La vendetta di NₓLM270
+
+  sp: |
+    La venganza de NₓLM270
+
+- id: 5323 #14CB
+  en: |
+    Go for the high score
+    by lifting NₓLM030´s mood.
+
+  uk: |
+    Go for the high score
+    by lifting NₓLM030´s mood.
+
+  fr: |
+    Visez le meilleur score
+    en remontant l'humeur de NₓLM030.
+
+  gr: |
+    Streben Sie nach dem Highscore
+    indem es die Stimmung von NₓLM030 hebt.
+
+  it: |
+    Punta al punteggio più alto
+    sollevando l'umore di NₓLM030.
+
+  sp: |
+    Ve por la puntuación más alta
+    levantando el ánimo de NₓLM030.
+
+- id: 5326 #14CE
+  en: |
+    Defeat NₓLM270!
+
+  uk: |
+    Defeat NₓLM270!
+
+  fr: |
+    Battez NₓLM270 !
+
+  gr: |
+    Besiege NₓLM270!
+
+  it: |
+    Sconfiggi NₓLM270!
+
+  sp: |
+    ¡Derrota a NₓLM270!
+
+- id: 6434 #1922
+  en: |
+    {:unk13 04 01 54 01}{:unk08 01 01 01}We gonna stay right here
+    and take care of NₓLM030.
+    Dat´s what we gonna do.
+
+  uk: |
+    {:unk13 04 01 54 01}{:unk08 01 01 01}We gonna stay right here
+    and take care of NₓLM030.
+    Dat´s what we gonna do.
+
+  fr: |
+    {:unk13 04 01 54 01}{:unk08 01 01 01}Nous allons rester ici
+    et prenez soin de NₓLM030.
+    C'est ce qu'on va faire.
+
+  gr: |
+    {:unk13 04 01 54 01}{:unk08 01 01 01}Wir bleiben hier
+    und kümmern Sie sich um NₓLM030.
+    Das werden wir tun.
+
+  it: |
+    {:unk13 04 01 54 01}{:unk08 01 01 01}Restiamo qui
+    e prenditi cura di NₓLM030.
+    Questo è quello che faremo.
+
+  sp: |
+    {:unk13 04 01 54 01}{:unk08 01 01 01}Nos quedaremos aquí
+    y cuida NₓLM030.
+    Eso es lo que vamos a hacer.
+
+- id: 7938 #1F02
+  en: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}Okay, PₓEX020. Your turn.
+    You do just like PₓEX100.
+    Den he see what you got.
+
+  uk: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}Okay, PₓEX020. Your turn.
+    You do just like PₓEX100.
+    Den he see what you got.
+
+  fr: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}D'accord, PₓEX020. À votre tour.
+    Vous aimez le PₓEX100.
+    Alors il voit ce que tu as.
+
+  gr: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}Okay, PₓEX020. Du bist dran.
+    Ihnen gefällt PₓEX100 einfach.
+    Dann sieht er, was du hast.
+
+  it: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}Ok, PₓEX020. Il tuo turno.
+    Ti piace proprio PₓEX100.
+    Poi ha visto cosa hai.
+
+  sp: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}Está bien, PₓEX020. Tu turno.
+    Te gusta PₓEX100.
+    Luego verá lo que tienes.
+
+- id: 7939 #1F03
+  en: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}PₓEX030, it´s you, now.
+    You think you can do better?
+
+  uk: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}PₓEX030, it´s you, now.
+    You think you can do better?
+
+  fr: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}PₓEX030, c'est toi, maintenant.
+    Vous pensez pouvoir faire mieux ?
+
+  gr: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}PₓEX030, jetzt bist du es.
+    Glaubst du, du kannst es besser machen?
+
+  it: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}PₓEX030, sei tu, adesso.
+    Pensi di poter fare di meglio?
+
+  sp: |
+    {:unk13 40 01 2C 01}{:unk08 01 01 00}PₓEX030, eres tú, ahora.
+    ¿Crees que puedes hacerlo mejor?
+
+- id: 7940 #1F04
+  en: |
+    {:unk13 04 01 6E 00}{:unk08 01 01 05}Dis time you gonna dance with NₓLM030!
+    Remember, don´t miss de beat!
+
+  uk: |
+    {:unk13 04 01 6E 00}{:unk08 01 01 05}Dis time you gonna dance with NₓLM030!
+    Remember, don´t miss de beat!
+
+  fr: |
+    {:unk13 04 01 6E 00}{:unk08 01 01 05}Il est temps que tu danses avec NₓLM030 !
+    N'oubliez pas, ne manquez pas le rythme !
+
+  gr: |
+    {:unk13 04 01 6E 00}{:unk08 01 01 05}Es ist Zeit, dass du mit NₓLM030 tanzt!
+    Denken Sie daran, verpassen Sie den Beat nicht!
+
+  it: |
+    {:unk13 04 01 6E 00}{:unk08 01 01 05}È ora di ballare con NₓLM030!
+    Ricorda, non perdere il ritmo!
+
+  sp: |
+    {:unk13 04 01 6E 00}{:unk08 01 01 05}¡Es hora de que bailes con NₓLM030!
+    Recuerda, ¡no te pierdas el ritmo!
+
+- id: 8044 #1F6C
+  en: |
+    Please, NₓLM030...
+    You can come out now--it´s okay.
+
+  uk: |
+    Please, NₓLM030...
+    You can come out now--it´s okay.
+
+  fr: |
+    S'il vous plaît, NₓLM030...
+    Vous pouvez sortir maintenant, ce n'est pas grave.
+
+  gr: |
+    Bitte, NₓLM030...
+    Du kannst jetzt rauskommen, es ist okay.
+
+  it: |
+    Per favore, NₓLM030...
+    Puoi uscire adesso: va tutto bene.
+
+  sp: |
+    Por favor, NₓLM030...
+    Puedes salir ahora, está bien.
+
+- id: 8045 #1F6D
+  en: |
+    You see, Eric...this is
+    why I went to NₓLM270.
+
+  uk: |
+    You see, Eric...this is
+    why I went to NₓLM270.
+
+  fr: |
+    Tu vois, Eric... c'est
+    pourquoi je suis allé au NₓLM270.
+
+  gr: |
+    Siehst du, Eric ... das ist
+    warum ich mich für NₓLM270 entschieden habe.
+
+  it: |
+    Vedi, Eric... questo è
+    perché sono andato a NₓLM270.
+
+  sp: |
+    Verás, Eric... esto es
+    por qué fui a NₓLM270.
+
+- id: 8867 #22A3
+  en: |
+    So help me NₓLM030, I am going
+    to get through to you.
+
+  uk: |
+    So help me NₓLM030, I am going
+    to get through to you.
+
+  fr: |
+    Alors aide-moi NₓLM030, j'y vais
+    pour vous joindre.
+
+  gr: |
+    Also hilf mir NₓLM030, ich gehe
+    um zu dir durchzudringen.
+
+  it: |
+    Allora aiutami NₓLM030, vado
+    per arrivare a te.
+
+  sp: |
+    Así que ayúdame NₓLM030, voy
+    para comunicarme contigo.
+
+- id: 8921 #22D9
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 and NₓLM251!{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 and NₓLM251!{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 et NₓLM251!{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 und NₓLM251!{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}PROT1__NₓLM250 e NₓLM251!{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 y NₓLM251!{:unk0e 00}
+
+- id: 8933 #22E5
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 and NₓLM251!{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 and NₓLM251!{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 et NₓLM251!{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 und NₓLM251!{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}PROT1__NₓLM250 e NₓLM251!{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM250 y NₓLM251!{:unk0e 00}
+
+- id: 8938 #22EA
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Right now! Mommy needs you.{:unk0e 00}{:delay DB 00}{:clear }{:unk0e 0A}Command 719 those stupid fools, make them writhe!{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Right now! Mommy needs you.{:unk0e 00}{:delay DB 00}{:clear }{:unk0e 0A}Command 719 those stupid fools, make them writhe!{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Maintenant ! Maman a besoin de toi.{:unk0e 00}{:delay DB 00}{:clear }{:unk0e 0A}Command 719 ces imbéciles, fais-les se tordre !{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Im Moment! Mama braucht dich.{:unk0e 00}{:delay DB 00}{:clear }{:unk0e 0A}Befehls 719 Diese dummen Idioten, lass sie sich winden!{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Adesso! La mamma ha bisogno di te.{:unk0e 00}{:delay DB 00}{:clear }{:unk0e 0A}Comando ID 719 quegli stupidi stupidi, falli contorcere!{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}¡Ahora mismo! Mami te necesita.{:unk0e 00}{:delay DB 00}{:clear }{:unk0e 0A}Command 719 ¡Esos estúpidos tontos, hazlos retorcerse!{:unk0e 00}
+
+- id: 8939 #22EB
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Command 719 those stupid fools, make them writhe!{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Command 719 those stupid fools, make them writhe!{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Commande 719 ces imbéciles, faites-les se tordre !{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Befehls 719 Diese dummen Idioten, lass sie sich winden!{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Comando ID 719 quegli stupidi stupidi, fateli contorcere!{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Command 719 ¡Esos estúpidos tontos, hazlos retorcerse!{:unk0e 00}
+
+- id: 8942 #22EE
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Command 392 and sea have come together,{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Command 392 and sea have come together,{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Command 392 et la mer se sont réunis,{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Befehls 392 und Meer sind zusammengekommen,{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Il comando ID 392 e il mare si sono uniti,{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}El Comando 392 y el mar se han unido,{:unk0e 00}
+
+- id: 8946 #22F2
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Our dear princess, NₓLM030,{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Our dear princess, NₓLM030,{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Notre chère princesse, NₓLM030,{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Unsere liebe Prinzessin, NₓLM030,{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}La nostra cara principessa, NₓLM030,{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Nuestra querida princesa, NₓLM030,{:unk0e 00}
+
+- id: 8956 #22FC
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Come take a bow: PₓEX020{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Come take a bow: PₓEX020{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Viens saluer : PₓEX020{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Komm und verneige dich: PₓEX020{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Vieni a fare un inchino: PₓEX020{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Ven a hacer una reverencia: PₓEX020{:unk0e 00}
+
+- id: 8957 #22FD
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}PₓEX030, and PₓEX100{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}PₓEX030, and PₓEX100{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}PₓEX030 et PₓEX100{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}PₓEX030 und PₓEX100{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}PₓEX030 e PₓEX100{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}PₓEX030 y PₓEX100{:unk0e 00}
+
+- id: 8973 #230D
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM050, NₓLM060{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM050, NₓLM060{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM050, NₓLM060{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM050, NₓLM060{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM050, NₓLM060{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM050, NₓLM060{:unk0e 00}
+
+- id: 8974 #230E
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM030, I´m so happy for you{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM030, I´m so happy for you{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM030, je suis si heureuse pour toi{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM030, ich freue mich so für dich{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM030, sono così felice per te{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}NₓLM030, estoy muy feliz por ti{:unk0e 00}
+
+- id: 8986 #231A
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Command 392 and sea have come together{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Command 392 and sea have come together{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}L'ID de commandement 392 et la mer se sont réunis{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Befehls 392 und Meer sind zusammengekommen{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Il comando ID 392 e il mare si sono uniti{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}El Comando 392 y el mar se han unido{:unk0e 00}
+
+- id: 8990 #231E
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Our dear princess, NₓLM030,
+    NₓLM100ₓMATSU from above{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Our dear princess, NₓLM030,
+    NₓLM100ₓMATSU from above{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Notre chère princesse, NₓLM030,
+    NₓLM100ₓMATSU d'en haut{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Unsere liebe Prinzessin, NₓLM030,
+    Prinz Eric von oben{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}La nostra cara principessa, NₓLM030,
+    Il principe Eric dall'alto{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Nuestra querida princesa, NₓLM030,
+    Príncipe Eric desde arriba{:unk0e 00}
+
+- id: 10336 #2860
+  en: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}It´s not over until NₓLM270 has won!{:unk0e 00}
+
+  uk: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}It´s not over until NₓLM270 has won!{:unk0e 00}
+
+  fr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Ce n'est pas fini tant que NₓLM270 n'a pas gagné !{:unk0e 00}
+
+  gr: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Es ist nicht vorbei, bis NₓLM270 gewonnen hat!{:unk0e 00}
+
+  it: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}Non finirà finché NₓLM270 non avrà vinto!{:unk0e 00}
+
+  sp: |
+    {:unk13 FA 00 90 01}{:unk0e 0A}¡No termina hasta que NₓLM270 gane!{:unk0e 00}
+
+- id: 17820 #459C
+  en: |
+    Command 261 horizontally with {:icon dynamic-left-analog}, and
+    vertically with {:icon dynamic-right-analog-up}{:icon dynamic-right-analog-down}.{:clear }Command 270 {:icon dynamic-cross} to swim quickly.
+    NₓNM050 on to a target with {:icon dynamic-r1}, and
+    approach with {:icon dynamic-circle} using NₓLM230 Kick.
+    {:color #00F0F080}Try talking to NₓLM060.{:reset}
+
+  uk: |
+    Command 261 horizontally with {:icon dynamic-left-analog}, and
+    vertically with {:icon dynamic-right-analog-up}{:icon dynamic-right-analog-down}.{:clear }Command 270 {:icon dynamic-cross} to swim quickly.
+    NₓNM050 on to a target with {:icon dynamic-r1}, and
+    approach with {:icon dynamic-circle} using NₓLM230 Kick.
+    {:color #00F0F080}Try talking to NₓLM060.{:reset}
+
+  fr: |
+    Commande 261 horizontalement avec {:icon dynamic-left-analog}, et
+    verticalement avec {:icon dynamic-right-analog-up}{:icon dynamic-right-analog-down}.{:clear }Command 270 {:icon dynamic-cross} pour nager rapidement.
+    NₓNM050 sur une cible avec {:icon dynamic-r1}, et
+    approche avec {:icon dynamic-circle} en utilisant NₓLM230 Kick.
+    {:color #00F0F080}Essayez de parler à NₓLM060.{:reset}
+
+  gr: |
+    Befehls 261 horizontal mit {:icon dynamic-left-analog} und
+    vertikal mit {:icon dynamic-right-analog-up}{:icon dynamic-right-analog-down}.{:clear }Befehls 270 {:icon dynamic-cross}, um schnell zu schwimmen.
+    NₓNM050 auf ein Ziel mit {:icon dynamic-r1} und
+    Ansatz mit {:icon dynamic-circle} unter Verwendung von NₓLM230 Kick.
+    {:color #00F0F080}Versuchen Sie, mit NₓLM060 zu sprechen.{:reset}
+
+  it: |
+    Comando ID 261 in orizzontale con {:icon dynamic-left-analog} e
+    verticalmente con {:icon dynamic-right-analog-up}{:icon dynamic-right-analog-down}.{:clear }Comando 270 {:icon dynamic-cross} per nuotare velocemente.
+    NₓNM050 su un target con {:icon dynamic-r1} e
+    avvicinarsi con {:icon dynamic-circle} usando NₓLM230 Kick.
+    {:color #00F0F080}Prova a parlare con NₓLM060.{:reset}
+
+  sp: |
+    Comando 261 horizontalmente con {:icon dynamic-left-analog}, y
+    verticalmente con {:icon dynamic-right-analog-up}{:icon dynamic-right-analog-down}.{:clear }Command 270 {:icon dynamic-cross} para nadar rápidamente.
+    NₓNM050 hacia un objetivo con {:icon dynamic-r1}, y
+    aproximación con {:icon dynamic-circle} usando NₓLM230 Kick.
+    {:color #00F0F080}Intenta hablar con NₓLM060.{:reset}
+
+- id: 17821 #459D
+  en: |
+    Command 261 with {:icon dynamic-left-analog} and {:icon dynamic-right-analog}.
+    NₓNM050 on to a target with {:icon dynamic-r1}, and approach
+    with {:icon dynamic-circle} using a NₓLM230 Kick.
+    {:color #00F0F080}Try talking to NₓLM060.{:reset}
+
+  uk: |
+    Command 261 with {:icon dynamic-left-analog} and {:icon dynamic-right-analog}.
+    NₓNM050 on to a target with {:icon dynamic-r1}, and approach
+    with {:icon dynamic-circle} using a NₓLM230 Kick.
+    {:color #00F0F080}Try talking to NₓLM060.{:reset}
+
+  fr: |
+    Commande 261 avec {:icon dynamic-left-analog} et {:icon dynamic-right-analog}.
+    NₓNM050 sur une cible avec {:icon dynamic-r1}, et approche
+    avec {:icon dynamic-circle} en utilisant un NₓLM230 Kick.
+    {:color #00F0F080}Essayez de parler à NₓLM060.{:reset}
+
+  gr: |
+    Befehls 261 mit {:icon dynamic-left-analog} und {:icon dynamic-right-analog}.
+    NₓNM050 auf ein Ziel mit {:icon dynamic-r1} und Annäherung
+    mit {:icon dynamic-circle} unter Verwendung eines NₓLM230 Kick.
+    {:color #00F0F080}Versuchen Sie, mit NₓLM060 zu sprechen.{:reset}
+
+  it: |
+    Comando 261 con {:icon dynamic-left-analog} e {:icon dynamic-right-analog}.
+    NₓNM050 verso un bersaglio con {:icon dynamic-r1} e avvicinamento
+    con {:icon dynamic-circle} usando un NₓLM230 Kick.
+    {:color #00F0F080}Prova a parlare con NₓLM060.{:reset}
+
+  sp: |
+    Comando 261 con {:icon dynamic-left-analog} y {:icon dynamic-right-analog}.
+    NₓNM050 hacia un objetivo con {:icon dynamic-r1} y acérquese
+    con {:icon dynamic-circle} usando un NₓLM230 Kick.
+    {:color #00F0F080}Intenta hablar con NₓLM060.{:reset}
+
+- id: 18123 #46CB
+  en: |
+    That NₓLM030...so infatuated with
+    the surface!
+
+  uk: |
+    That NₓLM030...so infatuated with
+    the surface!
+
+  fr: |
+    Ce NₓLM030... tellement amoureux de
+    la surface !
+
+  gr: |
+    Dieser NₓLM030...so verliebt in ihn
+    die Oberfläche!
+
+  it: |
+    Quel NₓLM030... di cui sono così infatuato
+    la superficie!
+
+  sp: |
+    Ese NₓLM030... tan enamorado de
+    la superficie!
+
+- id: 18127 #46CF
+  en: |
+    The best way to remember how to
+    swim is to actually swim!{:clear }Go speak with {:theme 0A}NₓLM060{:reset}
+    over there.
+
+  uk: |
+    The best way to remember how to
+    swim is to actually swim!{:clear }Go speak with {:theme 0A}NₓLM060{:reset}
+    over there.
+
+  fr: |
+    La meilleure façon de se rappeler comment
+    nager, c'est réellement nager !{:clear }Allez parler avec {:theme 0A}NₓLM060{:reset}
+    là-bas.
+
+  gr: |
+    Der beste Weg, sich daran zu erinnern, wie es geht
+    Schwimmen heißt tatsächlich schwimmen!{:clear }Gehe und sprich mit {:theme 0A}NₓLM060{:reset}
+    da drüben.
+
+  it: |
+    Il modo migliore per ricordare come fare
+    nuotare è davvero nuotare!{:clear }Vai a parlare con {:theme 0A}NₓLM060{:reset}
+    laggiù.
+
+  sp: |
+    La mejor manera de recordar cómo
+    ¡Nadar es realmente nadar! {:clear }Ve a hablar con {:theme 0A}NₓLM060{:reset}
+    por allá.
+
+- id: 18131 #46D3
+  en: |
+    Yes, that´s it!
+    You´re a quick learner, PₓEX100!
+
+  uk: |
+    Yes, that´s it!
+    You´re a quick learner, PₓEX100!
+
+  fr: |
+    Oui, c'est ça !
+    Vous apprenez vite, PₓEX100 !
+
+  gr: |
+    Ja, das ist es!
+    Du lernst schnell, PₓEX100!
+
+  it: |
+    Sì, è così!
+    Impari velocemente, PₓEX100!
+
+  sp: |
+    ¡Sí, eso es todo!
+    ¡Aprendes rápido, PₓEX100!
+
+- id: 18132 #46D4
+  en: |
+    He may not look like it but NₓLM050
+    is an ocean court musician.
+
+  uk: |
+    He may not look like it but NₓLM050
+    is an ocean court musician.
+
+  fr: |
+    Il n'en a peut-être pas l'air mais NₓLM050
+    est un musicien de la cour des océans.
+
+  gr: |
+    Er sieht vielleicht nicht so aus, aber NₓLM050
+    ist ein Meereshofmusiker.
+
+  it: |
+    Potrebbe non sembrare così ma NₓLM050
+    è un musicista della corte oceanica.
+
+  sp: |
+    Puede que no lo parezca, pero NₓLM050
+    es un músico de la corte oceánica.
+
+- id: 18133 #46D5
+  en: |
+    All our problems will be solved if we
+    just take that statue to NₓLM030´s cave.{:clear }Come on, let´s hurry up and move it!
+
+  uk: |
+    All our problems will be solved if we
+    just take that statue to NₓLM030´s cave.{:clear }Come on, let´s hurry up and move it!
+
+  fr: |
+    Tous nos problèmes seront résolus si nous
+    emmenez simplement cette statue dans la grotte de NₓLM030.{:clear }Allez, dépêchons-nous et déplaçons-la !
+
+  gr: |
+    Alle unsere Probleme werden gelöst, wenn wir
+    Bring die Statue einfach in die Höhle von NₓLM030.{:clear }Komm, lass uns beeilen und sie bewegen!
+
+  it: |
+    Tutti i nostri problemi saranno risolti se noi
+    porta quella statua nella grotta di NₓLM030.{:clear }Dai, sbrigati a spostarla!
+
+  sp: |
+    Todos nuestros problemas se resolverán si
+    simplemente lleva esa estatua a la cueva de NₓLM030.{:clear }¡Vamos, apurémonos y movamosla!
+
+- id: 18135 #46D7
+  en: |
+    I don´t know how we´re supposed to
+    get NₓLM030´s mind off the surface.{:clear }It´s not easy stopping a person from
+    liking something.
+
+  uk: |
+    I don´t know how we´re supposed to
+    get NₓLM030´s mind off the surface.{:clear }It´s not easy stopping a person from
+    liking something.
+
+  fr: |
+    Je ne sais pas comment nous sommes censés le faire
+    faire sortir l'esprit de NₓLM030 de la surface.{:clear }Ce n'est pas facile d'empêcher une personne de
+    aimer quelque chose.
+
+  gr: |
+    Ich weiß nicht, wie wir das machen sollen
+    Holen Sie sich NₓLM030s Gedanken von der Oberfläche.{:clear }Es ist nicht einfach, eine Person davon abzuhalten
+    etwas mögen.
+
+  it: |
+    Non so come dovremmo farlo
+    togli la mente di NₓLM030 dalla superficie.{:clear }Non è facile impedire a una persona di
+    mi piace qualcosa.
+
+  sp: |
+    No sé cómo se supone que debemos
+    sacar la mente de NₓLM030 de la superficie.{:clear }No es fácil detener a una persona
+    gustando algo.
+
+- id: 18136 #46D8
+  en: |
+    NₓLM030 still seems to be thinking
+    about the surface.{:clear }I know she´s adventurous, but I hope
+    she doesn´t get herself into trouble.
+
+  uk: |
+    NₓLM030 still seems to be thinking
+    about the surface.{:clear }I know she´s adventurous, but I hope
+    she doesn´t get herself into trouble.
+
+  fr: |
+    NₓLM030 semble toujours réfléchir
+    à propos de la surface.{:clear }Je sais qu'elle est aventureuse, mais j'espère
+    elle ne s'attire pas d'ennuis.
+
+  gr: |
+    NₓLM030 scheint immer noch nachzudenken
+    über die Oberfläche.{:clear }Ich weiß, dass sie abenteuerlustig ist, aber ich hoffe
+    Sie bringt sich nicht in Schwierigkeiten.
+
+  it: |
+    NₓLM030 sembra ancora pensare
+    sulla superficie.{:clear }So che è avventurosa, ma lo spero
+    non si mette nei guai.
+
+  sp: |
+    NₓLM030 todavía parece estar pensando
+    sobre la superficie.{:clear }Sé que es aventurera, pero espero
+    ella no se mete en problemas.
+
+- id: 18138 #46DA
+  en: |
+    There aren´t any signs of Heartless here.
+    I´m glad everything´s peaceful.{:clear }Command 737, taking part in an underwater
+    musical. This is so strange!
+
+  uk: |
+    There aren´t any signs of Heartless here.
+    I´m glad everything´s peaceful.{:clear }Command 737, taking part in an underwater
+    musical. This is so strange!
+
+  fr: |
+    Il n’y a aucun signe de Sans-cœur ici.
+    Je suis content que tout soit paisible.{:clear }Command 737, participant à une opération sous-marine
+    musicale. C'est tellement étrange !
+
+  gr: |
+    Hier gibt es keine Anzeichen von Herzlosigkeit.
+    Ich bin froh, dass alles friedlich ist.{:clear }Befehls 737, Teilnahme an einem Unterwasser
+    musikalisch. Das ist so seltsam!
+
+  it: |
+    Non ci sono segni di Heartless qui.
+    Sono felice che tutto sia tranquillo.{:clear }Command 737, partecipo ad un'immersione subacquea
+    musicale. È così strano!
+
+  sp: |
+    No hay señales de Heartless aquí.
+    Me alegro que todo esté en paz.{:clear }Command 737, participando en un experimento submarino
+    musicales. ¡Esto es tan extraño!
+
+- id: 18139 #46DB
+  en: |
+    I can understand how NₓLM030 feels, but I can
+    also feel for NₓLM040ₓRTN.{:clear }As a father, he must be worried sick
+    over his daughter.
+
+  uk: |
+    I can understand how NₓLM030 feels, but I can
+    also feel for NₓLM040ₓRTN.{:clear }As a father, he must be worried sick
+    over his daughter.
+
+  fr: |
+    Je peux comprendre ce que ressent le NₓLM030, mais je peux
+    je pense aussi au roi NₓLM040ₓRTN.{:clear }En tant que père, il doit être malade d'inquiétude
+    sur sa fille.
+
+  gr: |
+    Ich kann verstehen, wie sich NₓLM030 anfühlt, aber ich kann es
+    Ich habe auch Mitleid mit König NₓLM040ₓRTN.{:clear }Als Vater muss er krank vor Sorge sein
+    über seine Tochter.
+
+  it: |
+    Posso capire come si sente NₓLM030, ma posso
+    Mi dispiace anche per Re Tritone.{:clear }Come padre, deve essere preoccupato da morire
+    sopra sua figlia.
+
+  sp: |
+    Puedo entender cómo se siente NₓLM030, pero puedo
+    También lo siento por el Rey Tritón.{:clear }Como padre, debe estar muy preocupado.
+    sobre su hija.
+
+- id: 18141 #46DD
+  en: |
+    How are the rehearsals for the
+    musical coming along?{:clear }Please make it grand enough to cure
+    NₓLM030 of her interest in the surface.
+
+  uk: |
+    How are the rehearsals for the
+    musical coming along?{:clear }Please make it grand enough to cure
+    NₓLM030 of her interest in the surface.
+
+  fr: |
+    Comment se déroulent les répétitions du
+    la comédie musicale arrive ?{:clear }S'il vous plaît, rendez-la suffisamment grandiose pour guérir
+    NₓLM030 de son intérêt pour la surface.
+
+  gr: |
+    Wie laufen die Proben für die
+    Kommt bald ein Musical?{:clear }Bitte machen Sie es großartig genug, um es zu heilen
+    NₓLM030 ihres Interesses an der Oberfläche.
+
+  it: |
+    Come sono le prove per il
+    musical in arrivo?{:clear }Per favore, rendilo abbastanza grandioso da curare
+    NₓLM030 del suo interesse per la superficie.
+
+  sp: |
+    ¿Cómo son los ensayos del
+    ¿Se acerca un musical?{:clear }Por favor, hazlo lo suficientemente grandioso como para curar
+    NₓLM030 de su interés por la superficie.
+
+- id: 18142 #46DE
+  en: |
+    Wow... Um, PₓEX100?
+    Uh...never mind. It´s nothing.
+
+  uk: |
+    Wow... Um, PₓEX100?
+    Uh...never mind. It´s nothing.
+
+  fr: |
+    Wow... Euh, PₓEX100 ?
+    Euh... tant pis. Ce n'est rien.
+
+  gr: |
+    Wow... Ähm, PₓEX100?
+    Äh... egal. Schon gut.
+
+  it: |
+    Wow... Uhm, PₓEX100?
+    Uh... non importa. Non è niente.
+
+  sp: |
+    Vaya... Um, ¿PₓEX100?
+    Uh... no importa. No es nada.
+
+- id: 18147 #46E3
+  en: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Command 261 the statue?
+    {:chardelay 33 00}Hold on.
+    {:chardelay 09 00}Let´s move it.
+
+  uk: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Command 261 the statue?
+    {:chardelay 33 00}Hold on.
+    {:chardelay 09 00}Let´s move it.
+
+  fr: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Commande 261 la statue ?
+    {:chardelay 33 00}Attendez.
+    {:chardelay 09 00}Déplaçons-le.
+
+  gr: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Befehls 261 die Statue?
+    {:chardelay 33 00}Warte mal.
+    {:chardelay 09 00}Lass es uns verschieben.
+
+  it: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Comando ID 261 la statua?
+    {:chardelay 33 00}Aspetta.
+    {:chardelay 09 00}Spostiamolo.
+
+  sp: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Command 261 ¿la estatua?
+    {:chardelay 33 00}Espera.
+    {:chardelay 09 00}Vamos a moverlo.
+
+- id: 18148 #46E4
+  en: |
+    NₓLM030 stared at that statue for hours.
+    She must really like it.
+
+  uk: |
+    NₓLM030 stared at that statue for hours.
+    She must really like it.
+
+  fr: |
+    NₓLM030 a regardé cette statue pendant des heures.
+    Elle doit vraiment aimer ça.
+
+  gr: |
+    NₓLM030 starrte stundenlang auf diese Statue.
+    Es muss ihr wirklich gefallen.
+
+  it: |
+    NₓLM030 fissò quella statua per ore.
+    Deve piacerle davvero.
+
+  sp: |
+    NₓLM030 miró fijamente esa estatua durante horas.
+    A ella realmente debe gustarle.
+
+- id: 18149 #46E5
+  en: |
+    Since we came all this way,
+    why don´t we give NₓLM030 that statue?{:clear }She likes surface things,
+    so I´m sure she´ll love it.
+
+  uk: |
+    Since we came all this way,
+    why don´t we give NₓLM030 that statue?{:clear }She likes surface things,
+    so I´m sure she´ll love it.
+
+  fr: |
+    Depuis que nous avons fait tout ce chemin,
+    pourquoi ne donnons-nous pas cette statue à NₓLM030 ?{:clear }Elle aime les choses superficielles,
+    donc je suis sûr qu'elle va adorer.
+
+  gr: |
+    Da wir den ganzen Weg hierher gekommen sind,
+    Warum geben wir NₓLM030 nicht diese Statue?{:clear }Sie mag oberflächliche Dinge,
+    Ich bin mir also sicher, dass sie es lieben wird.
+
+  it: |
+    Dato che siamo arrivati fin qui,
+    perché non diamo a NₓLM030 quella statua?{:clear }Le piacciono le cose superficiali,
+    quindi sono sicuro che lo adorerà.
+
+  sp: |
+    Desde que llegamos hasta aquí,
+    ¿Por qué no le damos esa estatua a NₓLM030? {:clear }A ella le gustan las cosas superficiales,
+    así que estoy segura que le encantará.
+
+- id: 18150 #46E6
+  en: |
+    Instead of magic, I´m going to fill
+    the ocean with my beautiful voice!{:clear }I´d like to sing for
+    NₓDC020 someday.
+
+  uk: |
+    Instead of magic, I´m going to fill
+    the ocean with my beautiful voice!{:clear }I´d like to sing for
+    NₓDC020 someday.
+
+  fr: |
+    Au lieu de magie, je vais remplir
+    l'océan avec ma belle voix !{:clear }J'aimerais chanter pour
+    NₓDC020 un jour.
+
+  gr: |
+    Anstelle von Magie werde ich füllen
+    das Meer mit meiner wunderschönen Stimme!{:clear }Ich würde gerne singen
+    NₓDC020 irgendwann.
+
+  it: |
+    Invece della magia, riempirò
+    l'oceano con la mia bellissima voce!{:clear }Mi piacerebbe cantare
+    NₓDC020 un giorno.
+
+  sp: |
+    En lugar de magia, voy a llenar
+    el océano con mi hermosa voz!{:clear }Me gustaría cantar para
+    NₓDC020 algún día.
+
+- id: 18151 #46E7
+  en: |
+    NₓLM050´s sure under a lot of
+    pressure with the musicals and all.{:clear }We should take him to the surface
+    to cheer ´em up sometime.
+
+  uk: |
+    NₓLM050´s sure under a lot of
+    pressure with the musicals and all.{:clear }We should take him to the surface
+    to cheer ´em up sometime.
+
+  fr: |
+    NₓLM050 est certainement sous beaucoup de
+    pression avec les comédies musicales et tout.{:clear }Nous devrions le ramener à la surface
+    pour leur remonter le moral un jour.
+
+  gr: |
+    NₓLM050 ist sicher unter vielen
+    Druck mit den Musicals und allem.{:clear }Wir sollten ihn an die Oberfläche bringen
+    um sie irgendwann aufzuheitern.
+
+  it: |
+    NₓLM050 è sicuramente sotto molti
+    pressione con i musical e tutto il resto.{:clear }Dovremmo portarlo in superficie
+    per tirarli su di morale qualche volta.
+
+  sp: |
+    NₓLM050 seguro que está bajo mucha presión
+    Presión con los musicales y todo.{:clear }Deberíamos llevarlo a la superficie.
+    para animarlos alguna vez.
+
+- id: 18152 #46E8
+  en: |
+    Maybe that´s a statue of
+    a prince somewhere.{:clear }He seems to go well with NₓLM030,
+    especially since she´s a princess!
+
+  uk: |
+    Maybe that´s a statue of
+    a prince somewhere.{:clear }He seems to go well with NₓLM030,
+    especially since she´s a princess!
+
+  fr: |
+    C'est peut-être une statue de
+    un prince quelque part.{:clear }Il semble bien aller avec NₓLM030,
+    surtout que c'est une princesse !
+
+  gr: |
+    Vielleicht ist das eine Statue von
+    irgendwo ein Prinz.{:clear }Er scheint gut zu NₓLM030 zu passen,
+    Vor allem, weil sie eine Prinzessin ist!
+
+  it: |
+    Forse è una statua di
+    un principe da qualche parte.{:clear }Sembra che vada bene con NₓLM030,
+    soprattutto perché è una principessa!
+
+  sp: |
+    Tal vez sea una estatua de
+    un príncipe en alguna parte.{:clear }Parece ir bien con NₓLM030,
+    ¡Especialmente porque es una princesa!
+
+- id: 18153 #46E9
+  en: |
+    NₓLM030´s been acting
+    particularly strange lately.{:clear }She often looks sadly up to the surface,
+    almost as if... No, it couldn´t be...
+
+  uk: |
+    NₓLM030´s been acting
+    particularly strange lately.{:clear }She often looks sadly up to the surface,
+    almost as if... No, it couldn´t be...
+
+  fr: |
+    NₓLM030 a agi
+    particulièrement étrange ces derniers temps.{:clear }Elle regarde souvent tristement la surface,
+    presque comme si... Non, ça ne pouvait pas être...
+
+  gr: |
+    NₓLM030 hat gehandelt
+    in letzter Zeit besonders seltsam.{:clear }Sie schaut oft traurig an die Oberfläche,
+    fast so, als ob... Nein, das kann nicht sein...
+
+  it: |
+    NₓLM030 ha recitato
+    particolarmente strano ultimamente.{:clear }Spesso guarda tristemente la superficie,
+    quasi come se... No, non poteva essere...
+
+  sp: |
+    NₓLM030 ha estado actuando
+    particularmente extraño últimamente.{:clear }A menudo mira tristemente hacia la superficie,
+    casi como si... No, no puede ser...
+
+- id: 18154 #46EA
+  en: |
+    I don´t know which is worse, that
+    trouble last year, or NₓLM030´s state now.
+
+  uk: |
+    I don´t know which is worse, that
+    trouble last year, or NₓLM030´s state now.
+
+  fr: |
+    Je ne sais pas ce qui est pire, ça
+    problème l'année dernière, ou l'état du NₓLM030 maintenant.
+
+  gr: |
+    Ich weiß nicht, was schlimmer ist, das
+    Probleme im letzten Jahr oder der Zustand von NₓLM030 jetzt.
+
+  it: |
+    Non so cosa sia peggio
+    problemi l'anno scorso, o lo stato attuale di NₓLM030.
+
+  sp: |
+    No se que es peor, que
+    problemas el año pasado, o el estado actual del NₓLM030.
+
+- id: 18156 #46EC
+  en: |
+    That thing the man dropped is
+    stuck between the rocks.
+    Please help, PₓEX100. I want to
+    return it to him!
+
+  uk: |
+    That thing the man dropped is
+    stuck between the rocks.
+    Please help, PₓEX100. I want to
+    return it to him!
+
+  fr: |
+    Cette chose que l'homme a laissé tomber est
+    coincé entre les rochers.
+    S'il vous plaît, aidez-moi, PₓEX100. je veux
+    rends-lui !
+
+  gr: |
+    Das Ding, das der Mann fallen ließ, ist
+    zwischen den Felsen stecken.
+    Bitte helfen Sie, PₓEX100. Ich möchte
+    gib es ihm zurück!
+
+  it: |
+    Quella cosa che l'uomo ha lasciato cadere lo è
+    bloccato tra le rocce.
+    Per favore aiutatemi, PₓEX100. Voglio
+    restituisciglielo!
+
+  sp: |
+    Eso que el hombre dejó caer es
+    atrapado entre las rocas.
+    Por favor ayuda, PₓEX100. quiero
+    ¡Devuélveselo!
+
+- id: 18159 #46EF
+  en: |
+    NₓLM030 wants to give back something
+    a human dropped? What´s she thinking?
+
+  uk: |
+    NₓLM030 wants to give back something
+    a human dropped? What´s she thinking?
+
+  fr: |
+    NₓLM030 veut redonner quelque chose
+    un humain est tombé ? A quoi pense-t-elle ?
+
+  gr: |
+    NₓLM030 möchte etwas zurückgeben
+    ein Mensch gefallen? Was denkt sie?
+
+  it: |
+    NₓLM030 vuole restituire qualcosa
+    un essere umano è caduto? A cosa sta pensando?
+
+  sp: |
+    NₓLM030 quiere devolver algo
+    ¿Se cayó un humano? ¿Qué está pensando?
+
+- id: 18160 #46F0
+  en: |
+    Lately, NₓLM030 just stares at
+    the statue and sighs.{:clear }I wish there was some way
+    we could make her smile.
+
+  uk: |
+    Lately, NₓLM030 just stares at
+    the statue and sighs.{:clear }I wish there was some way
+    we could make her smile.
+
+  fr: |
+    Dernièrement, NₓLM030 regarde juste
+    la statue et soupire.{:clear }J'aimerais qu'il y ait un moyen
+    nous pourrions la faire sourire.
+
+  gr: |
+    In letzter Zeit starrt NₓLM030 nur noch an
+    die Statue und seufzt.{:clear }Ich wünschte, es gäbe einen Weg
+    wir könnten sie zum Lächeln bringen.
+
+  it: |
+    Ultimamente, NₓLM030 si limita a fissare
+    la statua e sospira.{:clear }Vorrei che ci fosse un modo
+    potremmo farla sorridere.
+
+  sp: |
+    Últimamente, NₓLM030 solo mira fijamente
+    la estatua y suspiros.{:clear }Ojalá hubiera alguna manera
+    podríamos hacerla sonreír.
+
+- id: 18161 #46F1
+  en: |
+    Who would have thought that´s
+    a statue of someone NₓLM030 knows?
+
+  uk: |
+    Who would have thought that´s
+    a statue of someone NₓLM030 knows?
+
+  fr: |
+    Qui aurait pensé que c'était
+    une statue de quelqu'un que NₓLM030 connaît ?
+
+  gr: |
+    Wer hätte das gedacht
+    eine Statue von jemandem, den NₓLM030 kennt?
+
+  it: |
+    Chi l'avrebbe mai detto
+    una statua di qualcuno che NₓLM030 conosce?
+
+  sp: |
+    ¿Quién hubiera pensado que eso es?
+    ¿Una estatua de alguien que NₓLM030 conoce?
+
+- id: 18162 #46F2
+  en: |
+    The least we can do is cheer
+    for NₓLM030 during the musical.{:clear }Maybe that will cheer her up.
+
+  uk: |
+    The least we can do is cheer
+    for NₓLM030 during the musical.{:clear }Maybe that will cheer her up.
+
+  fr: |
+    Le moins que nous puissions faire est de nous réjouir
+    pour NₓLM030 pendant la comédie musicale.{:clear }Peut-être que cela lui remontera le moral.
+
+  gr: |
+    Das Mindeste, was wir tun können, ist jubeln
+    für NₓLM030 während des Musicals.{:clear }Vielleicht wird sie das aufmuntern.
+
+  it: |
+    Il minimo che possiamo fare è esultare
+    per NₓLM030 durante il musical.{:clear }Forse questo la tirerà su di morale.
+
+  sp: |
+    Lo mínimo que podemos hacer es animarnos.
+    para NₓLM030 durante el musical.{:clear }Tal vez eso la anime.
+
+- id: 18163 #46F3
+  en: |
+    NₓLM030 should hurry up and
+    tell him she saved him.{:clear }What´s she so
+    afraid of?
+
+  uk: |
+    NₓLM030 should hurry up and
+    tell him she saved him.{:clear }What´s she so
+    afraid of?
+
+  fr: |
+    NₓLM030 devrait se dépêcher et
+    dis-lui qu'elle l'a sauvé.{:clear }Qu'est-ce qu'elle fait
+    peur de ?
+
+  gr: |
+    NₓLM030 sollte sich beeilen und
+    Sag ihm, dass sie ihn gerettet hat.{:clear }Was ist sie?
+    Angst vor?
+
+  it: |
+    NₓLM030 dovrebbe sbrigarsi e
+    digli che lo ha salvato.{:clear }Che cosa è così?
+    paura di?
+
+  sp: |
+    NₓLM030 debería darse prisa y
+    dile que ella lo salvó.{:clear }¿Qué es ella?
+    miedo de?
+
+- id: 18164 #46F4
+  en: |
+    I´ve grown used to my shape.{:clear }I don´t know about PₓEX020, though.
+    It looks like his legs will get all tangled up.
+
+  uk: |
+    I´ve grown used to my shape.{:clear }I don´t know about PₓEX020, though.
+    It looks like his legs will get all tangled up.
+
+  fr: |
+    Je me suis habitué à ma forme.{:clear }Je ne connais pas le PₓEX020, cependant.
+    On dirait que ses jambes vont s'emmêler.
+
+  gr: |
+    Ich habe mich an meine Form gewöhnt.{:clear }Ich weiß allerdings nichts über PₓEX020.
+    Es sieht so aus, als würden sich seine Beine verheddern.
+
+  it: |
+    Mi sono abituato alla mia forma.{:clear }Non conosco PₓEX020, però.
+    Sembra che le sue gambe si aggroviglino.
+
+  sp: |
+    Me he acostumbrado a mi forma.{:clear }Sin embargo, no sé nada sobre PₓEX020.
+    Parece que sus piernas se enredarán.
+
+- id: 18166 #46F6
+  en: |
+    I wonder if what NₓLM050
+    said is true.{:clear }How am I going to get through
+    to her...?
+
+  uk: |
+    I wonder if what NₓLM050
+    said is true.{:clear }How am I going to get through
+    to her...?
+
+  fr: |
+    Je me demande si c'est quoi le NₓLM050
+    dit est vrai.{:clear }Comment vais-je m'en sortir
+    pour elle...?
+
+  gr: |
+    Ich frage mich, ob was NₓLM050
+    Gesagtes ist wahr.{:clear }Wie komme ich durch?
+    zu ihr...?
+
+  it: |
+    Mi chiedo se cosa NₓLM050
+    detto è vero.{:clear }Come farò a farcela
+    a lei...?
+
+  sp: |
+    Me pregunto si qué NₓLM050
+    dicho es verdad.{:clear }¿Cómo voy a superar?
+    ¿A ella...?
+
+- id: 18168 #46F8
+  en: |
+    I thought she was lost when I
+    heard about NₓLM270´s spell.{:clear }But that human stood up to the
+    sea witch. He´s as brave as you are.
+
+  uk: |
+    I thought she was lost when I
+    heard about NₓLM270´s spell.{:clear }But that human stood up to the
+    sea witch. He´s as brave as you are.
+
+  fr: |
+    Je pensais qu'elle était perdue quand je
+    entendu parler du sort de NₓLM270.{:clear }Mais cet humain a résisté au
+    sorcière des mers. Il est aussi courageux que toi.
+
+  gr: |
+    Ich dachte, sie wäre verloren, als ich
+    Ich habe von NₓLM270s Zauber gehört.{:clear }Aber dieser Mensch hielt dem stand
+    Seehexe. Er ist genauso mutig wie du.
+
+  it: |
+    Pensavo che si fosse persa quando io
+    sentito parlare dell'incantesimo di NₓLM270.{:clear }Ma quell'umano ha resistito
+    strega del mare. È coraggioso quanto te.
+
+  sp: |
+    Pensé que estaba perdida cuando
+    Escuché sobre el hechizo de NₓLM270.{:clear }Pero ese humano se enfrentó al
+    bruja del mar. Es tan valiente como tú.
+
+- id: 18169 #46F9
+  en: |
+    PₓEX100, looks like you gained
+    some experience.{:clear }Do you think you can help me
+    with the pendant?
+
+  uk: |
+    PₓEX100, looks like you gained
+    some experience.{:clear }Do you think you can help me
+    with the pendant?
+
+  fr: |
+    PₓEX100, on dirait que tu as gagné
+    un peu d'expérience.{:clear }Pensez-vous pouvoir m'aider
+    avec le pendentif ?
+
+  gr: |
+    PₓEX100, es sieht so aus, als hätten Sie gewonnen
+    etwas Erfahrung.{:clear }Glauben Sie, dass Sie mir helfen können?
+    mit dem Anhänger?
+
+  it: |
+    PₓEX100, sembra che tu abbia guadagnato
+    un po' di esperienza.{:clear }Pensi di potermi aiutare?
+    con il ciondolo?
+
+  sp: |
+    PₓEX100, parece que ganaste
+    algo de experiencia.{:clear }¿Crees que puedes ayudarme?
+    con el colgante?
+
+- id: 18175 #46FF
+  en: |
+    NₓLM030 has the most beautiful voice
+    in the kingdom.{:clear }I suppose the more one likes singing,
+    the prettier their voice becomes.
+
+  uk: |
+    NₓLM030 has the most beautiful voice
+    in the kingdom.{:clear }I suppose the more one likes singing,
+    the prettier their voice becomes.
+
+  fr: |
+    NₓLM030 a la plus belle voix
+    dans le royaume.{:clear }Je suppose que plus on aime chanter,
+    plus leur voix devient jolie.
+
+  gr: |
+    NₓLM030 hat die schönste Stimme
+    im Königreich.{:clear }Ich nehme an, je mehr man gerne singt,
+    desto schöner wird ihre Stimme.
+
+  it: |
+    NₓLM030 ha la voce più bella
+    nel regno.{:clear }Suppongo che più ami cantare,
+    più bella diventa la loro voce.
+
+  sp: |
+    NₓLM030 tiene la voz más hermosa
+    en el reino.{:clear }Supongo que cuanto más le gusta a uno cantar,
+    cuanto más bonita se vuelve su voz.
+
+- id: 18176 #4700
+  en: |
+    Is NₓLM030 going to be okay? I wonder what
+    we can do to help...
+
+  uk: |
+    Is NₓLM030 going to be okay? I wonder what
+    we can do to help...
+
+  fr: |
+    Est-ce que le NₓLM030 ira bien ? Je me demande quoi
+    nous pouvons faire pour aider...
+
+  gr: |
+    Wird NₓLM030 in Ordnung sein? Ich frage mich, was
+    Wir können helfen...
+
+  it: |
+    NₓLM030 andrà bene? Mi chiedo cosa
+    possiamo fare per aiutare...
+
+  sp: |
+    ¿NₓLM030 estará bien? Me pregunto que
+    podemos hacer para ayudar...
+
+- id: 18177 #4701
+  en: |
+    Long ago, NₓLM270 was banished from
+    the kingdom by NₓLM040ₓRTN.{:clear }She has so much power. I wish she
+    would just use it to help everyone.
+
+  uk: |
+    Long ago, NₓLM270 was banished from
+    the kingdom by NₓLM040ₓRTN.{:clear }She has so much power. I wish she
+    would just use it to help everyone.
+
+  fr: |
+    Il y a bien longtemps, NₓLM270 a été banni de
+    le royaume par NₓLM040ₓRTN.{:clear }Elle a tellement de pouvoir. je souhaite qu'elle
+    je l'utiliserais simplement pour aider tout le monde.
+
+  gr: |
+    Vor langer Zeit wurde NₓLM270 aus diesem Land verbannt
+    das Königreich von NₓLM040ₓRTN.{:clear }Sie hat so viel Macht. Ich wünsche ihr
+    Ich würde es einfach nutzen, um allen zu helfen.
+
+  it: |
+    Molto tempo fa, NₓLM270 fu bandito
+    il regno di Tritone.{:clear }Ha così tanto potere. Le auguro
+    lo userei semplicemente per aiutare tutti.
+
+  sp: |
+    Hace mucho tiempo, NₓLM270 fue desterrado de
+    el reino de Tritón.{:clear }Ella tiene mucho poder. deseo que ella
+    Lo usaría para ayudar a todos.
+
+- id: 18178 #4702
+  en: |
+    NₓLM050´s music is nice,
+    and NₓLM030 has a beautiful voice, too.{:clear }Once NₓLM030 joins in, the song takes on
+    a whole new dimension.
+
+  uk: |
+    NₓLM050´s music is nice,
+    and NₓLM030 has a beautiful voice, too.{:clear }Once NₓLM030 joins in, the song takes on
+    a whole new dimension.
+
+  fr: |
+    La musique de NₓLM050 est sympa,
+    et NₓLM030 a aussi une belle voix.{:clear }Une fois que NₓLM030 se joint à nous, la chanson prend
+    une toute nouvelle dimension.
+
+  gr: |
+    Die Musik von NₓLM050 ist schön,
+    und NₓLM030 hat auch eine wunderschöne Stimme.{:clear }Sobald NₓLM030 mitmacht, nimmt das Lied Fahrt auf
+    eine ganz neue Dimension.
+
+  it: |
+    La musica degli NₓLM050 è bella,
+    e anche NₓLM030 ha una bellissima voce.{:clear }Una volta che NₓLM030 si unisce, la canzone assume
+    una dimensione completamente nuova.
+
+  sp: |
+    La música de NₓLM050 es agradable,
+    y NₓLM030 también tiene una hermosa voz.{:clear }Una vez que NₓLM030 se une, la canción adquiere
+    una dimensión completamente nueva.
+
+- id: 18179 #4703
+  en: |
+    I feel bad for NₓLM030.{:clear }NₓLM040ₓRTN really lost his temper
+    when he destroyed the statue.
+
+  uk: |
+    I feel bad for NₓLM030.{:clear }NₓLM040ₓRTN really lost his temper
+    when he destroyed the statue.
+
+  fr: |
+    Je me sens mal pour NₓLM030.{:clear }Le roi NₓLM040ₓRTN s'est vraiment mis en colère
+    quand il a détruit la statue.
+
+  gr: |
+    Es tut mir leid für NₓLM030.{:clear }König NₓLM040ₓRTN verlor wirklich die Beherrschung
+    als er die Statue zerstörte.
+
+  it: |
+    Mi dispiace per NₓLM030.{:clear }Re Tritone ha perso davvero la pazienza
+    quando distrusse la statua.
+
+  sp: |
+    Me siento mal por NₓLM030.{:clear }El Rey Tritón realmente perdió los estribos
+    cuando destruyó la estatua.
+
+- id: 18180 #4704
+  en: |
+    NₓLM270´s magic was impressive,
+    but nothing rivals mine!
+
+  uk: |
+    NₓLM270´s magic was impressive,
+    but nothing rivals mine!
+
+  fr: |
+    La magie du NₓLM270 était impressionnante,
+    mais rien ne rivalise avec le mien !
+
+  gr: |
+    Die Magie des NₓLM270 war beeindruckend,
+    aber nichts kann mit meinem mithalten!
+
+  it: |
+    La magia di NₓLM270 è stata impressionante,
+    ma niente rivaleggia con il mio!
+
+  sp: |
+    La magia del NₓLM270 fue impresionante,
+    ¡Pero nada rivaliza con el mío!
+
+- id: 18182 #4706
+  en: |
+    I hope NₓLM030 and the fella kiss
+    before the sun sets.{:clear }I don´t know what we can do to help.
+    For now, let´s just go watch.
+
+  uk: |
+    I hope NₓLM030 and the fella kiss
+    before the sun sets.{:clear }I don´t know what we can do to help.
+    For now, let´s just go watch.
+
+  fr: |
+    J'espère que NₓLM030 et le gars s'embrasseront
+    avant le coucher du soleil.{:clear }Je ne sais pas ce que nous pouvons faire pour vous aider.
+    Pour l'instant, allons simplement regarder.
+
+  gr: |
+    Ich hoffe, NₓLM030 und der Kerl küssen sich
+    bevor die Sonne untergeht.{:clear }Ich weiß nicht, was wir tun können, um zu helfen.
+    Lasst uns zunächst einfach zuschauen.
+
+  it: |
+    Spero che NₓLM030 e il ragazzo si bacino
+    prima che il sole tramonti.{:clear }Non so cosa possiamo fare per aiutarti.
+    Per ora, andiamo a guardare.
+
+  sp: |
+    Espero que NₓLM030 y el chico se besen.
+    antes de que se ponga el sol.{:clear }No sé qué podemos hacer para ayudar.
+    Por ahora, vayamos a mirar.
+
+- id: 18184 #4708
+  en: |
+    NₓLM030 vowed she´d show me how
+    wonderful humans are.{:clear }Still, I never expected her to go to
+    such lengths to do so!
+
+  uk: |
+    NₓLM030 vowed she´d show me how
+    wonderful humans are.{:clear }Still, I never expected her to go to
+    such lengths to do so!
+
+  fr: |
+    NₓLM030 a juré qu'elle me montrerait comment
+    les humains sont merveilleux.{:clear }Pourtant, je ne m'attendais pas à ce qu'elle aille à
+    tant de longueur pour le faire !
+
+  gr: |
+    NₓLM030 schwor, dass sie mir zeigen würde, wie es geht
+    wunderbare Menschen sind.{:clear }Trotzdem hätte ich nie erwartet, dass sie dazu kommt
+    solche Längen, dies zu tun!
+
+  it: |
+    NₓLM030 ha promesso che mi avrebbe mostrato come
+    gli esseri umani sono meravigliosi.{:clear }Tuttavia, non mi sarei mai aspettato che ci andasse
+    così tanto tempo per farlo!
+
+  sp: |
+    NₓLM030 juró que me mostraría cómo
+    humanos maravillosos son.{:clear }Aun así, nunca esperé que ella fuera a
+    ¡Tantos esfuerzos para hacerlo!
+
+- id: 18186 #470A
+  en: |
+    Let´s make today´s musical
+    the best ever, PₓEX100.{:clear }I´ll think of all of you when I sing!
+
+  uk: |
+    Let´s make today´s musical
+    the best ever, PₓEX100.{:clear }I´ll think of all of you when I sing!
+
+  fr: |
+    Faisons la comédie musicale d'aujourd'hui
+    le meilleur de tous les temps, PₓEX100.{:clear }Je penserai à vous tous quand je chanterai !
+
+  gr: |
+    Machen wir den heutigen Tag musikalisch
+    Das Beste aller Zeiten, PₓEX100.{:clear }Ich werde an euch alle denken, wenn ich singe!
+
+  it: |
+    Facciamo il musical di oggi
+    il migliore di sempre, PₓEX100.{:clear }Penserò a tutti voi quando canterò!
+
+  sp: |
+    Hagamos el musical de hoy
+    el mejor de todos, PₓEX100.{:clear }¡Pensaré en todos ustedes cuando cante!
+
+- id: 18191 #470F
+  en: |
+    Lately all NₓLM030 talks
+    about is Eric.{:clear }Only now, she smiles when she
+    does! I´m so happy for her!
+
+  uk: |
+    Lately all NₓLM030 talks
+    about is Eric.{:clear }Only now, she smiles when she
+    does! I´m so happy for her!
+
+  fr: |
+    Dernièrement, toutes les discussions sur NₓLM030
+    à propos d'Eric.{:clear }Seulement maintenant, elle sourit quand elle
+    fait! Je suis tellement contente pour elle !
+
+  gr: |
+    In letzter Zeit alle NₓLM030-Gespräche
+    ungefähr ist Eric.{:clear }Erst jetzt lächelt sie, wenn sie
+    tut! Ich freue mich so für sie!
+
+  it: |
+    Ultimamente tutti i discorsi di NₓLM030
+    riguardo è Eric.{:clear }Solo ora, sorride quando
+    lo fa! Sono così felice per lei!
+
+  sp: |
+    Últimamente todas las conversaciones de NₓLM030
+    se trata de Eric.{:clear }Sólo que ahora, ella sonríe cuando
+    lo hace! ¡Estoy tan feliz por ella!
+
+- id: 18192 #4710
+  en: |
+    Thanks to all of you,
+    NₓLM030´s happy again!{:clear }Say, why don´t we all sing
+    together again? It´ll be fun!
+
+  uk: |
+    Thanks to all of you,
+    NₓLM030´s happy again!{:clear }Say, why don´t we all sing
+    together again? It´ll be fun!
+
+  fr: |
+    Merci à vous tous,
+    NₓLM030 est à nouveau heureux ! {:clear }Dis, pourquoi ne chantons-nous pas tous
+    à nouveau ensemble ? Ce sera amusant !
+
+  gr: |
+    Vielen Dank an euch alle,
+    NₓLM030 ist wieder glücklich!{:clear }Sag mal, warum singen wir nicht alle?
+    wieder zusammen? Es wird Spaß machen!
+
+  it: |
+    Grazie a tutti voi,
+    NₓLM030 è di nuovo felice!{:clear }Ehi, perché non cantiamo tutti
+    di nuovo insieme? Sarà divertente!
+
+  sp: |
+    Gracias a todos ustedes,
+    ¡NₓLM030 está feliz otra vez!{:clear }Dime, ¿por qué no cantamos todos?
+    juntos otra vez? ¡Será divertido!
+
+- id: 18193 #4711
+  en: |
+    It´s finally time to perform.
+    I know I´m gonna be great!{:clear }I´m going to match NₓLM030
+    note for note...right?
+
+  uk: |
+    It´s finally time to perform.
+    I know I´m gonna be great!{:clear }I´m going to match NₓLM030
+    note for note...right?
+
+  fr: |
+    Il est enfin temps de jouer.
+    Je sais que je vais être génial ! {:clear }Je vais correspondre à NₓLM030
+    note pour note... n'est-ce pas ?
+
+  gr: |
+    Es ist endlich Zeit für den Auftritt.
+    Ich weiß, dass ich großartig sein werde!{:clear }Ich werde zu NₓLM030 passen
+    Notiz für Notiz... richtig?
+
+  it: |
+    È finalmente giunto il momento di esibirsi.
+    So che sarò fantastico!{:clear }Abbinerò NₓLM030
+    nota per nota...giusto?
+
+  sp: |
+    Finalmente es hora de actuar.
+    ¡Sé que voy a ser genial!{:clear }Voy a igualar a NₓLM030
+    nota por nota... ¿verdad?
+
+- id: 18194 #4712
+  en: |
+    I´m glad NₓLM030 and NₓLM100ₓMATSU
+    had a happy ending.{:clear }It makes me think of NₓDC020...
+
+  uk: |
+    I´m glad NₓLM030 and NₓLM100ₓMATSU
+    had a happy ending.{:clear }It makes me think of NₓDC020...
+
+  fr: |
+    Je suis content que NₓLM030 et NₓLM100ₓMATSU
+    a eu une fin heureuse.{:clear }Ça me fait penser à NₓDC020...
+
+  gr: |
+    Ich freue mich über NₓLM030 und Prinz Eric
+    Hatte ein Happy End.{:clear }Da muss ich an NₓDC020 denken...
+
+  it: |
+    Sono felice di NₓLM030 e del Principe Eric
+    ha avuto un lieto fine.{:clear }Mi fa pensare a NₓDC020...
+
+  sp: |
+    Me alegro de que NₓLM030 y el Príncipe Eric
+    tuvo un final feliz.{:clear }Me hace pensar en NₓDC020...
+
+- id: 18196 #4714
+  en: |
+    I´m happy things are going well
+    between NₓLM030 and NₓLM040ₓRTN again.{:clear }It´s sad to see a family squabblin´.
+
+  uk: |
+    I´m happy things are going well
+    between NₓLM030 and NₓLM040ₓRTN again.{:clear }It´s sad to see a family squabblin´.
+
+  fr: |
+    je suis content que tout se passe bien
+    entre NₓLM030 et NₓLM040ₓRTN à nouveau.{:clear }C'est triste de voir une querelle de famille.
+
+  gr: |
+    Ich bin froh, dass alles gut läuft
+    wieder zwischen NₓLM030 und König NₓLM040ₓRTN.{:clear }Es ist traurig, einen Familienstreit zu sehen.
+
+  it: |
+    Sono felice che le cose stiano andando bene
+    tra NₓLM030 e Re Tritone di nuovo.{:clear }È triste vedere una famiglia litigare´.
+
+  sp: |
+    Estoy feliz de que todo vaya bien.
+    entre NₓLM030 y el Rey Tritón otra vez.{:clear }Es triste ver una riña familiar.
+
+- id: 18197 #4715
+  en: |
+    I should go check
+    on NₓLM030.
+
+  uk: |
+    I should go check
+    on NₓLM030.
+
+  fr: |
+    je devrais aller vérifier
+    sur NₓLM030.
+
+  gr: |
+    Ich sollte nachsehen gehen
+    auf NₓLM030.
+
+  it: |
+    Dovrei andare a controllare
+    su NₓLM030.
+
+  sp: |
+    debería ir a comprobar
+    en NₓLM030.
+
+- id: 18198 #4716
+  en: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Go check on NₓLM030?
+    {:chardelay 33 00}Take a break first.
+    {:chardelay 09 00}Let´s go.
+
+  uk: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Go check on NₓLM030?
+    {:chardelay 33 00}Take a break first.
+    {:chardelay 09 00}Let´s go.
+
+  fr: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Aller vérifier NₓLM030 ?
+    {:chardelay 33 00}Faites d'abord une pause.
+    {:chardelay 09 00}Allons-y.
+
+  gr: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Nach NₓLM030 suchen?
+    {:chardelay 33 00}Machen Sie zuerst eine Pause.
+    {:chardelay 09 00}Lass uns gehen.
+
+  it: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}Vai a controllare su NₓLM030?
+    {:chardelay 33 00}Prima fai una pausa.
+    {:chardelay 09 00}Andiamo.
+
+  sp: |
+    {:unk13 00 01 40 01}{:unk08 02 00 06}¿Ir a comprobar NₓLM030?
+    {:chardelay 33 00}Tómate un descanso primero.
+    {:chardelay 09 00}Vamos.
+
+- id: 18475 #482B
+  en: |
+    {:unk13 D6 00 35 01}{:unk08 01 00 01}You gotta do better!{:clear }NₓLM030 will never get over
+    her land-madness like dis!
+
+  uk: |
+    {:unk13 D6 00 35 01}{:unk08 01 00 01}You gotta do better!{:clear }NₓLM030 will never get over
+    her land-madness like dis!
+
+  fr: |
+    {:unk13 D6 00 35 01}{:unk08 01 00 01}Tu dois faire mieux !{:clear }NₓLM030 ne s'en remettra jamais
+    sa folie terrestre comme ça !
+
+  gr: |
+    {:unk13 D6 00 35 01}{:unk08 01 00 01}Du musst es besser machen!{:clear }NₓLM030 wird nie darüber hinwegkommen
+    Ihr Landwahnsinn wie dis!
+
+  it: |
+    {:unk13 D6 00 35 01}{:unk08 01 00 01}Devi fare meglio!{:clear }NₓLM030 non supererà mai
+    la sua follia terrestre come questa!
+
+  sp: |
+    {:unk13 D6 00 35 01}{:unk08 01 00 01}¡Tienes que hacerlo mejor!{:clear }NₓLM030 nunca lo superará
+    ¡Su locura por la tierra es como esta!
+
+- id: 18725 #4925
+  en: |
+    NₓLM230 Kick
+
+  uk: |
+    NₓLM230 Kick
+
+  fr: |
+    NₓLM230 Coup de pied
+
+  gr: |
+    NₓLM230 Kick
+
+  it: |
+    NₓLM230 Calcio
+
+  sp: |
+    Patada NₓLM230
+
+- id: 21529 #5419
+  en: |
+    {:delayandfade 07 B4} 
+    Upon learning to swim, PₓEX100 is invited to
+    take part in the musical. Not one to turn
+    down any fun, PₓEX100 agrees to participate.
+     
+    The Keyblade's hero can fight, but can he
+    sing and dance? Let the practicing begin!
+
+  uk: |
+    {:delayandfade 07 B4} 
+    Upon learning to swim, PₓEX100 is invited to
+    take part in the musical. Not one to turn
+    down any fun, PₓEX100 agrees to participate.
+     
+    The Keyblade's hero can fight, but can he
+    sing and dance? Let the practicing begin!
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Dès son apprentissage de la natation, PₓEX100 est invité à
+    participer à la comédie musicale. Pas du genre à se tourner
+    en cas de plaisir, PₓEX100 accepte de participer.
+     
+    Le héros de la Keyblade peut se battre, mais peut-il
+    chanter et danser ? Que la pratique commence !
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Beim Erlernen des Schwimmens wird PₓEX100 dazu eingeladen
+    Nehmen Sie am Musical teil. Keiner, den man umdrehen kann
+    Wenn Sie keinen Spaß haben, erklärt sich PₓEX100 zur Teilnahme bereit.
+     
+    Der Held des Schlüsselschwerts kann kämpfen, aber er kann es
+    singen und tanzen? Lasst das Üben beginnen!
+
+  it: |
+    {:delayandfade 07 B4} 
+    Dopo aver imparato a nuotare, PₓEX100 è invitato a farlo
+    prendere parte al musical. Nessuno a cui rivolgersi
+    senza divertirsi, PₓEX100 accetta di partecipare.
+     
+    L'eroe del Keyblade può combattere, ma può farlo
+    cantare e ballare? Che la pratica abbia inizio!
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Al aprender a nadar, se invita a PₓEX100 a
+    participar en el musical. Nadie a quien recurrir
+    Si no quieres divertirte, PₓEX100 acepta participar.
+     
+    El héroe de la Llave Espada puede luchar, pero ¿puede
+    cantar y bailar? ¡Que comience la práctica!
+
+- id: 21530 #541A
+  en: |
+    {:delayandfade 07 B4} 
+    Meanwhile, NₓLM030's actions leave NₓLM040ₓRTN
+    cautious and wary.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    Meanwhile, NₓLM030's actions leave NₓLM040ₓRTN
+    cautious and wary.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Pendant ce temps, les actions de NₓLM030 quittent NₓLM040ₓRTN
+    prudent et méfiant.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Unterdessen verlassen die Aktionen von NₓLM030 König NₓLM040ₓRTN
+    vorsichtig und vorsichtig.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Nel frattempo, le azioni di NₓLM030 lasciano Re Tritone
+    cauto e diffidente.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Mientras tanto, las acciones de NₓLM030 dejan al Rey Tritón.
+    cauteloso y cauteloso.
+
+- id: 21531 #541B
+  en: |
+    {:delayandfade 07 B4} 
+    Worrying doesn't help anyone or solve
+    anything. Why not do something productive
+    instead?
+     
+    The only way for PₓEX100 to help the kingdom
+    is to put on a fantastic show. It's time to
+    practice once again.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    Worrying doesn't help anyone or solve
+    anything. Why not do something productive
+    instead?
+     
+    The only way for PₓEX100 to help the kingdom
+    is to put on a fantastic show. It's time to
+    practice once again.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    S'inquiéter n'aide personne et ne résout
+    n'importe quoi. Pourquoi ne pas faire quelque chose de productif
+    à la place ?
+     
+    Le seul moyen pour PₓEX100 d’aider le royaume
+    c'est offrir un spectacle fantastique. Il est temps de
+    pratiquez encore une fois.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Sich Sorgen zu machen hilft niemandem oder löst keine Lösung
+    irgendetwas. Warum nicht etwas Produktives tun?
+    stattdessen?
+     
+    Die einzige Möglichkeit für PₓEX100, dem Königreich zu helfen
+    ist es, eine fantastische Show zu bieten. Es ist Zeit dafür
+    noch einmal üben.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Preoccuparsi non aiuta nessuno né risolve
+    qualsiasi cosa. Perché non fare qualcosa di produttivo
+    invece?
+     
+    L'unico modo per PₓEX100 di aiutare il regno
+    è mettere su uno spettacolo fantastico. È ora di farlo
+    esercitarsi ancora una volta.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Preocuparse no ayuda a nadie ni soluciona
+    cualquier cosa. ¿Por qué no hacer algo productivo?
+    en cambio?
+     
+    La única forma en que PₓEX100 ayuda al reino
+    es ofrecer un espectáculo fantástico. es hora de
+    practicar una vez más.
+
+- id: 21532 #541C
+  en: |
+    {:delayandfade 07 B4} 
+    A love-struck NₓLM030 yearns for the prince
+    from afar. By sheer luck, she spots his lost
+    treasure, but a large rock is in the way.
+     
+    Using his special powers, PₓEX100 manages to
+    retrieve the pendant for her.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    A love-struck NₓLM030 yearns for the prince
+    from afar. By sheer luck, she spots his lost
+    treasure, but a large rock is in the way.
+     
+    Using his special powers, PₓEX100 manages to
+    retrieve the pendant for her.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Un NₓLM030 amoureux aspire au prince
+    de loin. Par pure chance, elle repère son perdu
+    trésor, mais un gros rocher se trouve sur le chemin.
+     
+    Grâce à ses pouvoirs spéciaux, PₓEX100 parvient à
+    récupérez le pendentif pour elle.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Ein verliebter NₓLM030 sehnt sich nach dem Prinzen
+    aus der Ferne. Durch reines Glück entdeckt sie seinen Verlust
+    Schatz, aber ein großer Stein ist im Weg.
+     
+    Mithilfe seiner besonderen Kräfte gelingt es PₓEX100
+    Holen Sie den Anhänger für sie zurück.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Una NₓLM030 innamorata desidera ardentemente il principe
+    da lontano. Per pura fortuna, vede il suo smarrimento
+    tesoro, ma una grossa roccia si frappone.
+     
+    Usando i suoi poteri speciali, PₓEX100 riesce a farlo
+    recupera il ciondolo per lei.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Un NₓLM030 enamorado anhela al príncipe
+    desde lejos. Por pura suerte, ella ve su pérdida.
+    tesoro, pero una gran roca se interpone en el camino.
+     
+    Usando sus poderes especiales, PₓEX100 logra
+    recupera el colgante para ella.
+
+- id: 21533 #541D
+  en: |
+    {:delayandfade 07 B4} {:width 95}
+    A strange figure approaches a disappointed
+    NₓLM030. It is none other than the sea witch
+    NₓLM270, who was banished from the kingdom
+    a year ago.
+     
+    NₓLM270 promises to turn NₓLM030 into a human,
+    but in exchange, she must give up her voice.
+    NₓLM030 must also kiss the prince before the
+    sun sets on the third day, or else she will be
+    transformed into a hideous creature.
+
+  uk: |
+    {:delayandfade 07 B4} {:width 95}
+    A strange figure approaches a disappointed
+    NₓLM030. It is none other than the sea witch
+    NₓLM270, who was banished from the kingdom
+    a year ago.
+     
+    NₓLM270 promises to turn NₓLM030 into a human,
+    but in exchange, she must give up her voice.
+    NₓLM030 must also kiss the prince before the
+    sun sets on the third day, or else she will be
+    transformed into a hideous creature.
+
+  fr: |
+    {:delayandfade 07 B4} {:width 95}
+    Une silhouette étrange s'approche d'un déçu
+    NₓLM030. Ce n'est autre que la sorcière des mers
+    NₓLM270, qui fut banni du royaume
+    il y a un an.
+     
+    NₓLM270 promet de transformer NₓLM030 en humain,
+    mais en échange, elle doit renoncer à sa voix.
+    NₓLM030 doit également embrasser le prince avant le
+    le soleil se couche le troisième jour, sinon elle sera
+    transformé en une créature hideuse.
+
+  gr: |
+    {:delayandfade 07 B4} {:width 95}
+    Eine seltsame Gestalt nähert sich einem enttäuschten
+    NₓLM030. Es ist niemand anderes als die Seehexe
+    NₓLM270, der aus dem Königreich verbannt wurde
+    vor einem Jahr.
+     
+    NₓLM270 verspricht, NₓLM030 in einen Menschen zu verwandeln.
+    aber im Gegenzug muss sie ihre Stimme aufgeben.
+    NₓLM030 muss den Prinzen auch vorher küssen
+    Am dritten Tag geht die Sonne unter, sonst wird sie es sein
+    in eine abscheuliche Kreatur verwandelt.
+
+  it: |
+    {:delayandfade 07 B4} {:width 95}
+    Una strana figura si avvicina ad un deluso
+    NₓLM030. Non è altro che la strega del mare
+    NₓLM270, che fu bandito dal regno
+    un anno fa.
+     
+    NₓLM270 promette di trasformare NₓLM030 in un essere umano,
+    ma in cambio deve rinunciare alla sua voce.
+    NₓLM030 deve anche baciare il principe prima del
+    il sole tramonta il terzo giorno, altrimenti lo sarà
+    trasformato in una creatura orribile.
+
+  sp: |
+    {:delayandfade 07 B4} {:width 95}
+    Una figura extraña se acerca a un decepcionado.
+    NₓLM030. No es otra que la bruja del mar.
+    NₓLM270, que fue desterrado del reino
+    hace un año.
+     
+    NₓLM270 promete convertir a NₓLM030 en un humano,
+    pero a cambio, deberá renunciar a su voz.
+    NₓLM030 también debe besar al príncipe ante el
+    el sol se pone al tercer día, o de lo contrario será
+    transformado en una criatura espantosa.
+
+- id: 21534 #541E
+  en: |
+    {:delayandfade 07 B4} 
+    As NₓLM030 spends time with the prince, PₓEX100
+    and his friends watch over them from afar.
+    Although their love may be forbidden, the
+    gang can't help but be happy for them.
+     
+    But they can't forget about NₓLM270! Who
+    knows what devious plans she may be
+    concocting?
+
+  uk: |
+    {:delayandfade 07 B4} 
+    As NₓLM030 spends time with the prince, PₓEX100
+    and his friends watch over them from afar.
+    Although their love may be forbidden, the
+    gang can't help but be happy for them.
+     
+    But they can't forget about NₓLM270! Who
+    knows what devious plans she may be
+    concocting?
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Alors que NₓLM030 passe du temps avec le prince, PₓEX100
+    et ses amis veillent sur eux de loin.
+    Même si leur amour peut être interdit, le
+    le gang ne peut s'empêcher d'être heureux pour eux.
+     
+    Mais ils ne peuvent pas oublier le NₓLM270 ! Qui
+    sait quels plans sournois elle peut avoir
+    concocter ?
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Während NₓLM030 Zeit mit dem Prinzen verbringt, PₓEX100
+    und seine Freunde wachen aus der Ferne über sie.
+    Obwohl ihre Liebe verboten sein mag, ist die
+    Die Bande kann nicht anders, als sich für sie zu freuen.
+     
+    Aber sie dürfen NₓLM270 nicht vergessen! Wer
+    weiß, was für abwegige Pläne sie haben könnte
+    zusammenbrauen?
+
+  it: |
+    {:delayandfade 07 B4} 
+    Dato che NₓLM030 trascorre del tempo con il principe, PₓEX100
+    e i suoi amici vegliano su di loro da lontano.
+    Sebbene il loro amore possa essere proibito, il
+    la banda non può fare a meno di essere felice per loro.
+     
+    Ma non possono dimenticarsi di NₓLM270! Chi
+    sa quali piani subdoli potrebbe avere
+    inventando?
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Mientras NₓLM030 pasa tiempo con el príncipe, PₓEX100
+    y sus amigos los vigilan desde lejos.
+    Aunque su amor pueda estar prohibido, el
+    La pandilla no puede evitar estar feliz por ellos.
+     
+    ¡Pero no pueden olvidarse del NₓLM270! quien
+    sabe qué planes tortuosos puede ser
+    inventando?
+
+- id: 21535 #541F
+  en: |
+    {:delayandfade 07 B4} 
+    Everything has been made right, and
+    the kingdom is at peace once again.
+     
+    Now it's time for PₓEX100 to put on a musical
+    for NₓLM030 and the other residents of
+    LM as promised.
+     
+    May the performance put a smile on
+    everyone's face!
+
+  uk: |
+    {:delayandfade 07 B4} 
+    Everything has been made right, and
+    the kingdom is at peace once again.
+     
+    Now it's time for PₓEX100 to put on a musical
+    for NₓLM030 and the other residents of
+    LM as promised.
+     
+    May the performance put a smile on
+    everyone's face!
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Tout a été bien fait, et
+    le royaume est à nouveau en paix.
+     
+    Il est maintenant temps pour le PₓEX100 de monter une comédie musicale
+    pour NₓLM030 et les autres résidents de
+    LM comme promis.
+     
+    Que la performance fasse sourire
+    le visage de tout le monde !
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Alles wurde richtig gemacht, und
+    Im Königreich herrscht wieder Frieden.
+     
+    Jetzt ist es an der Zeit, dass PₓEX100 ein Musical auf die Bühne bringt
+    für NₓLM030 und die anderen Bewohner von
+    LM wie versprochen.
+     
+    Möge die Aufführung ein Lächeln ins Gesicht zaubern
+    Jedermanns Gesicht!
+
+  it: |
+    {:delayandfade 07 B4} 
+    Tutto è stato sistemato e
+    il regno è di nuovo in pace.
+     
+    Adesso è il momento per i PₓEX100 di mettere in scena un musical
+    per NₓLM030 e gli altri residenti di
+    LM come promesso.
+     
+    Possa la performance far sorridere
+    la faccia di tutti!
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Todo se ha arreglado y
+    el reino está en paz una vez más.
+     
+    Ahora es el momento de que PₓEX100 monte un musical.
+    para NₓLM030 y los demás residentes de
+    LM según lo prometido.
+     
+    Que la actuación te haga sonreír.
+    la cara de todos!
+

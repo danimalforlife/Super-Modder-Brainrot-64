@@ -1,0 +1,4560 @@
+- id: 4907 #132B
+  en: |
+    NₓLK030 taught me how to run fast. It
+    sure is easier to catch food now!
+
+  uk: |
+    NₓLK030 taught me how to run fast. It
+    sure is easier to catch food now!
+
+  fr: |
+    NₓLK030 m'a appris à courir vite. Il
+    c'est sûr qu'il est plus facile d'attraper de la nourriture maintenant !
+
+  gr: |
+    NₓLK030 hat mir beigebracht, wie man schnell läuft. Es
+    Sicher ist es jetzt einfacher, Essen zu fangen!
+
+  it: |
+    NₓLK030 mi ha insegnato a correre veloce. Esso
+    certo che ora è più facile prendere il cibo!
+
+  sp: |
+    NₓLK030 me enseñó a correr rápido. eso
+    ¡Seguro que ahora es más fácil atrapar comida!
+
+- id: 4908 #132C
+  en: |
+    He may be living in the {:theme 0A}king´s den{:reset},
+    but he isn´t doing a king´s job.{:clear }Oh... I wonder if NₓLK120 has anything
+    in mind...
+
+  uk: |
+    He may be living in the {:theme 0A}king´s den{:reset},
+    but he isn´t doing a king´s job.{:clear }Oh... I wonder if NₓLK120 has anything
+    in mind...
+
+  fr: |
+    Il vit peut-être dans la tanière du roi {:theme 0A}{:reset},
+    mais il ne fait pas le travail d'un roi.{:clear }Oh... Je me demande si NₓLK120 a quelque chose
+    en tête...
+
+  gr: |
+    Möglicherweise lebt er in der Höhle des {:theme 0A}Königs{:reset},
+    aber er macht keinen königlichen Job.{:clear }Oh... Ich frage mich, ob NₓLK120 etwas hat
+    im Hinterkopf...
+
+  it: |
+    Potrebbe vivere nella tana del {:theme 0A}re{:reset},
+    ma non sta facendo un lavoro da re.{:clear }Oh... mi chiedo se NₓLK120 abbia qualcosa
+    in mente...
+
+  sp: |
+    Puede que esté viviendo en la guarida del rey {:theme 0A}{:reset},
+    pero no está haciendo el trabajo de un rey.{:clear }Oh... Me pregunto si NₓLK120 tiene algo
+    en mente...
+
+- id: 4909 #132D
+  en: |
+    So BₓLK110 fled to the king´s den, hm?
+    That leads to the peak.{:clear }It´s time for PₓLK000 to show everyone
+    he´s fit to be king!
+
+  uk: |
+    So BₓLK110 fled to the king´s den, hm?
+    That leads to the peak.{:clear }It´s time for PₓLK000 to show everyone
+    he´s fit to be king!
+
+  fr: |
+    Alors BₓLK110 s'est enfui dans l'antre du roi, hein ?
+    Cela mène au sommet.{:clear }Il est temps pour PₓLK000 de le montrer à tout le monde
+    il est digne d'être roi !
+
+  gr: |
+    Also ist BₓLK110 in die Höhle des Königs geflohen, hm?
+    Das führt zum Höhepunkt.{:clear }Es ist Zeit, dass PₓLK000 es allen zeigt
+    Er ist fit, König zu sein!
+
+  it: |
+    Quindi BₓLK110 è fuggito nella tana del re, eh?
+    Questo porta al picco.{:clear }È ora che PₓLK000 venga mostrato a tutti
+    è adatto per essere re!
+
+  sp: |
+    Entonces BₓLK110 huyó a la guarida del rey, ¿eh?
+    Eso lleva a la cima.{:clear }Es hora de que PₓLK000 se lo muestre a todos.
+    ¡Está en condiciones de ser rey!
+
+- id: 4910 #132E
+  en: |
+    The king has returned, but much yet
+    needs to be done to restore our kingdom.{:clear }Still, this challenge may be just what
+    PₓLK000 needs.
+
+  uk: |
+    The king has returned, but much yet
+    needs to be done to restore our kingdom.{:clear }Still, this challenge may be just what
+    PₓLK000 needs.
+
+  fr: |
+    Le roi est de retour, mais il reste encore beaucoup de choses
+    doit être fait pour restaurer notre royaume.{:clear }Pourtant, ce défi est peut-être exactement ce que
+    PₓLK000 a besoin.
+
+  gr: |
+    Der König ist zurückgekehrt, aber noch viel
+    muss getan werden, um unser Königreich wiederherzustellen.{:clear }Trotzdem könnte diese Herausforderung genau das Richtige sein
+    PₓLK000 benötigt.
+
+  it: |
+    Il re è tornato, ma ancora molto
+    dobbiamo fare per restaurare il nostro regno.{:clear }Tuttavia, questa sfida potrebbe essere proprio quello
+    Necessita di PₓLK000.
+
+  sp: |
+    El rey ha regresado, pero aún queda mucho
+    hay que hacer para restaurar nuestro reino.{:clear }Aun así, este desafío puede ser justo lo que
+    Necesidades PₓLK000.
+
+- id: 4911 #132F
+  en: |
+    PₓLK000´s in the {:theme 0A}king´s den{:reset},
+    but you´ve seen the ghost, too.{:clear }Please go to him. Seeing you may
+    cheer him up.
+
+  uk: |
+    PₓLK000´s in the {:theme 0A}king´s den{:reset},
+    but you´ve seen the ghost, too.{:clear }Please go to him. Seeing you may
+    cheer him up.
+
+  fr: |
+    PₓLK000 dans la tanière du {:theme 0A}roi{:reset},
+    mais vous avez aussi vu le fantôme.{:clear }S'il vous plaît, allez le voir. En te voyant peut-être
+    remontez le moral.
+
+  gr: |
+    PₓLK000´s in der {:theme 0A}Königshöhle{:reset},
+    Aber du hast den Geist auch gesehen.{:clear }Bitte geh zu ihm. Wir sehen uns vielleicht
+    muntere ihn auf.
+
+  it: |
+    PₓLK000 nella {:theme 0A}tana del re{:reset},
+    ma anche tu hai visto il fantasma.{:clear }Per favore, vai da lui. Vederti potrebbe
+    tiralo su di morale.
+
+  sp: |
+    PₓLK000 en la {:theme 0A}guarida del rey{:reset},
+    pero también has visto al fantasma.{:clear }Por favor, ve con él. verte puede
+    animarlo.
+
+- id: 4912 #1330
+  en: |
+    The hyenas should be in
+    the {:theme 0A}lk05{:reset}.{:clear }After that, it all depends on PₓLK000´s
+    heart.
+
+  uk: |
+    The hyenas should be in
+    the {:theme 0A}lk05{:reset}.{:clear }After that, it all depends on PₓLK000´s
+    heart.
+
+  fr: |
+    Les hyènes devraient être dedans
+    le {:theme 0A}lk05{:reset}.{:clear }Après cela, tout dépend des PₓLK000
+    coeur.
+
+  gr: |
+    Die Hyänen sollten da sein
+    die {:theme 0A}lk05{:reset}.{:clear }Danach hängt alles von PₓLK000 ab
+    Herz.
+
+  it: |
+    Dovrebbero esserci le iene
+    il {:theme 0A}lk05{:reset}.{:clear }Dopo tutto dipende da PₓLK000
+    cuore.
+
+  sp: |
+    Las hienas deberían estar en
+    el {:theme 0A}lk05{:reset}.{:clear }Después de eso, todo depende de PₓLK000
+    corazón.
+
+- id: 4913 #1331
+  en: |
+    PₓLK000 is lucky to have friends such
+    as you.{:clear }If BₓLK110 had friends like you, maybe he
+    wouldn´t be this way.
+
+  uk: |
+    PₓLK000 is lucky to have friends such
+    as you.{:clear }If BₓLK110 had friends like you, maybe he
+    wouldn´t be this way.
+
+  fr: |
+    PₓLK000 a de la chance d'avoir des amis comme ça
+    comme toi.{:clear }Si BₓLK110 avait des amis comme toi, peut-être qu'il
+    ce ne serait pas ainsi.
+
+  gr: |
+    PₓLK000 hat das Glück, solche Freunde zu haben
+    wie du.{:clear }Wenn BₓLK110 Freunde wie dich hätte, vielleicht er
+    wäre nicht so.
+
+  it: |
+    PₓLK000 è fortunato ad avere amici così
+    come te.{:clear }Se BₓLK110 avesse amici come te, forse lui
+    non sarebbe così.
+
+  sp: |
+    PₓLK000 tiene suerte de tener amigos como
+    como tú.{:clear }Si BₓLK110 tuviera amigos como tú, tal vez él
+    no sería así.
+
+- id: 4914 #1332
+  en: |
+    Why doesn´t NₓLK030 like
+    hakuna matata?{:clear }It´s a wonderful phrase that means
+    no worries, no cares! Live for today!
+
+  uk: |
+    Why doesn´t NₓLK030 like
+    hakuna matata?{:clear }It´s a wonderful phrase that means
+    no worries, no cares! Live for today!
+
+  fr: |
+    Pourquoi NₓLK030 n'aime-t-il pas
+    hakuna matata ?{:clear }C'est une phrase merveilleuse qui signifie
+    pas de soucis, pas de soucis ! Vivez pour aujourd'hui !
+
+  gr: |
+    Warum gefällt NₓLK030 nicht
+    hakuna matata?{:clear }Es ist ein wunderbarer Satz, der bedeutet
+    Keine Sorge, keine Sorgen! Lebe für heute!
+
+  it: |
+    Perché NₓLK030 non piace
+    hakuna matata?{:clear }È una frase meravigliosa che significa
+    nessuna preoccupazione, nessuna preoccupazione! Vivi per oggi!
+
+  sp: |
+    ¿Por qué no le gusta a NₓLK030?
+    ¿hakuna matata?{:clear }Es una frase maravillosa que significa
+    ¡No te preocupes, no te preocupes! ¡Vive el hoy!
+
+- id: 4916 #1334
+  en: |
+    NₓLK030 wants to be left alone.
+    Why don´t you go cheer up PₓLK000?{:clear }hakuna matata...
+    You understand, don´t you, guys?
+
+  uk: |
+    NₓLK030 wants to be left alone.
+    Why don´t you go cheer up PₓLK000?{:clear }hakuna matata...
+    You understand, don´t you, guys?
+
+  fr: |
+    NₓLK030 veut qu'on le laisse tranquille.
+    Pourquoi n'irais-tu pas remonter le moral de PₓLK000 ?{:clear }hakuna matata...
+    Vous comprenez, n'est-ce pas, les gars ?
+
+  gr: |
+    NₓLK030 möchte in Ruhe gelassen werden.
+    Warum gehst du nicht und munterst PₓLK000 auf?{:clear }hakuna matata...
+    Ihr versteht, nicht wahr, Jungs?
+
+  it: |
+    NₓLK030 vuole essere lasciato solo.
+    Perché non vai a rallegrarti PₓLK000?{:clear }hakuna matata...
+    Capite, vero, ragazzi?
+
+  sp: |
+    NₓLK030 quiere que lo dejen en paz.
+    ¿Por qué no te animas PₓLK000?{:clear }hakuna matata...
+    Lo entendéis, ¿no, chicos?
+
+- id: 4919 #1337
+  en: |
+    NₓLK030 and the others are in trouble!
+    We´ve got to get to lk00!
+
+  uk: |
+    NₓLK030 and the others are in trouble!
+    We´ve got to get to lk00!
+
+  fr: |
+    NₓLK030 et les autres sont en difficulté !
+    Nous devons arriver à lk00 !
+
+  gr: |
+    NₓLK030 und die anderen sind in Schwierigkeiten!
+    Wir müssen lk00 erreichen!
+
+  it: |
+    NₓLK030 e gli altri sono nei guai!
+    Dobbiamo arrivare a lk00!
+
+  sp: |
+    ¡NₓLK030 y los demás están en problemas!
+    ¡Tenemos que llegar a lk00!
+
+- id: 4928 #1340
+  en: |
+    Hey, why the long face, PₓLK000?
+    You gotta lighten up and live a little!
+
+  uk: |
+    Hey, why the long face, PₓLK000?
+    You gotta lighten up and live a little!
+
+  fr: |
+    Hé, pourquoi ce visage long, PₓLK000 ?
+    Il faut se détendre et vivre un peu !
+
+  gr: |
+    Hey, warum das lange Gesicht, PₓLK000?
+    Du musst lockerer werden und ein wenig leben!
+
+  it: |
+    Ehi, perché quella faccia lunga, PₓLK000?
+    Devi rilassarti e vivere un po'!
+
+  sp: |
+    Oye, ¿por qué esa cara larga, PₓLK000?
+    ¡Tienes que relajarte y vivir un poco!
+
+- id: 4931 #1343
+  en: |
+    we were told that PₓLK000
+    died alongside him.
+
+  uk: |
+    we were told that PₓLK000
+    died alongside him.
+
+  fr: |
+    on nous a dit que PₓLK000
+    est mort à ses côtés.
+
+  gr: |
+    Uns wurde gesagt, dass PₓLK000
+    starb neben ihm.
+
+  it: |
+    ci è stato detto che PₓLK000
+    morì insieme a lui.
+
+  sp: |
+    nos dijeron que PₓLK000
+    murió junto a él.
+
+- id: 4932 #1344
+  en: |
+    PₓLK000!
+
+  uk: |
+    PₓLK000!
+
+  fr: |
+    PₓLK000 !
+
+  gr: |
+    PₓLK000!
+
+  it: |
+    PₓLK000!
+
+  sp: |
+    ¡PₓLK000!
+
+- id: 4933 #1345
+  en: |
+    PₓLK000! Wait!
+
+  uk: |
+    PₓLK000! Wait!
+
+  fr: |
+    PₓLK000 ! Attendez!
+
+  gr: |
+    PₓLK000! Warten!
+
+  it: |
+    PₓLK000! Aspettare!
+
+  sp: |
+    ¡PₓLK000! ¡Esperar!
+
+- id: 4934 #1346
+  en: |
+    PₓLK000, you´ve got to come back
+    to lk00.
+
+  uk: |
+    PₓLK000, you´ve got to come back
+    to lk00.
+
+  fr: |
+    PₓLK000, tu dois revenir
+    à lk00.
+
+  gr: |
+    PₓLK000, du musst zurückkommen
+    bis lk00.
+
+  it: |
+    PₓLK000, devi tornare
+    a lk00.
+
+  sp: |
+    PₓLK000, tienes que volver
+    a lk00.
+
+- id: 4938 #134A
+  en: |
+    PₓLK000! You´re...alive!
+
+  uk: |
+    PₓLK000! You´re...alive!
+
+  fr: |
+    PₓLK000 ! Vous êtes... vivant !
+
+  gr: |
+    PₓLK000! Du bist... am Leben!
+
+  it: |
+    PₓLK000! Sei...vivo!
+
+  sp: |
+    ¡PₓLK000! ¡Estás... vivo!
+
+- id: 4939 #134B
+  en: |
+    Where´s PₓLK000?
+
+  uk: |
+    Where´s PₓLK000?
+
+  fr: |
+    Où est le PₓLK000 ?
+
+  gr: |
+    Wo sind PₓLK000?
+
+  it: |
+    Dov'è PₓLK000?
+
+  sp: |
+    ¿Dónde está PₓLK000?
+
+- id: 4940 #134C
+  en: |
+    PₓLK000!
+
+  uk: |
+    PₓLK000!
+
+  fr: |
+    PₓLK000 !
+
+  gr: |
+    PₓLK000!
+
+  it: |
+    PₓLK000!
+
+  sp: |
+    ¡PₓLK000!
+
+- id: 4944 #1350
+  en: |
+    BₓLK110!?
+
+  uk: |
+    BₓLK110!?
+
+  fr: |
+    BₓLK110 !?
+
+  gr: |
+    BₓLK110!?
+
+  it: |
+    BₓLK110!?
+
+  sp: |
+    ¿¡BₓLK110!?
+
+- id: 4945 #1351
+  en: |
+    {:unk13 B5 00 4E 00}{:unk08 01 01 04}Have you come to see PₓLK000?
+
+  uk: |
+    {:unk13 B5 00 4E 00}{:unk08 01 01 04}Have you come to see PₓLK000?
+
+  fr: |
+    {:unk13 B5 00 4E 00}{:unk08 01 01 04}Es-tu venu voir PₓLK000 ?
+
+  gr: |
+    {:unk13 B5 00 4E 00}{:unk08 01 01 04}Sind Sie gekommen, um PₓLK000 zu sehen?
+
+  it: |
+    {:unk13 B5 00 4E 00}{:unk08 01 01 04}Sei venuto a vedere PₓLK000?
+
+  sp: |
+    {:unk13 B5 00 4E 00}{:unk08 01 01 04}¿Has venido a ver PₓLK000?
+
+- id: 4950 #1356
+  en: |
+    {:unk13 91 00 87 00}{:unk08 01 00 05}Where´s PₓLK000?
+
+  uk: |
+    {:unk13 91 00 87 00}{:unk08 01 00 05}Where´s PₓLK000?
+
+  fr: |
+    {:unk13 91 00 87 00}{:unk08 01 00 05}Où est PₓLK000 ?
+
+  gr: |
+    {:unk13 91 00 87 00}{:unk08 01 00 05}Wo ist PₓLK000?
+
+  it: |
+    {:unk13 91 00 87 00}{:unk08 01 00 05}Dov'è PₓLK000?
+
+  sp: |
+    {:unk13 91 00 87 00}{:unk08 01 00 05}¿Dónde está PₓLK000?
+
+- id: 4952 #1358
+  en: |
+    PₓLK000!
+
+  uk: |
+    PₓLK000!
+
+  fr: |
+    PₓLK000 !
+
+  gr: |
+    PₓLK000!
+
+  it: |
+    PₓLK000!
+
+  sp: |
+    ¡PₓLK000!
+
+- id: 4954 #135A
+  en: |
+    PₓLK000 seems fine now.
+
+  uk: |
+    PₓLK000 seems fine now.
+
+  fr: |
+    PₓLK000 semble bien maintenant.
+
+  gr: |
+    PₓLK000 scheint jetzt in Ordnung zu sein.
+
+  it: |
+    PₓLK000 sembra a posto adesso.
+
+  sp: |
+    PₓLK000 parece estar bien ahora.
+
+- id: 8091 #1F9B
+  en: |
+    Fight the hyenas while protecting NₓLK020 and NₓLK010!
+
+  uk: |
+    Fight the hyenas while protecting NₓLK020 and NₓLK010!
+
+  fr: |
+    Combattez les hyènes tout en protégeant NₓLK020 et NₓLK010 !
+
+  gr: |
+    Bekämpfe die Hyänen und beschütze gleichzeitig NₓLK020 und NₓLK010!
+
+  it: |
+    Combatti le iene proteggendo NₓLK020 e NₓLK010!
+
+  sp: |
+    ¡Lucha contra las hienas mientras proteges a Pumba y a NₓLK010!
+
+- id: 8093 #1F9D
+  en: |
+    Defeat the three hyenas, BₓLK100, BₓLK100ₓ10, and BₓLK100ₓ20!
+
+  uk: |
+    Defeat the three hyenas, BₓLK100, BₓLK100ₓ10, and BₓLK100ₓ20!
+
+  fr: |
+    Battez les trois hyènes, BₓLK100, BₓLK100ₓ10 et BₓLK100ₓ20 !
+
+  gr: |
+    Besiege die drei Hyänen BₓLK100, BₓLK100ₓ10 und BₓLK100ₓ20!
+
+  it: |
+    Sconfiggi le tre iene, BₓLK100, BₓLK100ₓ10 e BₓLK100ₓ20!
+
+  sp: |
+    ¡Derrota a las tres hienas, BₓLK100, BₓLK100ₓ10 y BₓLK100ₓ20!
+
+- id: 8486 #2126
+  en: |
+    I dunno, PₓEX100.
+    I get the feelin´ they might live here.
+
+  uk: |
+    I dunno, PₓEX100.
+    I get the feelin´ they might live here.
+
+  fr: |
+    Je ne sais pas, PₓEX100.
+    J'ai l'impression qu'ils pourraient vivre ici.
+
+  gr: |
+    Ich weiß nicht, PₓEX100.
+    Ich habe das Gefühl, dass sie hier leben könnten.
+
+  it: |
+    Non lo so, PₓEX100.
+    Ho la sensazione che potrebbero vivere qui.
+
+  sp: |
+    No sé, PₓEX100.
+    Tengo la sensación de que podrían vivir aquí.
+
+- id: 8492 #212C
+  en: |
+    Gawrsh, PₓEX100--
+    I think WE´RE the lunch!
+
+  uk: |
+    Gawrsh, PₓEX100--
+    I think WE´RE the lunch!
+
+  fr: |
+    Gawrsh, PₓEX100--
+    Je pense que NOUS SOMMES le déjeuner !
+
+  gr: |
+    Gawrsh, PₓEX100--
+    Ich glaube, WIR SIND das Mittagessen!
+
+  it: |
+    Gawrsh, PₓEX100--
+    Penso che SIAMO il pranzo!
+
+  sp: |
+    Gawrsh, PₓEX100--
+    ¡Creo que SOMOS el almuerzo!
+
+- id: 8495 #212F
+  en: |
+    Man, that BₓLK110´s got the worst timing.
+
+  uk: |
+    Man, that BₓLK110´s got the worst timing.
+
+  fr: |
+    Mec, ce BₓLK110 a le pire timing.
+
+  gr: |
+    Mann, dieser BₓLK110 hat das schlechteste Timing.
+
+  it: |
+    Cavolo, quel BₓLK110 ha il tempismo peggiore.
+
+  sp: |
+    Hombre, ese BₓLK110 llegó en el peor momento.
+
+- id: 8511 #213F
+  en: |
+    Hey, do you know if a guy
+    named PₓEH000 is there?
+
+  uk: |
+    Hey, do you know if a guy
+    named PₓEH000 is there?
+
+  fr: |
+    Hé, tu sais si un mec
+    le nom PₓEH000 existe-t-il ?
+
+  gr: |
+    Hey, weißt du, ob ein Typ?
+    mit dem Namen PₓEH000 gibt es?
+
+  it: |
+    Ehi, sai se è un ragazzo
+    denominato PₓEH000 c'è?
+
+  sp: |
+    Oye, ¿sabes si un chico
+    llamado PₓEH000 ¿hay?
+
+- id: 8513 #2141
+  en: |
+    Or maybe this really big bully named NₓEX760?
+
+  uk: |
+    Or maybe this really big bully named NₓEX760?
+
+  fr: |
+    Ou peut-être ce très gros tyran nommé NₓEX760 ?
+
+  gr: |
+    Oder vielleicht dieser wirklich große Tyrann namens NₓEX760?
+
+  it: |
+    O forse questo bullo davvero grande chiamato NₓEX760?
+
+  sp: |
+    ¿O tal vez este gran matón llamado NₓEX760?
+
+- id: 8516 #2144
+  en: |
+    BₓLK110 and the hyenas have made
+    things unbearable for everyone.
+
+  uk: |
+    BₓLK110 and the hyenas have made
+    things unbearable for everyone.
+
+  fr: |
+    BₓLK110 et les hyènes ont fait
+    des choses insupportables pour tout le monde.
+
+  gr: |
+    BₓLK110 und die Hyänen haben es geschafft
+    Dinge, die für alle unerträglich sind.
+
+  it: |
+    BₓLK110 e le iene ce l'hanno fatta
+    cose insopportabili per tutti.
+
+  sp: |
+    BₓLK110 y las hienas han hecho
+    cosas insoportables para todos.
+
+- id: 8520 #2148
+  en: |
+    Ya mean take on this BₓLK110 guy
+    and all those hyenas?
+
+  uk: |
+    Ya mean take on this BₓLK110 guy
+    and all those hyenas?
+
+  fr: |
+    Tu veux dire, affronte ce gars BₓLK110
+    et toutes ces hyènes ?
+
+  gr: |
+    Du meinst, nimm es mit diesem BₓLK110-Typen auf
+    und all diese Hyänen?
+
+  it: |
+    Intendi affrontare questo ragazzo da BₓLK110
+    e tutte quelle iene?
+
+  sp: |
+    Te refieres a enfrentarte a este tipo BₓLK110.
+    ¿Y todas esas hienas?
+
+- id: 8521 #2149
+  en: |
+    BₓLK110?
+
+  uk: |
+    BₓLK110?
+
+  fr: |
+    BₓLK110 ?
+
+  gr: |
+    BₓLK110?
+
+  it: |
+    BₓLK110?
+
+  sp: |
+    ¿BₓLK110?
+
+- id: 8528 #2150
+  en: |
+    PₓEX100...
+
+  uk: |
+    PₓEX100...
+
+  fr: |
+    PₓEX100...
+
+  gr: |
+    PₓEX100...
+
+  it: |
+    PₓEX100...
+
+  sp: |
+    PₓEX100...
+
+- id: 8533 #2155
+  en: |
+    We´re supposed to meet her
+    at a place called lk00.
+
+  uk: |
+    We´re supposed to meet her
+    at a place called lk00.
+
+  fr: |
+    Nous sommes censés la rencontrer
+    à un endroit appelé lk00.
+
+  gr: |
+    Wir sollten sie treffen
+    an einem Ort namens lk00.
+
+  it: |
+    Dovremmo incontrarla
+    in un posto chiamato lk00.
+
+  sp: |
+    Se supone que debemos conocerla
+    en un lugar llamado lk00.
+
+- id: 8536 #2158
+  en: |
+    I told NₓLK120 you might be able to help
+    us force BₓLK110 and the hyenas{:delay C8 00}{:clear }out of the LK.
+
+  uk: |
+    I told NₓLK120 you might be able to help
+    us force BₓLK110 and the hyenas{:delay C8 00}{:clear }out of the LK.
+
+  fr: |
+    J'ai dit à NₓLK120 que tu pourrais peut-être m'aider
+    Nous forçons BₓLK110 et les hyènes{:delay C8 00}{:clear }à quitter la Terre des Lions.
+
+  gr: |
+    Ich habe NₓLK120 gesagt, dass Sie vielleicht helfen können
+    Wir zwingen BₓLK110 und die Hyänen{:delay C8 00}{:clear }aus dem Geweihten Land.
+
+  it: |
+    Ho detto a NₓLK120 che potresti essere in grado di aiutarmi
+    costringiamo BₓLK110 e le iene{:delay C8 00}{:clear } a uscire dalle Terre del Branco.
+
+  sp: |
+    Le dije a NₓLK120 que tal vez puedas ayudar.
+    Obligemos a BₓLK110 y a las hienas{:delay C8 00}{:clear } a salir de las Tierras del Reino.
+
+- id: 8539 #215B
+  en: |
+    I think she means
+    you´re not cut out for the job, PₓEX100.
+
+  uk: |
+    I think she means
+    you´re not cut out for the job, PₓEX100.
+
+  fr: |
+    Je pense qu'elle veut dire
+    vous n'êtes pas fait pour le travail, PₓEX100.
+
+  gr: |
+    Ich denke, sie meint
+    Du bist für den Job nicht geeignet, PₓEX100.
+
+  it: |
+    Penso che intenda
+    non sei tagliato per questo lavoro, PₓEX100.
+
+  sp: |
+    Creo que ella quiere decir
+    No estás hecho para el trabajo, PₓEX100.
+
+- id: 8542 #215E
+  en: |
+    You´d better go before
+    BₓLK110 finds out you´re here.
+
+  uk: |
+    You´d better go before
+    BₓLK110 finds out you´re here.
+
+  fr: |
+    Tu ferais mieux d'y aller avant
+    BₓLK110 découvre que vous êtes ici.
+
+  gr: |
+    Du gehst besser vorher
+    BₓLK110 findet heraus, dass Sie hier sind.
+
+  it: |
+    Faresti meglio ad andare prima
+    BₓLK110 scopre che sei qui.
+
+  sp: |
+    Será mejor que te vayas antes
+    BₓLK110 descubre que estás aquí.
+
+- id: 8545 #2161
+  en: |
+    Look at that, here comes BₓLK110--the king.
+
+  uk: |
+    Look at that, here comes BₓLK110--the king.
+
+  fr: |
+    Regardez ça, voici BₓLK110 – le roi.
+
+  gr: |
+    Schauen Sie sich das an, hier kommt BₓLK110 – der König.
+
+  it: |
+    Guarda, ecco che arriva BₓLK110... il re.
+
+  sp: |
+    Mira eso, aquí viene BₓLK110, el rey.
+
+- id: 8546 #2162
+  en: |
+    And NₓEX760!
+
+  uk: |
+    And NₓEX760!
+
+  fr: |
+    Et le NₓEX760 !
+
+  gr: |
+    Und NₓEX760!
+
+  it: |
+    E NₓEX760!
+
+  sp: |
+    ¡Y NₓEX760!
+
+- id: 8551 #2167
+  en: |
+    PₓEX100!!
+
+  uk: |
+    PₓEX100!!
+
+  fr: |
+    PₓEX100 !!
+
+  gr: |
+    PₓEX100!!
+
+  it: |
+    PₓEX100!!
+
+  sp: |
+    PₓEX100!!
+
+- id: 8553 #2169
+  en: |
+    The herds have moved on, BₓLK110.
+    We can´t hunt in a land with no prey.
+
+  uk: |
+    The herds have moved on, BₓLK110.
+    We can´t hunt in a land with no prey.
+
+  fr: |
+    Les troupeaux ont évolué, BₓLK110.
+    Nous ne pouvons pas chasser dans un pays sans proies.
+
+  gr: |
+    Die Herden sind weitergezogen, BₓLK110.
+    Wir können nicht in einem Land ohne Beute jagen.
+
+  it: |
+    Le mandrie sono andate avanti, BₓLK110.
+    Non possiamo cacciare in una terra senza prede.
+
+  sp: |
+    Los rebaños han seguido adelante, BₓLK110.
+    No podemos cazar en una tierra sin presas.
+
+- id: 8557 #216D
+  en: |
+    Well, they´re all yours, BₓLK110.
+
+  uk: |
+    Well, they´re all yours, BₓLK110.
+
+  fr: |
+    Eh bien, ils sont tous à vous, BₓLK110.
+
+  gr: |
+    Nun, sie gehören alle dir, BₓLK110.
+
+  it: |
+    Bene, sono tutti tuoi, BₓLK110.
+
+  sp: |
+    Bueno, son todos tuyos, BₓLK110.
+
+- id: 8570 #217A
+  en: |
+    I guess NₓLK120 was right.
+
+  uk: |
+    I guess NₓLK120 was right.
+
+  fr: |
+    Je suppose que NₓLK120 avait raison.
+
+  gr: |
+    Ich denke, NₓLK120 hatte recht.
+
+  it: |
+    Immagino che NₓLK120 avesse ragione.
+
+  sp: |
+    Supongo que NₓLK120 tenía razón.
+
+- id: 8575 #217F
+  en: |
+    BₓLK110.
+
+  uk: |
+    BₓLK110.
+
+  fr: |
+    BₓLK110.
+
+  gr: |
+    BₓLK110.
+
+  it: |
+    BₓLK110.
+
+  sp: |
+    BₓLK110.
+
+- id: 8577 #2181
+  en: |
+    It must be PₓLK000!
+
+  uk: |
+    It must be PₓLK000!
+
+  fr: |
+    Ce doit être PₓLK000 !
+
+  gr: |
+    Es muss PₓLK000 sein!
+
+  it: |
+    Deve essere PₓLK000!
+
+  sp: |
+    ¡Debe ser PₓLK000!
+
+- id: 8578 #2182
+  en: |
+    PₓEX100! Hurry!
+
+  uk: |
+    PₓEX100! Hurry!
+
+  fr: |
+    PₓEX100 ! Dépêchez-vous!
+
+  gr: |
+    PₓEX100! Beeil dich!
+
+  it: |
+    PₓEX100! Fretta!
+
+  sp: |
+    ¡PₓEX100! ¡Apurarse!
+
+- id: 8580 #2184
+  en: |
+    I-it´s me--PₓEX100!
+    PₓEX020 and PₓEX030 are here, too.
+
+  uk: |
+    I-it´s me--PₓEX100!
+    PₓEX020 and PₓEX030 are here, too.
+
+  fr: |
+    C'est moi... PₓEX100 !
+    PₓEX020 et PₓEX030 sont également présents.
+
+  gr: |
+    Ich bin es – PₓEX100!
+    PₓEX020 und PₓEX030 sind auch hier.
+
+  it: |
+    Sono io... PₓEX100!
+    Anche PₓEX020 e PₓEX030 sono qui.
+
+  sp: |
+    ¡Soy yo, PₓEX100!
+    PₓEX020 y PₓEX030 también están aquí.
+
+- id: 8581 #2185
+  en: |
+    PₓEX100! PₓEX020! PₓEX030!
+
+  uk: |
+    PₓEX100! PₓEX020! PₓEX030!
+
+  fr: |
+    PₓEX100 ! PₓEX020! PₓEX030!
+
+  gr: |
+    PₓEX100! PₓEX020! PₓEX030!
+
+  it: |
+    PₓEX100! PₓEX020! PₓEX030!
+
+  sp: |
+    ¡PₓEX100! PₓEX020! PₓEX030!
+
+- id: 8583 #2187
+  en: |
+    Help! PₓLK000! Heeelp!
+
+  uk: |
+    Help! PₓLK000! Heeelp!
+
+  fr: |
+    Aide! PₓLK000 ! Salut!
+
+  gr: |
+    Helfen! PₓLK000! Huch!
+
+  it: |
+    Aiuto! PₓLK000! Aiuto!
+
+  sp: |
+    ¡Ayuda! ¡PₓLK000! ¡Ayuda!
+
+- id: 8585 #2189
+  en: |
+    NₓLK010? NₓLK020!?
+
+  uk: |
+    NₓLK010? NₓLK020!?
+
+  fr: |
+    NₓLK010? NₓLK020 !?
+
+  gr: |
+    NₓLK010? NₓLK020!?
+
+  it: |
+    NₓLK010? Pumba!?
+
+  sp: |
+    ¿NₓLK010? ¿¡Pumba!?
+
+- id: 8588 #218C
+  en: |
+    Command 230!
+
+  uk: |
+    Command 230!
+
+  fr: |
+    Commande 230 !
+
+  gr: |
+    Befehls 230!
+
+  it: |
+    Comando 230!
+
+  sp: |
+    ¡Comando 230!
+
+- id: 8589 #218D
+  en: |
+    It´s NₓLK030! Don´t you recognize her?
+
+  uk: |
+    It´s NₓLK030! Don´t you recognize her?
+
+  fr: |
+    C'est NₓLK030 ! Vous ne la reconnaissez pas ?
+
+  gr: |
+    Es ist NₓLK030! Erkennst du sie nicht?
+
+  it: |
+    È NₓLK030! Non la riconosci?
+
+  sp: |
+    ¡Es NₓLK030! ¿No la reconoces?
+
+- id: 8590 #218E
+  en: |
+    NₓLK030?
+
+  uk: |
+    NₓLK030?
+
+  fr: |
+    NₓLK030?
+
+  gr: |
+    NₓLK030?
+
+  it: |
+    NₓLK030?
+
+  sp: |
+    ¿NₓLK030?
+
+- id: 8591 #218F
+  en: |
+    It´s me, PₓLK000!
+
+  uk: |
+    It´s me, PₓLK000!
+
+  fr: |
+    C'est moi, PₓLK000 !
+
+  gr: |
+    Ich bin es, PₓLK000!
+
+  it: |
+    Sono io, PₓLK000!
+
+  sp: |
+    ¡Soy yo, PₓLK000!
+
+- id: 8592 #2190
+  en: |
+    PₓLK000!
+
+  uk: |
+    PₓLK000!
+
+  fr: |
+    PₓLK000 !
+
+  gr: |
+    PₓLK000!
+
+  it: |
+    PₓLK000!
+
+  sp: |
+    ¡PₓLK000!
+
+- id: 8602 #219A
+  en: |
+    I thought PₓEX100 might be
+    able to help,{:delay 87 00}{:clear }but you´re the only one
+    who can save us from BₓLK110.
+
+  uk: |
+    I thought PₓEX100 might be
+    able to help,{:delay 87 00}{:clear }but you´re the only one
+    who can save us from BₓLK110.
+
+  fr: |
+    Je pensais que le PₓEX100 pourrait être
+    capable d'aider,{:delay 87 00}{:clear }mais tu es le seul
+    qui peut nous sauver du BₓLK110.
+
+  gr: |
+    Ich dachte, PₓEX100 könnte es sein
+    Ich kann helfen,{:delay 87 00}{:clear }aber du bist der Einzige
+    Wer kann uns vor BₓLK110 retten?
+
+  it: |
+    Pensavo che PₓEX100 potesse esserlo
+    in grado di aiutarti,{:delay 87 00}{:clear }ma sei l'unico
+    chi può salvarci da BₓLK110.
+
+  sp: |
+    Pensé que PₓEX100 podría ser
+    puedo ayudar,{:delay 87 00}{:clear }pero eres el único
+    ¿Quién puede salvarnos de BₓLK110?
+
+- id: 8606 #219E
+  en: |
+    PₓLK000...
+
+  uk: |
+    PₓLK000...
+
+  fr: |
+    PₓLK000...
+
+  gr: |
+    PₓLK000...
+
+  it: |
+    PₓLK000...
+
+  sp: |
+    PₓLK000...
+
+- id: 8609 #21A1
+  en: |
+    He´s not the PₓLK000 I remember.
+
+  uk: |
+    He´s not the PₓLK000 I remember.
+
+  fr: |
+    Ce n'est pas le PₓLK000 dont je me souviens.
+
+  gr: |
+    Er ist nicht der PₓLK000, an den ich mich erinnere.
+
+  it: |
+    Non è il PₓLK000 che ricordo.
+
+  sp: |
+    No es el PₓLK000 que recuerdo.
+
+- id: 8616 #21A8
+  en: |
+    PₓLK000...you have forgotten who you are.
+    You must take your place in the WₓEX010ₓ80.
+
+  uk: |
+    PₓLK000...you have forgotten who you are.
+    You must take your place in the WₓEX010ₓ80.
+
+  fr: |
+    PₓLK000...vous avez oublié qui vous êtes.
+    Vous devez prendre place dans le WₓEX010ₓ80.
+
+  gr: |
+    PₓLK000...du hast vergessen, wer du bist.
+    Sie müssen Ihren Platz im WₓEX010ₓ80 einnehmen.
+
+  it: |
+    PₓLK000... hai dimenticato chi sei.
+    Devi prendere posto nel WₓEX010ₓ80.
+
+  sp: |
+    PₓLK000...has olvidado quién eres.
+    Debes ocupar tu lugar en el WₓEX010ₓ80.
+
+- id: 8622 #21AE
+  en: |
+    Yes, NₓLK010. This is my home.
+
+  uk: |
+    Yes, NₓLK010. This is my home.
+
+  fr: |
+    Oui, NₓLK010. C'est ma maison.
+
+  gr: |
+    Ja, NₓLK010. Das ist mein Zuhause.
+
+  it: |
+    Sì, NₓLK010. Questa è casa mia.
+
+  sp: |
+    Sí, NₓLK010. Esta es mi casa.
+
+- id: 8624 #21B0
+  en: |
+    PₓLK000´s the rightful king.
+
+  uk: |
+    PₓLK000´s the rightful king.
+
+  fr: |
+    PₓLK000 est le roi légitime.
+
+  gr: |
+    PₓLK000 ist der rechtmäßige König.
+
+  it: |
+    PₓLK000 è il legittimo re.
+
+  sp: |
+    PₓLK000 es el rey legítimo.
+
+- id: 8625 #21B1
+  en: |
+    The choice is yours, BₓLK110.
+    Either step down or fight.
+
+  uk: |
+    The choice is yours, BₓLK110.
+    Either step down or fight.
+
+  fr: |
+    Le choix vous appartient, BₓLK110.
+    Soit vous démissionnez, soit vous vous battez.
+
+  gr: |
+    Sie haben die Wahl, BₓLK110.
+    Entweder zurücktreten oder kämpfen.
+
+  it: |
+    A te la scelta, BₓLK110.
+    O ti dimetti o combatti.
+
+  sp: |
+    La elección es tuya, BₓLK110.
+    O dimitir o luchar.
+
+- id: 8627 #21B3
+  en: |
+    I´d hate to be responsible for the
+    death of a family member, PₓLK000...
+
+  uk: |
+    I´d hate to be responsible for the
+    death of a family member, PₓLK000...
+
+  fr: |
+    Je détesterais être responsable du
+    décès d'un membre de la famille, PₓLK000...
+
+  gr: |
+    Ich würde es hassen, dafür verantwortlich zu sein
+    Tod eines Familienmitglieds, PₓLK000...
+
+  it: |
+    Non vorrei essere responsabile per questo
+    morte di un membro della famiglia, PₓLK000...
+
+  sp: |
+    Odiaría ser responsable de
+    muerte de un familiar, PₓLK000...
+
+- id: 8630 #21B6
+  en: |
+    PₓLK000, what´s he talking about?
+
+  uk: |
+    PₓLK000, what´s he talking about?
+
+  fr: |
+    PₓLK000, de quoi parle-t-il ?
+
+  gr: |
+    PₓLK000, wovon redet er?
+
+  it: |
+    PₓLK000, di cosa sta parlando?
+
+  sp: |
+    PₓLK000, ¿de qué está hablando?
+
+- id: 8645 #21C5
+  en: |
+    PₓLK000! You get BₓLK110!
+    We´ll handle these guys!
+
+  uk: |
+    PₓLK000! You get BₓLK110!
+    We´ll handle these guys!
+
+  fr: |
+    PₓLK000 ! Vous obtenez 110 BₓLK !
+    Nous allons nous occuper de ces gars-là !
+
+  gr: |
+    PₓLK000! Sie erhalten BₓLK110!
+    Wir kümmern uns um diese Jungs!
+
+  it: |
+    PₓLK000! Ottieni BₓLK110!
+    Ci occuperemo di questi ragazzi!
+
+  sp: |
+    ¡PₓLK000! ¡Obtienes BₓLK110!
+    ¡Nosotros nos encargaremos de estos chicos!
+
+- id: 8648 #21C8
+  en: |
+    This is his fight, PₓEX020.
+
+  uk: |
+    This is his fight, PₓEX020.
+
+  fr: |
+    C'est son combat, PₓEX020.
+
+  gr: |
+    Das ist sein Kampf, PₓEX020.
+
+  it: |
+    Questo è il suo combattimento, PₓEX020.
+
+  sp: |
+    Esta es su pelea, PₓEX020.
+
+- id: 8652 #21CC
+  en: |
+    Anger and jealousy turned the king of
+    lk00 into a Heartless!
+
+  uk: |
+    Anger and jealousy turned the king of
+    lk00 into a Heartless!
+
+  fr: |
+    La colère et la jalousie ont transformé le roi de
+    lk00 dans un Sans-cœur !
+
+  gr: |
+    Wut und Eifersucht machten den König aus
+    lk00 in einen Herzlosen!
+
+  it: |
+    La rabbia e la gelosia trasformarono il re
+    lk00 in un Heartless!
+
+  sp: |
+    La ira y los celos convirtieron al rey de
+    lk00 en un Heartless!
+
+- id: 8657 #21D1
+  en: |
+    I´ll go tell PₓLK000.
+
+  uk: |
+    I´ll go tell PₓLK000.
+
+  fr: |
+    Je vais prévenir PₓLK000.
+
+  gr: |
+    Ich werde es PₓLK000 sagen.
+
+  it: |
+    Vado a dirlo a PₓLK000.
+
+  sp: |
+    Iré a decirle a PₓLK000.
+
+- id: 8673 #21E1
+  en: |
+    Hey, how´s PₓLK000?
+
+  uk: |
+    Hey, how´s PₓLK000?
+
+  fr: |
+    Hé, comment va le PₓLK000 ?
+
+  gr: |
+    Hey, wie geht es PₓLK000?
+
+  it: |
+    Ehi, come va PₓLK000?
+
+  sp: |
+    Hola, ¿cómo está PₓLK000?
+
+- id: 8676 #21E4
+  en: |
+    PₓLK000!
+
+  uk: |
+    PₓLK000!
+
+  fr: |
+    PₓLK000 !
+
+  gr: |
+    PₓLK000!
+
+  it: |
+    PₓLK000!
+
+  sp: |
+    ¡PₓLK000!
+
+- id: 8678 #21E6
+  en: |
+    PₓLK000!
+
+  uk: |
+    PₓLK000!
+
+  fr: |
+    PₓLK000 !
+
+  gr: |
+    PₓLK000!
+
+  it: |
+    PₓLK000!
+
+  sp: |
+    ¡PₓLK000!
+
+- id: 8680 #21E8
+  en: |
+    Go on then, see for yourself.
+    PₓLK000 is one wishy-washy king.
+
+  uk: |
+    Go on then, see for yourself.
+    PₓLK000 is one wishy-washy king.
+
+  fr: |
+    Allez-y, voyez par vous-même.
+    PₓLK000 est un roi insipide.
+
+  gr: |
+    Dann machen Sie weiter und überzeugen Sie sich selbst.
+    PₓLK000 ist ein Wischiwaschi-König.
+
+  it: |
+    Vai allora, guarda tu stesso.
+    PₓLK000 è un re insipido.
+
+  sp: |
+    Continúe entonces, compruébelo usted mismo.
+    PₓLK000 es un rey indeciso.
+
+- id: 8683 #21EB
+  en: |
+    Well, let´s go find PₓLK000 and see.
+
+  uk: |
+    Well, let´s go find PₓLK000 and see.
+
+  fr: |
+    Eh bien, allons chercher PₓLK000 et voyons.
+
+  gr: |
+    Nun, lasst uns PₓLK000 suchen und sehen.
+
+  it: |
+    Bene, andiamo a cercare PₓLK000 e vediamo.
+
+  sp: |
+    Bueno, busquemos PₓLK000 y veamos.
+
+- id: 8686 #21EE
+  en: |
+    We better tell PₓLK000 about this.
+
+  uk: |
+    We better tell PₓLK000 about this.
+
+  fr: |
+    Nous ferions mieux d’en parler à PₓLK000.
+
+  gr: |
+    Wir erzählen Ihnen besser PₓLK000 davon.
+
+  it: |
+    È meglio dirlo a PₓLK000.
+
+  sp: |
+    Será mejor que le contemos a PₓLK000 sobre esto.
+
+- id: 8690 #21F2
+  en: |
+    Hey, PₓLK000. Why don´t we team up and
+    do something about that BₓLK110 ghost?{:delay 16 01}{:clear }Seems like everybody´s worried about it.{:delay 7F 00}{:clear }So, now´s your big chance to show ´em
+    what you´re really made of!
+
+  uk: |
+    Hey, PₓLK000. Why don´t we team up and
+    do something about that BₓLK110 ghost?{:delay 16 01}{:clear }Seems like everybody´s worried about it.{:delay 7F 00}{:clear }So, now´s your big chance to show ´em
+    what you´re really made of!
+
+  fr: |
+    Salut, PₓLK000. Pourquoi ne faisons-nous pas équipe et
+    faire quelque chose à propos de ce fantôme BₓLK110 ?{:delay 16 01}{:clear }On dirait que tout le monde s'en inquiète.{:delay 7F 00}{:clear }Alors, c'est maintenant votre grande chance de leur montrer
+    de quoi tu es vraiment fait !
+
+  gr: |
+    Hey, PₓLK000. Warum schließen wir uns nicht zusammen?
+    etwas gegen diesen BₓLK110-Geist unternehmen?{:delay 16 01}{:clear }Scheint, als ob sich alle darüber Sorgen machen.{:delay 7F 00}{:clear }So, jetzt ist deine große Chance, es ihnen zu zeigen
+    woraus du wirklich gemacht bist!
+
+  it: |
+    Ehi, PₓLK000. Perché non facciamo squadra e
+    fare qualcosa per quel fantasma BₓLK110?{:delay 16 01}{:clear }Sembra che tutti siano preoccupati.{:delay 7F 00}{:clear }Quindi, ora è la tua grande occasione per mostrarglielo
+    di cosa sei veramente fatto!
+
+  sp: |
+    Hola, PₓLK000. ¿Por qué no nos unimos y
+    ¿Hacer algo con ese fantasma BₓLK110?{:delay 16 01}{:clear }Parece que todo el mundo está preocupado por eso.{:delay 7F 00}{:clear }Entonces, ahora es tu gran oportunidad para mostrárselo.
+    ¡De qué estás hecho realmente!
+
+- id: 8697 #21F9
+  en: |
+    But he´s not here, PₓLK000.
+    It´s all up to you now.
+
+  uk: |
+    But he´s not here, PₓLK000.
+    It´s all up to you now.
+
+  fr: |
+    Mais il n'est pas là, PₓLK000.
+    Tout dépend de vous maintenant.
+
+  gr: |
+    Aber er ist nicht hier, PₓLK000.
+    Jetzt liegt alles an Ihnen.
+
+  it: |
+    Ma non è qui, PₓLK000.
+    Dipende tutto da te adesso.
+
+  sp: |
+    Pero él no está aquí, PₓLK000.
+    Todo depende de ti ahora.
+
+- id: 8710 #2206
+  en: |
+    I´m glad to hear you say that, PₓLK000.
+
+  uk: |
+    I´m glad to hear you say that, PₓLK000.
+
+  fr: |
+    Je suis heureux de vous entendre dire cela, PₓLK000.
+
+  gr: |
+    Ich freue mich, das von dir zu hören, PₓLK000.
+
+  it: |
+    Sono felice di sentirtelo dire, PₓLK000.
+
+  sp: |
+    Me alegra oírte decir eso, PₓLK000.
+
+- id: 8711 #2207
+  en: |
+    NₓLK030!
+
+  uk: |
+    NₓLK030!
+
+  fr: |
+    NₓLK030 !
+
+  gr: |
+    NₓLK030!
+
+  it: |
+    NₓLK030!
+
+  sp: |
+    NₓLK030!
+
+- id: 8712 #2208
+  en: |
+    Promise me you´ll help PₓLK000 any way you can.
+
+  uk: |
+    Promise me you´ll help PₓLK000 any way you can.
+
+  fr: |
+    Promettez-moi que vous aiderez PₓLK000 de toutes les manières possibles.
+
+  gr: |
+    Versprich mir, dass du PₓLK000 auf jede erdenkliche Weise hilfst.
+
+  it: |
+    Promettimi che aiuterai PₓLK000 in ogni modo possibile.
+
+  sp: |
+    Prométeme que ayudarás a PₓLK000 en todo lo que puedas.
+
+- id: 8713 #2209
+  en: |
+    As long as PₓEX100 handles the dangerous parts!
+
+  uk: |
+    As long as PₓEX100 handles the dangerous parts!
+
+  fr: |
+    Tant que le PₓEX100 gère les pièces dangereuses !
+
+  gr: |
+    Solange PₓEX100 mit den gefährlichen Teilen umgeht!
+
+  it: |
+    Finché PₓEX100 gestisce le parti pericolose!
+
+  sp: |
+    ¡Siempre y cuando PₓEX100 maneje las piezas peligrosas!
+
+- id: 8714 #220A
+  en: |
+    I´m counting on you, PₓLK000...
+    and so is our baby.
+
+  uk: |
+    I´m counting on you, PₓLK000...
+    and so is our baby.
+
+  fr: |
+    Je compte sur toi, PₓLK000...
+    et notre bébé aussi.
+
+  gr: |
+    Ich zähle auf dich, PₓLK000...
+    und unser Baby auch.
+
+  it: |
+    Conto su di te, PₓLK000...
+    e lo è anche il nostro bambino.
+
+  sp: |
+    Cuento contigo, PₓLK000...
+    y también nuestro bebé.
+
+- id: 8716 #220C
+  en: |
+    Let´s go see NₓLK120 first. I´m sure he´ll be
+    able to tell us something about that ghost.
+
+  uk: |
+    Let´s go see NₓLK120 first. I´m sure he´ll be
+    able to tell us something about that ghost.
+
+  fr: |
+    Allons d'abord voir NₓLK120. Je suis sûr qu'il le sera
+    capable de nous dire quelque chose sur ce fantôme.
+
+  gr: |
+    Schauen wir uns zuerst NₓLK120 an. Ich bin mir sicher, dass er es sein wird
+    kann uns etwas über diesen Geist erzählen.
+
+  it: |
+    Andiamo prima a vedere NₓLK120. Sono sicuro che lo sarà
+    in grado di dirci qualcosa su quel fantasma.
+
+  sp: |
+    Veamos primero NₓLK120. Estoy seguro de que lo estará
+    capaz de decirnos algo sobre ese fantasma.
+
+- id: 8719 #220F
+  en: |
+    Do you three know anything about BₓLK110´s ghost?
+
+  uk: |
+    Do you three know anything about BₓLK110´s ghost?
+
+  fr: |
+    Savez-vous quelque chose sur le fantôme de BₓLK110 ?
+
+  gr: |
+    Wisst ihr drei etwas über den Geist von BₓLK110?
+
+  it: |
+    Voi tre sapete qualcosa del fantasma del BₓLK110?
+
+  sp: |
+    ¿Ustedes tres saben algo sobre el fantasma de BₓLK110?
+
+- id: 8720 #2210
+  en: |
+    Huh? BₓLK110´s ghost?
+
+  uk: |
+    Huh? BₓLK110´s ghost?
+
+  fr: |
+    Hein? Le fantôme du BₓLK110 ?
+
+  gr: |
+    Hä? Der Geist von BₓLK110?
+
+  it: |
+    Eh? Il fantasma di BₓLK110?
+
+  sp: |
+    ¿Eh? ¿El fantasma de BₓLK110?
+
+- id: 8724 #2214
+  en: |
+    Tell me about BₓLK110´s ghost!
+
+  uk: |
+    Tell me about BₓLK110´s ghost!
+
+  fr: |
+    Parlez-moi du fantôme du BₓLK110 !
+
+  gr: |
+    Erzähl mir von BₓLK110s Geist!
+
+  it: |
+    Parlami del fantasma di BₓLK110!
+
+  sp: |
+    ¡Cuéntame sobre el fantasma de BₓLK110!
+
+- id: 8726 #2216
+  en: |
+    Ooh, wait! It´s coming back to me!{:delay 96 00}{:clear }That´s the one that only hangs out
+    around fraidy cats. Right, BₓLK100ₓ10?
+
+  uk: |
+    Ooh, wait! It´s coming back to me!{:delay 96 00}{:clear }That´s the one that only hangs out
+    around fraidy cats. Right, BₓLK100ₓ10?
+
+  fr: |
+    Ooh, attends ! Ça me revient !{:delay 96 00}{:clear }C'est celui qui ne traîne que
+    autour de chats effrayés. C'est vrai, BₓLK100ₓ10 ?
+
+  gr: |
+    Oh, warte! Es kommt zu mir zurück!{:delay 96 00}{:clear }Das ist derjenige, der nur rumhängt
+    um ängstliche Katzen. Richtig, BₓLK100ₓ10?
+
+  it: |
+    Ooh, aspetta! Mi sta tornando in mente!{:delay 96 00}{:clear }Questo è quello che esce solo
+    intorno ai gatti timidi. Giusto, BₓLK100ₓ10?
+
+  sp: |
+    ¡Oh, espera! ¡Está volviendo a mí!{:delay 96 00}{:clear }Ese es el que sólo cuelga
+    alrededor de gatos asustadizos. ¿Verdad, BₓLK100ₓ10?
+
+- id: 8730 #221A
+  en: |
+    PₓLK000! Do something!
+
+  uk: |
+    PₓLK000! Do something!
+
+  fr: |
+    PₓLK000 ! Faites quelque chose !
+
+  gr: |
+    PₓLK000! Tu etwas!
+
+  it: |
+    PₓLK000! Fai qualcosa!
+
+  sp: |
+    ¡PₓLK000! ¡Haz algo!
+
+- id: 8735 #221F
+  en: |
+    Ah, PₓLK000...running away as always.
+
+  uk: |
+    Ah, PₓLK000...running away as always.
+
+  fr: |
+    Ah, PₓLK000... je m'enfuis comme toujours.
+
+  gr: |
+    Ah, PₓLK000 ... weglaufen wie immer.
+
+  it: |
+    Ah, PₓLK000... scappando come sempre.
+
+  sp: |
+    Ah, PₓLK000... huyendo como siempre.
+
+- id: 8736 #2220
+  en: |
+    PₓLK000!
+
+  uk: |
+    PₓLK000!
+
+  fr: |
+    PₓLK000 !
+
+  gr: |
+    PₓLK000!
+
+  it: |
+    PₓLK000!
+
+  sp: |
+    ¡PₓLK000!
+
+- id: 8737 #2221
+  en: |
+    Gawrsh, NₓLK120 was right.
+
+  uk: |
+    Gawrsh, NₓLK120 was right.
+
+  fr: |
+    Gawrsh, NₓLK120 avait raison.
+
+  gr: |
+    Gawrsh, NₓLK120 hatte recht.
+
+  it: |
+    Gawrsh, NₓLK120 aveva ragione.
+
+  sp: |
+    Gawrsh, NₓLK120 tenía razón.
+
+- id: 8738 #2222
+  en: |
+    You mean, PₓLK000´s still unsure?
+
+  uk: |
+    You mean, PₓLK000´s still unsure?
+
+  fr: |
+    Vous voulez dire, PₓLK000 n'est toujours pas sûr ?
+
+  gr: |
+    Du meinst, PₓLK000 ist immer noch unsicher?
+
+  it: |
+    Vuoi dire che PₓLK000 non è ancora sicuro?
+
+  sp: |
+    ¿Quieres decir que PₓLK000 todavía no está seguro?
+
+- id: 8740 #2224
+  en: |
+    Hmm... We should start by talking to
+    PₓLK000 some more.{:delay FA 00}{:clear }Let´s head back to the LK.
+
+  uk: |
+    Hmm... We should start by talking to
+    PₓLK000 some more.{:delay FA 00}{:clear }Let´s head back to the LK.
+
+  fr: |
+    Hmm... Nous devrions commencer par parler à
+    PₓLK000 encore.{:delay FA 00}{:clear }Retournons vers la Terre des Lions.
+
+  gr: |
+    Hmm... Wir sollten mit einem Gespräch beginnen
+    Noch ein paar PₓLK000.{:delay FA 00}{:clear }Lass uns zurück ins Geweihte Land gehen.
+
+  it: |
+    Hmm... Dovremmo iniziare parlando con
+    Ancora PₓLK000.{:delay FA 00}{:clear }Torniamo alle Terre del Branco.
+
+  sp: |
+    Hmm... Deberíamos empezar hablando con
+    PₓLK000 un poco más.{:delay FA 00}{:clear }Regresemos a las Tierras del Reino.
+
+- id: 8743 #2227
+  en: |
+    But PₓLK000...
+    That´s not what you´re supposed to be.{:delay C8 00}{:clear }You can´t be FₓLK562. You can only be you.
+
+  uk: |
+    But PₓLK000...
+    That´s not what you´re supposed to be.{:delay C8 00}{:clear }You can´t be FₓLK562. You can only be you.
+
+  fr: |
+    Mais PₓLK000...
+    Ce n'est pas ce que tu es censé être.{:delay C8 00}{:clear }Tu ne peux pas être FₓLK562. Vous ne pouvez être que vous.
+
+  gr: |
+    Aber PₓLK000...
+    Das ist nicht das, was du sein solltest.{:delay C8 00}{:clear }Du kannst nicht FₓLK562 sein. Du kannst nur du selbst sein.
+
+  it: |
+    Ma PₓLK000...
+    Non è quello che dovresti essere.{:delay C8 00}{:clear }Non puoi essere FₓLK562. Puoi essere solo te stesso.
+
+  sp: |
+    Pero PₓLK000...
+    Eso no es lo que se supone que debes ser.{:delay C8 00}{:clear }No puedes ser FₓLK562. Sólo puedes ser tú.
+
+- id: 8750 #222E
+  en: |
+    Let´s go, PₓEX100.
+
+  uk: |
+    Let´s go, PₓEX100.
+
+  fr: |
+    Allons-y, PₓEX100.
+
+  gr: |
+    Auf geht's, PₓEX100.
+
+  it: |
+    Andiamo, PₓEX100.
+
+  sp: |
+    Vamos, PₓEX100.
+
+- id: 8752 #2230
+  en: |
+    C´mon PₓEX030!
+
+  uk: |
+    C´mon PₓEX030!
+
+  fr: |
+    Allez PₓEX030 !
+
+  gr: |
+    Komm schon, PₓEX030!
+
+  it: |
+    Avanti PₓEX030!
+
+  sp: |
+    ¡Vamos PₓEX030!
+
+- id: 8754 #2232
+  en: |
+    King PₓLK000 the doubtful...
+
+  uk: |
+    King PₓLK000 the doubtful...
+
+  fr: |
+    Roi PₓLK000 le douteux...
+
+  gr: |
+    König PₓLK000 der Zweifelnde...
+
+  it: |
+    Re PₓLK000 il dubbioso...
+
+  sp: |
+    Rey PₓLK000 el dudoso...
+
+- id: 8756 #2234
+  en: |
+    Ooh, PₓLK000 the do-nothing king...
+
+  uk: |
+    Ooh, PₓLK000 the do-nothing king...
+
+  fr: |
+    Ooh, PₓLK000 le roi de l'inaction...
+
+  gr: |
+    Ooh, PₓLK000, der Nichtstun-König ...
+
+  it: |
+    Ooh, PₓLK000 il re del non fare...
+
+  sp: |
+    Ooh, PₓLK000 el rey que no hace nada...
+
+- id: 8761 #2239
+  en: |
+    Hooray for PₓLK000!
+
+  uk: |
+    Hooray for PₓLK000!
+
+  fr: |
+    Hourra pour PₓLK000 !
+
+  gr: |
+    Hurra für PₓLK000!
+
+  it: |
+    Evviva PₓLK000!
+
+  sp: |
+    ¡Hurra por PₓLK000!
+
+- id: 8767 #223F
+  en: |
+    Command 439 here, and in the LK,
+    wants me to succeed.
+
+  uk: |
+    Command 439 here, and in the LK,
+    wants me to succeed.
+
+  fr: |
+    Command 439 ici, et sur la Terre des Lions,
+    veut que je réussisse.
+
+  gr: |
+    Kommando-ID 439 hier und im Geweihten Land,
+    möchte, dass ich Erfolg habe.
+
+  it: |
+    Comando ID 439 qui e nelle Terre del Branco,
+    vuole che io abbia successo.
+
+  sp: |
+    Comando ID 439 aquí, y en LK,
+    quiere que tenga éxito.
+
+- id: 8768 #2240
+  en: |
+    PₓEX100, PₓEX020 and PₓEX030.
+    NₓLK020, NₓLK010, NₓLK120...NₓLK030.
+
+  uk: |
+    PₓEX100, PₓEX020 and PₓEX030.
+    NₓLK020, NₓLK010, NₓLK120...NₓLK030.
+
+  fr: |
+    PₓEX100, PₓEX020 et PₓEX030.
+    NₓLK020, NₓLK010, NₓLK120...NₓLK030.
+
+  gr: |
+    PₓEX100, PₓEX020 und PₓEX030.
+    NₓLK020, NₓLK010, NₓLK120...NₓLK030.
+
+  it: |
+    PₓEX100, PₓEX020 e PₓEX030.
+    NₓLK020, NₓLK010, NₓLK120...NₓLK030.
+
+  sp: |
+    PₓEX100, PₓEX020 y PₓEX030.
+    Pumba, NₓLK010, NₓLK120...NₓLK030.
+
+- id: 8769 #2241
+  en: |
+    You all want what´s best for me.{:delay 96 00}{:clear }But my father always had BₓLK110 lurking
+    behind his back, trying to cut him down.
+
+  uk: |
+    You all want what´s best for me.{:delay 96 00}{:clear }But my father always had BₓLK110 lurking
+    behind his back, trying to cut him down.
+
+  fr: |
+    Vous voulez tous ce qu'il y a de mieux pour moi.{:delay 96 00}{:clear }Mais mon père avait toujours BₓLK110 caché
+    derrière son dos, essayant de l'abattre.
+
+  gr: |
+    Ihr wollt alle das Beste für mich.{:delay 96 00}{:clear }Aber mein Vater hatte immer BₓLK110 auf der Lauer
+    hinter seinem Rücken und versuchte, ihn niederzuschlagen.
+
+  it: |
+    Volete tutti il meglio per me.{:delay 96 00}{:clear }Ma mio padre aveva sempre BₓLK110 in agguato
+    alle sue spalle, cercando di abbatterlo.
+
+  sp: |
+    Todos quieren lo mejor para mí.{:delay 96 00}{:clear }Pero mi padre siempre tuvo a BₓLK110 al acecho.
+    detrás de su espalda, tratando de derribarlo.
+
+- id: 8773 #2245
+  en: |
+    PₓLK000!
+
+  uk: |
+    PₓLK000!
+
+  fr: |
+    PₓLK000 !
+
+  gr: |
+    PₓLK000!
+
+  it: |
+    PₓLK000!
+
+  sp: |
+    ¡PₓLK000!
+
+- id: 8774 #2246
+  en: |
+    PₓLK000! Come quick!{:delay 64 00}{:clear }There´s a bazillion ghosts of BₓLK110
+    haunting the LK!
+
+  uk: |
+    PₓLK000! Come quick!{:delay 64 00}{:clear }There´s a bazillion ghosts of BₓLK110
+    haunting the LK!
+
+  fr: |
+    PₓLK000 ! Venez vite !{:delay 64 00}{:clear }Il y a un milliard de fantômes de BₓLK110
+    hantant les Terres des Lions !
+
+  gr: |
+    PₓLK000! Kommen Sie schnell!{:delay 64 00}{:clear }Es gibt eine Unmenge von Geistern von BₓLK110
+    spukt durch das Geweihte Land!
+
+  it: |
+    PₓLK000! Vieni presto!{:delay 64 00}{:clear }C'è un fantasmiliardo di fantasmi di BₓLK110
+    infestando le Terre del Branco!
+
+  sp: |
+    ¡PₓLK000! ¡Ven rápido!{:delay 64 00}{:clear }Hay miles de millones de fantasmas de BₓLK110
+    ¡Atormentando las Tierras del Reino!
+
+- id: 8775 #2247
+  en: |
+    Everybody but NₓLK030 high-tailed it outta there.
+    And now she needs your help.
+
+  uk: |
+    Everybody but NₓLK030 high-tailed it outta there.
+    And now she needs your help.
+
+  fr: |
+    Tout le monde sauf NₓLK030 est parti de là.
+    Et maintenant, elle a besoin de votre aide.
+
+  gr: |
+    Alle außer NₓLK030 haben es geschafft.
+    Und jetzt braucht sie deine Hilfe.
+
+  it: |
+    Tutti tranne NₓLK030 se ne sono andati da lì.
+    E ora ha bisogno del tuo aiuto.
+
+  sp: |
+    Todos, excepto NₓLK030, salieron corriendo de allí.
+    Y ahora ella necesita tu ayuda.
+
+- id: 8776 #2248
+  en: |
+    Our little PₓLK000...all grown up and
+    finding his place in the world...
+
+  uk: |
+    Our little PₓLK000...all grown up and
+    finding his place in the world...
+
+  fr: |
+    Notre petit PₓLK000... tous grandis et
+    trouver sa place dans le monde...
+
+  gr: |
+    Unser kleiner PₓLK000...alle erwachsen und
+    seinen Platz in der Welt finden...
+
+  it: |
+    I nostri piccoli PₓLK000... tutti cresciuti e
+    trovare il suo posto nel mondo...
+
+  sp: |
+    Nuestro pequeño PₓLK000... ya crecido y
+    encontrando su lugar en el mundo...
+
+- id: 8779 #224B
+  en: |
+    Where´s PₓLK000?
+
+  uk: |
+    Where´s PₓLK000?
+
+  fr: |
+    Où est le PₓLK000 ?
+
+  gr: |
+    Wo sind PₓLK000?
+
+  it: |
+    Dov'è PₓLK000?
+
+  sp: |
+    ¿Dónde está PₓLK000?
+
+- id: 8780 #224C
+  en: |
+    I´ve come back, NₓLK030.
+
+  uk: |
+    I´ve come back, NₓLK030.
+
+  fr: |
+    Je suis revenu, NₓLK030.
+
+  gr: |
+    Ich bin zurückgekommen, NₓLK030.
+
+  it: |
+    Sono tornato, NₓLK030.
+
+  sp: |
+    He vuelto, NₓLK030.
+
+- id: 8782 #224E
+  en: |
+    Way to go, PₓLK000!
+
+  uk: |
+    Way to go, PₓLK000!
+
+  fr: |
+    Bravo, PₓLK000 !
+
+  gr: |
+    Gut gemacht, PₓLK000!
+
+  it: |
+    Ben fatto, PₓLK000!
+
+  sp: |
+    ¡Así se hace, PₓLK000!
+
+- id: 8786 #2252
+  en: |
+    The LK will not forget
+    King PₓLK000´s courage.{:delay C8 00}{:clear }Or the courage of those
+    who fought beside him.
+
+  uk: |
+    The LK will not forget
+    King PₓLK000´s courage.{:delay C8 00}{:clear }Or the courage of those
+    who fought beside him.
+
+  fr: |
+    Les Terres de la fierté n'oublieront pas
+    Le courage du roi PₓLK000.{:delay C8 00}{:clear }Ou le courage de ceux
+    qui a combattu à ses côtés.
+
+  gr: |
+    Das Geweihte Land wird uns nicht vergessen
+    Der Mut von König PₓLK000.{:delay C8 00}{:clear }Oder der Mut dieser
+    der an seiner Seite kämpfte.
+
+  it: |
+    Le Terre del Branco non dimenticheranno
+    Il coraggio di Re PₓLK000.{:delay C8 00}{:clear }O il coraggio di quelli
+    che ha combattuto al suo fianco.
+
+  sp: |
+    Las Tierras del Reino no olvidarán
+    El coraje del rey PₓLK000.{:delay C8 00}{:clear }O el coraje de aquellos
+    que luchó a su lado.
+
+- id: 8790 #2256
+  en: |
+    Ahh... The struggle never ends.
+    That is the great WₓEX010ₓ80.
+
+  uk: |
+    Ahh... The struggle never ends.
+    That is the great WₓEX010ₓ80.
+
+  fr: |
+    Ahh... La lutte ne s'arrête jamais.
+    C'est le grand WₓEX010ₓ80.
+
+  gr: |
+    Ahh... Der Kampf endet nie.
+    Das ist der großartige WₓEX010ₓ80.
+
+  it: |
+    Ahh... La lotta non finisce mai.
+    Questo è il fantastico WₓEX010ₓ80.
+
+  sp: |
+    Ahh... La lucha nunca termina.
+    Ese es el gran WₓEX010ₓ80.
+
+- id: 12887 #3257
+  en: |
+    {:unk13 20 01 34 00}{:unk08 01 00 04}Aw, it´s not your fault. PₓEX100
+    wouldn´t be a good king.
+
+  uk: |
+    {:unk13 20 01 34 00}{:unk08 01 00 04}Aw, it´s not your fault. PₓEX100
+    wouldn´t be a good king.
+
+  fr: |
+    {:unk13 20 01 34 00}{:unk08 01 00 04}Oh, ce n'est pas de ta faute. PₓEX100
+    ne serait pas un bon roi.
+
+  gr: |
+    {:unk13 20 01 34 00}{:unk08 01 00 04}Ach, es ist nicht deine Schuld. PₓEX100
+    wäre kein guter König.
+
+  it: |
+    {:unk13 20 01 34 00}{:unk08 01 00 04}Aw, non è colpa tua. PₓEX100
+    non sarebbe un buon re.
+
+  sp: |
+    {:unk13 20 01 34 00}{:unk08 01 00 04}Aw, no es tu culpa. PₓEX100
+    No sería un buen rey.
+
+- id: 12891 #325B
+  en: |
+    {:unk13 BC 00 61 00}{:unk08 01 01 04}Uh, NₓLK030, isn´t there anybody
+    else who could be king?
+
+  uk: |
+    {:unk13 BC 00 61 00}{:unk08 01 01 04}Uh, NₓLK030, isn´t there anybody
+    else who could be king?
+
+  fr: |
+    {:unk13 BC 00 61 00}{:unk08 01 01 04}Euh, NₓLK030, il n'y a personne
+    sinon, qui pourrait être roi ?
+
+  gr: |
+    {:unk13 BC 00 61 00}{:unk08 01 01 04}Äh, NₓLK030, ist da niemand?
+    Wer könnte sonst König sein?
+
+  it: |
+    {:unk13 BC 00 61 00}{:unk08 01 01 04}Uh, NₓLK030, non c'è nessuno?
+    altrimenti chi potrebbe essere re?
+
+  sp: |
+    {:unk13 BC 00 61 00}{:unk08 01 01 04}Uh, NₓLK030, ¿no hay nadie?
+    ¿Quién más podría ser rey?
+
+- id: 12893 #325D
+  en: |
+    {:unk13 D8 00 5D 00}{:unk08 01 01 05}If only PₓLK000 were here...
+
+  uk: |
+    {:unk13 D8 00 5D 00}{:unk08 01 01 05}If only PₓLK000 were here...
+
+  fr: |
+    {:unk13 D8 00 5D 00}{:unk08 01 01 05}Si seulement PₓLK000 était là...
+
+  gr: |
+    {:unk13 D8 00 5D 00}{:unk08 01 01 05}Wenn nur PₓLK000 hier wäre...
+
+  it: |
+    {:unk13 D8 00 5D 00}{:unk08 01 01 05}Se solo PₓLK000 fossero qui...
+
+  sp: |
+    {:unk13 D8 00 5D 00}{:unk08 01 01 05}Si tan solo PₓLK000 estuviera aquí...
+
+- id: 12894 #325E
+  en: |
+    {:unk13 B8 00 43 01}{:unk08 01 01 02}PₓLK000!?
+    But PₓLK000´s just fine!{:clear }He was fighting right beside
+    us not that long ago.
+
+  uk: |
+    {:unk13 B8 00 43 01}{:unk08 01 01 02}PₓLK000!?
+    But PₓLK000´s just fine!{:clear }He was fighting right beside
+    us not that long ago.
+
+  fr: |
+    {:unk13 B8 00 43 01}{:unk08 01 01 02}PₓLK000 !?
+    Mais PₓLK000, ça va !{:clear }Il se battait juste à côté
+    nous il n'y a pas si longtemps.
+
+  gr: |
+    {:unk13 B8 00 43 01}{:unk08 01 01 02}PₓLK000!?
+    Aber PₓLK000 ist völlig in Ordnung!{:clear }Er kämpfte direkt daneben
+    uns vor nicht allzu langer Zeit.
+
+  it: |
+    {:unk13 B8 00 43 01}{:unk08 01 01 02}PₓLK000!?
+    Ma PₓLK000 va benissimo!{:clear }Stava combattendo proprio lì accanto
+    noi non molto tempo fa.
+
+  sp: |
+    {:unk13 B8 00 43 01}{:unk08 01 01 02}PₓLK000!?
+    ¡Pero PₓLK000 está bien!{:clear }Él estaba peleando justo al lado.
+    nosotros no hace mucho.
+
+- id: 12895 #325F
+  en: |
+    {:unk13 05 01 35 01}{:unk08 01 01 01}You mean PₓLK000´s alive!?
+    But where is he?
+
+  uk: |
+    {:unk13 05 01 35 01}{:unk08 01 01 01}You mean PₓLK000´s alive!?
+    But where is he?
+
+  fr: |
+    {:unk13 05 01 35 01}{:unk08 01 01 01}Vous voulez dire que PₓLK000 est vivant !?
+    Mais où est-il ?
+
+  gr: |
+    {:unk13 05 01 35 01}{:unk08 01 01 01}Du meinst, PₓLK000 lebt!?
+    Aber wo ist er?
+
+  it: |
+    {:unk13 05 01 35 01}{:unk08 01 01 01}Vuoi dire che PₓLK000 è vivo!?
+    Ma dov'è?
+
+  sp: |
+    {:unk13 05 01 35 01}{:unk08 01 01 01}¿¡Quieres decir que PₓLK000 está vivo!?
+    ¿Pero dónde está?
+
+- id: 12897 #3261
+  en: |
+    {:unk13 7A 01 78 00}{:unk08 01 01 05}Still...PₓLK000´s alive!
+    I can´t believe it...{:clear }Please--tell me
+    more about him.
+
+  uk: |
+    {:unk13 7A 01 78 00}{:unk08 01 01 05}Still...PₓLK000´s alive!
+    I can´t believe it...{:clear }Please--tell me
+    more about him.
+
+  fr: |
+    {:unk13 7A 01 78 00}{:unk08 01 01 05}Toujours... PₓLK000 est vivant !
+    Je n'arrive pas à y croire...{:clear }S'il te plaît, dis-moi
+    plus sur lui.
+
+  gr: |
+    {:unk13 7A 01 78 00}{:unk08 01 01 05}Immer noch...PₓLK000 lebt!
+    Ich kann es nicht glauben...{:clear }Bitte – sag es mir
+    mehr über ihn.
+
+  it: |
+    {:unk13 7A 01 78 00}{:unk08 01 01 05}Eppure...PₓLK000 è vivo!
+    Non posso crederci...{:clear }Per favore, dimmelo
+    di più su di lui.
+
+  sp: |
+    {:unk13 7A 01 78 00}{:unk08 01 01 05}Aún... ¡PₓLK000 está vivo!
+    No lo puedo creer...{:clear }Por favor--dime
+    más sobre él.
+
+- id: 12899 #3263
+  en: |
+    {:unk13 63 01 65 00}{:unk08 01 01 05}But first, we should get
+    away from BₓLK110. We´ll go
+    through lk03.{:clear }He won´t follow us there.
+
+  uk: |
+    {:unk13 63 01 65 00}{:unk08 01 01 05}But first, we should get
+    away from BₓLK110. We´ll go
+    through lk03.{:clear }He won´t follow us there.
+
+  fr: |
+    {:unk13 63 01 65 00}{:unk08 01 01 05}Mais d'abord, nous devrions obtenir
+    loin du BₓLK110. Nous irons
+    via lk03.{:clear }Il ne nous suivra pas là-bas.
+
+  gr: |
+    {:unk13 63 01 65 00}{:unk08 01 01 05}Aber zuerst sollten wir bekommen
+    weg von BₓLK110. Wir gehen
+    bis lk03.{:clear }Er wird uns dorthin nicht folgen.
+
+  it: |
+    {:unk13 63 01 65 00}{:unk08 01 01 05}Ma prima dovremmo prendere
+    lontano da BₓLK110. Andremo
+    tramite lk03.{:clear }Non ci seguirà lì.
+
+  sp: |
+    {:unk13 63 01 65 00}{:unk08 01 01 05}Pero primero, debemos obtener
+    lejos de BₓLK110. iremos
+    a través de lk03.{:clear }No nos seguirá allí.
+
+- id: 12900 #3264
+  en: |
+    {:unk13 32 01 29 01}{:unk08 01 01 01}We saw BₓLK110´s ghost!
+
+  uk: |
+    {:unk13 32 01 29 01}{:unk08 01 01 01}We saw BₓLK110´s ghost!
+
+  fr: |
+    {:unk13 32 01 29 01}{:unk08 01 01 01}Nous avons vu le fantôme de BₓLK110 !
+
+  gr: |
+    {:unk13 32 01 29 01}{:unk08 01 01 01}Wir haben BₓLK110s Geist gesehen!
+
+  it: |
+    {:unk13 32 01 29 01}{:unk08 01 01 01}Abbiamo visto il fantasma di BₓLK110!
+
+  sp: |
+    {:unk13 32 01 29 01}{:unk08 01 01 01}¡Vimos el fantasma de BₓLK110!
+
+- id: 12901 #3265
+  en: |
+    {:unk13 42 01 CD 00}{:unk08 01 00 01}An omen like that could only be
+    foretelling the end of our pride.{:clear }Yet... King PₓLK000
+    won´t do a thing.
+
+  uk: |
+    {:unk13 42 01 CD 00}{:unk08 01 00 01}An omen like that could only be
+    foretelling the end of our pride.{:clear }Yet... King PₓLK000
+    won´t do a thing.
+
+  fr: |
+    {:unk13 42 01 CD 00}{:unk08 01 00 01}Un présage comme celui-là ne pouvait être que
+    prédisant la fin de notre fierté.{:clear }Pourtant... Roi PₓLK000
+    ne fera rien.
+
+  gr: |
+    {:unk13 42 01 CD 00}{:unk08 01 00 01}Ein solches Omen konnte nur sein
+    das Ende unseres Stolzes vorhersagen.{:clear }Doch... König PₓLK000
+    wird nichts tun.
+
+  it: |
+    {:unk13 42 01 CD 00}{:unk08 01 00 01}Un presagio del genere non poteva che essere
+    predicendo la fine del nostro orgoglio.{:clear }Eppure... Re PₓLK000
+    non farà nulla.
+
+  sp: |
+    {:unk13 42 01 CD 00}{:unk08 01 00 01}Un presagio como ese sólo podría ser
+    prediciendo el fin de nuestro orgullo.{:clear }Sin embargo... Rey PₓLK000
+    no hará nada.
+
+- id: 12903 #3267
+  en: |
+    {:unk13 48 01 72 00}{:unk08 01 01 04}Trust me, PₓLK000 will
+    think of something.
+
+  uk: |
+    {:unk13 48 01 72 00}{:unk08 01 01 04}Trust me, PₓLK000 will
+    think of something.
+
+  fr: |
+    {:unk13 48 01 72 00}{:unk08 01 01 04}Faites-moi confiance, PₓLK000 le fera
+    pense à quelque chose.
+
+  gr: |
+    {:unk13 48 01 72 00}{:unk08 01 01 04}Vertrauen Sie mir, PₓLK000 wird es tun
+    an etwas denken.
+
+  it: |
+    {:unk13 48 01 72 00}{:unk08 01 01 04}Credimi, PₓLK000 lo farà
+    pensare a qualcosa.
+
+  sp: |
+    {:unk13 48 01 72 00}{:unk08 01 01 04}Créame, PₓLK000
+    piensa en algo.
+
+- id: 12906 #326A
+  en: |
+    {:unk13 74 01 6D 00}{:unk08 01 00 06}PₓLK000´ll do all that,
+    too. You´ll see!
+
+  uk: |
+    {:unk13 74 01 6D 00}{:unk08 01 00 06}PₓLK000´ll do all that,
+    too. You´ll see!
+
+  fr: |
+    {:unk13 74 01 6D 00}{:unk08 01 00 06}PₓLK000 fera tout ça,
+    aussi. Vous verrez !
+
+  gr: |
+    {:unk13 74 01 6D 00}{:unk08 01 00 06}PₓLK000wird das alles machen,
+    auch. Du wirst sehen!
+
+  it: |
+    {:unk13 74 01 6D 00}{:unk08 01 00 06}PₓLK000 farà tutto questo,
+    anche. Vedrai!
+
+  sp: |
+    {:unk13 74 01 6D 00}{:unk08 01 00 06}PₓLK000 hará todo eso,
+    también. ¡Ya verás!
+
+- id: 12908 #326C
+  en: |
+    {:unk13 B4 00 56 00}{:unk08 01 01 06}Wait here. I want
+    to talk to PₓLK000.
+
+  uk: |
+    {:unk13 B4 00 56 00}{:unk08 01 01 06}Wait here. I want
+    to talk to PₓLK000.
+
+  fr: |
+    {:unk13 B4 00 56 00}{:unk08 01 01 06}Attendez ici. je veux
+    pour parler à PₓLK000.
+
+  gr: |
+    {:unk13 B4 00 56 00}{:unk08 01 01 06}Warten Sie hier. Ich will
+    um mit PₓLK000 zu sprechen.
+
+  it: |
+    {:unk13 B4 00 56 00}{:unk08 01 01 06}Aspetta qui. Voglio
+    per parlare con PₓLK000.
+
+  sp: |
+    {:unk13 B4 00 56 00}{:unk08 01 01 06}Espera aquí. quiero
+    para hablar con PₓLK000.
+
+- id: 12910 #326E
+  en: |
+    {:unk13 2F 01 5E 01}{:unk08 01 01 01}Can you tell us about BₓLK110´s ghost?
+
+  uk: |
+    {:unk13 2F 01 5E 01}{:unk08 01 01 01}Can you tell us about BₓLK110´s ghost?
+
+  fr: |
+    {:unk13 2F 01 5E 01}{:unk08 01 01 01}Pouvez-vous nous parler du fantôme de BₓLK110 ?
+
+  gr: |
+    {:unk13 2F 01 5E 01}{:unk08 01 01 01}Können Sie uns etwas über den Geist von BₓLK110 erzählen?
+
+  it: |
+    {:unk13 2F 01 5E 01}{:unk08 01 01 01}Puoi parlarci del fantasma del BₓLK110?
+
+  sp: |
+    {:unk13 2F 01 5E 01}{:unk08 01 01 01}¿Puedes contarnos sobre el fantasma de BₓLK110?
+
+- id: 12911 #326F
+  en: |
+    {:unk13 54 01 4D 00}{:unk08 01 00 05}Oh, yes...the ghost.{:clear }A being with no body.
+    It is created when
+    the evil heart of BₓLK110{:clear }meets the hesitating
+    heart of PₓLK000.
+
+  uk: |
+    {:unk13 54 01 4D 00}{:unk08 01 00 05}Oh, yes...the ghost.{:clear }A being with no body.
+    It is created when
+    the evil heart of BₓLK110{:clear }meets the hesitating
+    heart of PₓLK000.
+
+  fr: |
+    {:unk13 54 01 4D 00}{:unk08 01 00 05}Oh, oui... le fantôme.{:clear }Un être sans corps.
+    Il est créé lorsque
+    le cœur maléfique de BₓLK110{:clear }rencontre l'hésitant
+    cœur de PₓLK000.
+
+  gr: |
+    {:unk13 54 01 4D 00}{:unk08 01 00 05}Oh ja...der Geist.{:clear }Ein Wesen ohne Körper.
+    Es wird erstellt, wenn
+    Das böse Herz von BₓLK110{:clear }trifft auf die Zögernden
+    Herz von PₓLK000.
+
+  it: |
+    {:unk13 54 01 4D 00}{:unk08 01 00 05}Oh, sì... il fantasma.{:clear }Un essere senza corpo.
+    Viene creato quando
+    il cuore malvagio di BₓLK110{:clear }incontra gli esitanti
+    cuore di PₓLK000.
+
+  sp: |
+    {:unk13 54 01 4D 00}{:unk08 01 00 05}Oh, sí...el fantasma.{:clear }Un ser sin cuerpo.
+    Se crea cuando
+    el corazón malvado de BₓLK110{:clear } se encuentra con los vacilantes
+    corazón de PₓLK000.
+
+- id: 12917 #3275
+  en: |
+    {:unk13 5F 01 46 00}{:unk08 01 00 05}This world, it is full
+    of many such things.{:clear }And these things, a king
+    must face.{:clear }It is the test that has
+    been set for you, PₓLK000.
+
+  uk: |
+    {:unk13 5F 01 46 00}{:unk08 01 00 05}This world, it is full
+    of many such things.{:clear }And these things, a king
+    must face.{:clear }It is the test that has
+    been set for you, PₓLK000.
+
+  fr: |
+    {:unk13 5F 01 46 00}{:unk08 01 00 05}Ce monde, il est plein
+    de beaucoup de choses semblables.{:clear }Et ces choses, un roi
+    doit faire face.{:clear }C'est l'épreuve qui a
+    été réglé pour vous, PₓLK000.
+
+  gr: |
+    {:unk13 5F 01 46 00}{:unk08 01 00 05}Diese Welt ist voll
+    von vielen solchen Dingen.{:clear }Und diese Dinge, ein König
+    muss sich stellen.{:clear }Es ist der Test, der hat
+    wurde für Sie festgelegt, PₓLK000.
+
+  it: |
+    {:unk13 5F 01 46 00}{:unk08 01 00 05}Questo mondo è pieno
+    di molte cose del genere.{:clear }E queste cose, un re
+    deve affrontare.{:clear }È il test che ha
+    stato impostato per te, PₓLK000.
+
+  sp: |
+    {:unk13 5F 01 46 00}{:unk08 01 00 05}Este mundo, está lleno
+    de muchas cosas así.{:clear }Y estas cosas, un rey
+    debe afrontar.{:clear }Es la prueba que tiene
+    ha sido configurado para usted, PₓLK000.
+
+- id: 12919 #3277
+  en: |
+    {:unk13 FB 00 56 01}{:unk08 01 01 01}No, not today!{:clear }But the hyenas in the elephant
+    graveyard may know more.{:clear }Does not matter, though. There is
+    little the PₓLK000 of late can do.
+
+  uk: |
+    {:unk13 FB 00 56 01}{:unk08 01 01 01}No, not today!{:clear }But the hyenas in the elephant
+    graveyard may know more.{:clear }Does not matter, though. There is
+    little the PₓLK000 of late can do.
+
+  fr: |
+    {:unk13 FB 00 56 01}{:unk08 01 01 01}Non, pas aujourd'hui !{:clear }Mais les hyènes dans l'éléphant
+    Le cimetière en sait peut-être plus.{:clear }Cela n'a pas d'importance, cependant. Il y a
+    le PₓLK000 de ces derniers temps ne peut pas faire grand-chose.
+
+  gr: |
+    {:unk13 FB 00 56 01}{:unk08 01 01 01}Nein, nicht heute!{:clear }Aber die Hyänen im Elefanten
+    Friedhof weiß vielleicht mehr.{:clear }Spielt jedoch keine Rolle. Es gibt
+    wenig, was der PₓLK000 der letzten Zeit kann.
+
+  it: |
+    {:unk13 FB 00 56 01}{:unk08 01 01 01}No, non oggi!{:clear }Ma le iene nell'elefante
+    il cimitero potrebbe saperne di più.{:clear }Non importa, però. C'è
+    poco i PₓLK000 degli ultimi tempi possono fare.
+
+  sp: |
+    {:unk13 FB 00 56 01}{:unk08 01 01 01}¡No, hoy no!{:clear }Pero las hienas en el elefante
+    El cementerio puede saber más.{:clear }Sin embargo, no importa. hay
+    Poco puede hacer el PₓLK000 últimamente.
+
+- id: 12922 #327A
+  en: |
+    {:unk13 4A 01 4D 00}{:unk08 01 00 06}Forget it, PₓEX100. Let´s head
+    for the elephant graveyard.
+
+  uk: |
+    {:unk13 4A 01 4D 00}{:unk08 01 00 06}Forget it, PₓEX100. Let´s head
+    for the elephant graveyard.
+
+  fr: |
+    {:unk13 4A 01 4D 00}{:unk08 01 00 06}Oubliez ça, PₓEX100. Allons-y
+    pour le cimetière des éléphants.
+
+  gr: |
+    {:unk13 4A 01 4D 00}{:unk08 01 00 06}Vergiss es, PₓEX100. Auf geht's
+    für den Elefantenfriedhof.
+
+  it: |
+    {:unk13 4A 01 4D 00}{:unk08 01 00 06}Lascia perdere, PₓEX100. Andiamo
+    per il cimitero degli elefanti.
+
+  sp: |
+    {:unk13 4A 01 4D 00}{:unk08 01 00 06}Olvídalo, PₓEX100. vamos a la cabeza
+    para el cementerio de elefantes.
+
+- id: 12926 #327E
+  en: |
+    {:unk13 65 01 82 00}{:unk08 01 00 00}But where´s
+    PₓLK000 now?
+
+  uk: |
+    {:unk13 65 01 82 00}{:unk08 01 00 00}But where´s
+    PₓLK000 now?
+
+  fr: |
+    {:unk13 65 01 82 00}{:unk08 01 00 00}Mais où est
+    PₓLK000 maintenant ?
+
+  gr: |
+    {:unk13 65 01 82 00}{:unk08 01 00 00}Aber wo ist
+    PₓLK000 jetzt?
+
+  it: |
+    {:unk13 65 01 82 00}{:unk08 01 00 00}Ma dov'è
+    PₓLK000 adesso?
+
+  sp: |
+    {:unk13 65 01 82 00}{:unk08 01 00 00}Pero ¿dónde está?
+    ¿PₓLK000 ahora?
+
+- id: 12930 #3282
+  en: |
+    {:unk13 45 01 50 01}{:unk08 01 00 00}Oh, no you won´t!{:clear }PₓLK000´ll smell you
+    coming a mile away.{:clear }And if he´s smart,
+    he´ll run for the hills!
+
+  uk: |
+    {:unk13 45 01 50 01}{:unk08 01 00 00}Oh, no you won´t!{:clear }PₓLK000´ll smell you
+    coming a mile away.{:clear }And if he´s smart,
+    he´ll run for the hills!
+
+  fr: |
+    {:unk13 45 01 50 01}{:unk08 01 00 00}Oh, non, vous ne le ferez pas ! {:clear }PₓLK000 vous sentira
+    venant à un kilomètre et demi.{:clear }Et s'il est intelligent,
+    il courra vers les collines !
+
+  gr: |
+    {:unk13 45 01 50 01}{:unk08 01 00 00}Oh nein, das wirst du nicht!{:clear }PₓLK000wird dich riechen
+    kommt eine Meile entfernt.{:clear }Und wenn er schlau ist,
+    Er wird in die Berge rennen!
+
+  it: |
+    {:unk13 45 01 50 01}{:unk08 01 00 00}Oh, no, non lo farai!{:clear }PₓLK000 sentirai il tuo odore
+    arriva a un miglio di distanza.{:clear }E se è intelligente,
+    correrà per le colline!
+
+  sp: |
+    {:unk13 45 01 50 01}{:unk08 01 00 00}¡Oh, no, no lo harás!{:clear }PₓLK000te olerá
+    viene a una milla de distancia.{:clear }Y si es inteligente,
+    ¡Correrá hacia las colinas!
+
+- id: 14227 #3793
+  en: |
+    It´s easy to get lost in the vast
+    savannah. Try looking for landmarks.{:clear }Things like bones in the Elephant
+    MₓEX790, or the craggy mountain here.
+
+  uk: |
+    It´s easy to get lost in the vast
+    savannah. Try looking for landmarks.{:clear }Things like bones in the Elephant
+    MₓEX790, or the craggy mountain here.
+
+  fr: |
+    Il est facile de se perdre dans le vaste
+    savane. Essayez de chercher des points de repère.{:clear }Des choses comme des os dans l'éléphant
+    MₓEX790, ou la montagne escarpée ici.
+
+  gr: |
+    Es ist leicht, sich in der Weite zu verlieren
+    Savanne. Versuchen Sie, nach Orientierungspunkten zu suchen.{:clear }Dinge wie Knochen im Elefanten
+    MₓEX790, oder der schroffe Berg hier.
+
+  it: |
+    È facile perdersi nel vasto
+    savana. Prova a cercare punti di riferimento.{:clear }Cose come le ossa nell'Elefante
+    MₓEX790, o la montagna scoscesa qui.
+
+  sp: |
+    Es fácil perderse en la vasta
+    sabana. Intente buscar puntos de referencia.{:clear }Cosas como huesos en el elefante
+    MₓEX790, o la montaña escarpada aquí.
+
+- id: 14228 #3794
+  en: |
+    This place has gone to ruin ever
+    since BₓLK110 became king.{:clear }What are we supposed to do when the
+    hyenas eat up all our prey?
+
+  uk: |
+    This place has gone to ruin ever
+    since BₓLK110 became king.{:clear }What are we supposed to do when the
+    hyenas eat up all our prey?
+
+  fr: |
+    Cet endroit est en ruine depuis toujours
+    depuis que BₓLK110 est devenu roi.{:clear }Que sommes-nous censés faire lorsque le
+    les hyènes mangent toutes nos proies ?
+
+  gr: |
+    Dieser Ort ist schon immer verfallen
+    seit BₓLK110 König wurde.{:clear }Was sollen wir tun, wenn die
+    Hyänen fressen unsere gesamte Beute auf?
+
+  it: |
+    Questo posto è mai andato in rovina
+    da quando BₓLK110 è diventato re.{:clear }Cosa dovremmo fare quando il
+    le iene divorano tutte le nostre prede?
+
+  sp: |
+    Este lugar se ha arruinado alguna vez.
+    desde que BₓLK110 se convirtió en rey.{:clear }¿Qué se supone que debemos hacer cuando el
+    ¿Las hienas se comen todas nuestras presas?
+
+- id: 14229 #3795
+  en: |
+    There isn´t any prey anywhere. What
+    we should do is cross lk03.{:clear }But no, BₓLK110 would never let us leave
+    here.
+
+  uk: |
+    There isn´t any prey anywhere. What
+    we should do is cross lk03.{:clear }But no, BₓLK110 would never let us leave
+    here.
+
+  fr: |
+    Il n’y a de proie nulle part. Quoi
+    nous devrions faire, c'est traverser lk03.{:clear }Mais non, BₓLK110 ne nous laisserait jamais partir
+    ici.
+
+  gr: |
+    Es gibt nirgendwo Beute. Was
+    Wir sollten lk03.{:clear } überqueren, aber nein, BₓLK110 würde uns niemals gehen lassen
+    hier.
+
+  it: |
+    Non c'è alcuna preda da nessuna parte. Cosa
+    non ci resta che attraversare lk03.{:clear }Ma no, BₓLK110 non ci lascerebbe mai partire
+    qui.
+
+  sp: |
+    No hay presas por ningún lado. que
+    lo que deberíamos hacer es cruzar lk03.{:clear }Pero no, BₓLK110 nunca nos dejaría ir
+    aquí.
+
+- id: 14233 #3799
+  en: |
+    You can get to the lk05 or
+    lk03 through the savannah.{:clear }I wonder how long it will take before
+    the beautiful scenery is restored...
+
+  uk: |
+    You can get to the lk05 or
+    lk03 through the savannah.{:clear }I wonder how long it will take before
+    the beautiful scenery is restored...
+
+  fr: |
+    Vous pouvez accéder au lk05 ou
+    lk03 à travers la savane.{:clear }Je me demande combien de temps cela prendra avant
+    le beau paysage est restauré...
+
+  gr: |
+    Sie können zum lk05 oder gelangen
+    lk03 durch die Savanne.{:clear }Ich frage mich, wie lange es bis dahin dauern wird
+    die wunderschöne Landschaft wird wiederhergestellt...
+
+  it: |
+    Puoi arrivare alla lk05 o
+    lk03 attraverso la savana.{:clear }Mi chiedo quanto tempo ci vorrà prima
+    lo splendido scenario è ripristinato...
+
+  sp: |
+    Puedes llegar al lk05 o
+    lk03 a través de la sabana.{:clear }Me pregunto cuánto tiempo pasará antes de
+    el hermoso paisaje está restaurado...
+
+- id: 14234 #379A
+  en: |
+    Things may be better now
+    with PₓLK000 here...{:clear }but what this land really needs is a
+    king like FₓLK562.
+
+  uk: |
+    Things may be better now
+    with PₓLK000 here...{:clear }but what this land really needs is a
+    king like FₓLK562.
+
+  fr: |
+    Les choses vont peut-être mieux maintenant
+    avec PₓLK000 ici...{:clear }mais ce dont cette terre a vraiment besoin, c'est d'un
+    roi comme FₓLK562.
+
+  gr: |
+    Die Dinge könnten jetzt besser sein
+    mit PₓLK000 hier...{:clear }aber was dieses Land wirklich braucht, ist ein
+    König wie FₓLK562.
+
+  it: |
+    Le cose potrebbero andare meglio adesso
+    con PₓLK000 qui...{:clear }ma ciò di cui questa terra ha veramente bisogno è un
+    re come FₓLK562.
+
+  sp: |
+    Las cosas pueden estar mejor ahora
+    con PₓLK000 aquí...{:clear }pero lo que este terreno realmente necesita es un
+    Rey como FₓLK562.
+
+- id: 14235 #379B
+  en: |
+    Did you see it, too? BₓLK110´s ghost
+    appeared all over the place!{:clear }Command 439´s terrified something awful´s
+    going to happen.
+
+  uk: |
+    Did you see it, too? BₓLK110´s ghost
+    appeared all over the place!{:clear }Command 439´s terrified something awful´s
+    going to happen.
+
+  fr: |
+    L'avez-vous vu aussi ? Le fantôme du BₓLK110
+    est apparu partout ! {:clear }Command 439 a terrifié quelque chose d'horrible
+    va arriver.
+
+  gr: |
+    Hast du es auch gesehen? BₓLK110s Geist
+    Überall aufgetaucht!{:clear }Befehls 439 hat etwas Schreckliches erschreckt
+    wird passieren.
+
+  it: |
+    L'hai visto anche tu? Il fantasma di BₓLK110
+    è apparso ovunque!{:clear }Il comando ID 439 ha terrorizzato qualcosa di terribile
+    succederà.
+
+  sp: |
+    ¿Tú también lo viste? El fantasma de BₓLK110
+    apareció por todos lados!{:clear }Command 439 está aterrorizado por algo horrible
+    va a suceder.
+
+- id: 14236 #379C
+  en: |
+    I´m sure FₓLK562 is gazing down on
+    PₓLK000 with pride.{:clear }I pray that you live a life that makes
+    those dear to you proud as well.
+
+  uk: |
+    I´m sure FₓLK562 is gazing down on
+    PₓLK000 with pride.{:clear }I pray that you live a life that makes
+    those dear to you proud as well.
+
+  fr: |
+    Je suis sûr que FₓLK562 regarde de haut
+    PₓLK000 avec fierté.{:clear }Je prie pour que vous viviez une vie qui fasse
+    ceux qui vous sont chers sont également fiers.
+
+  gr: |
+    Ich bin mir sicher, dass FₓLK562 auf ihn herabblickt
+    PₓLK000 mit Stolz.{:clear }Ich bete, dass du ein Leben lebst, das etwas bringt
+    Auch diejenigen, die Ihnen lieb sind, sind stolz.
+
+  it: |
+    Sono sicuro che FₓLK562 stia guardando dall'alto in basso
+    PₓLK000 con orgoglio.{:clear }Prego che tu possa vivere una vita che renda
+    orgogliosi anche quelli a te cari.
+
+  sp: |
+    Estoy seguro de que FₓLK562 está mirando hacia abajo.
+    PₓLK000 con orgullo.{:clear }Rezo para que vivas una vida que te haga
+    aquellos a quienes quieres orgullosos también.
+
+- id: 14237 #379D
+  en: |
+    Thanks for helping PₓLK000. It sure is
+    nice to have friends!{:clear }I hope our child will have good friends
+    like you someday, too.
+
+  uk: |
+    Thanks for helping PₓLK000. It sure is
+    nice to have friends!{:clear }I hope our child will have good friends
+    like you someday, too.
+
+  fr: |
+    Merci d'avoir aidé PₓLK000. C'est sûr que c'est le cas
+    c'est agréable d'avoir des amis !{:clear }J'espère que notre enfant aura de bons amis
+    comme toi un jour aussi.
+
+  gr: |
+    Vielen Dank für Ihre Hilfe, PₓLK000. Das ist es auf jeden Fall
+    Schön, Freunde zu haben!{:clear }Ich hoffe, dass unser Kind gute Freunde hat
+    wie du eines Tages auch.
+
+  it: |
+    Grazie per l'aiuto PₓLK000. Lo è sicuramente
+    bello avere amici!{:clear }Spero che nostro figlio abbia dei buoni amici
+    come te anche tu un giorno.
+
+  sp: |
+    Gracias por ayudar a PₓLK000. seguro que lo es
+    ¡Es bueno tener amigos! {:clear }Espero que nuestro hijo tenga buenos amigos.
+    como tú también algún día.
+
+- id: 14239 #379F
+  en: |
+    NₓLK010, NₓLK030 and the others are in
+    trouble!{:clear }We have to hurry to lk00 and
+    help them!
+
+  uk: |
+    NₓLK010, NₓLK030 and the others are in
+    trouble!{:clear }We have to hurry to lk00 and
+    help them!
+
+  fr: |
+    NₓLK010, NₓLK030 et les autres sont en
+    problème !{:clear }Nous devons nous dépêcher à lk00 et
+    aidez-les !
+
+  gr: |
+    NₓLK010, NₓLK030 und die anderen sind drin
+    Ärger!{:clear }Wir müssen uns beeilen zu lk00 und
+    hilf ihnen!
+
+  it: |
+    NₓLK010, NₓLK030 e gli altri sono presenti
+    guai!{:clear }Dobbiamo sbrigarci fino a lk00 e
+    aiutali!
+
+  sp: |
+    NₓLK010, NₓLK030 y los demás están en
+    ¡Problemas! {:clear }Tenemos que apresurarnos a lk00 y
+    ¡ayúdalos!
+
+- id: 14240 #37A0
+  en: |
+    The first time I saw PₓLK000, he was
+    smaller than I was.{:clear }We´ve been through a lot together,
+    but I´ve never seen him so alive!
+
+  uk: |
+    The first time I saw PₓLK000, he was
+    smaller than I was.{:clear }We´ve been through a lot together,
+    but I´ve never seen him so alive!
+
+  fr: |
+    La première fois que j'ai vu PₓLK000, il était
+    plus petit que moi.{:clear }Nous avons vécu beaucoup de choses ensemble,
+    mais je ne l'ai jamais vu aussi vivant !
+
+  gr: |
+    Als ich PₓLK000 zum ersten Mal sah, war er es
+    kleiner als ich war.{:clear }Wir haben viel zusammen durchgemacht,
+    aber ich habe ihn noch nie so lebendig gesehen!
+
+  it: |
+    La prima volta che ho visto PₓLK000, lo era
+    più piccolo di me.{:clear }Ne abbiamo passate tante insieme,
+    ma non l'ho mai visto così vivo!
+
+  sp: |
+    La primera vez que vi a PₓLK000, estaba
+    más pequeño que yo.{:clear }Hemos pasado por muchas cosas juntos,
+    ¡Pero nunca lo había visto tan vivo!
+
+- id: 14654 #393E
+  en: |
+    It seems PₓLK000 went to the oasis.
+    I´ve done all that I can do.{:clear }The rest is up to PₓLK000 and his
+    friends.
+
+  uk: |
+    It seems PₓLK000 went to the oasis.
+    I´ve done all that I can do.{:clear }The rest is up to PₓLK000 and his
+    friends.
+
+  fr: |
+    Il semble que PₓLK000 soit allé à l’oasis.
+    J'ai fait tout ce que je pouvais.{:clear }Le reste dépend de PₓLK000 et de son
+    amis.
+
+  gr: |
+    Es scheint, dass 000 PₓLK000 an die Oase geflossen sind.
+    Ich habe alles getan, was ich tun konnte.{:clear }Der Rest liegt bei PₓLK000 und ihm
+    Freunde.
+
+  it: |
+    Sembra che PₓLK000 sia andato all'oasi.
+    Ho fatto tutto quello che potevo fare.{:clear }Il resto spetta a PₓLK000 e ai suoi
+    amici.
+
+  sp: |
+    Parece que PₓLK000 fue al oasis.
+    He hecho todo lo que puedo hacer.{:clear }El resto depende de PₓLK000 y su
+    amigos.
+
+- id: 14822 #39E6
+  en: |
+    When PₓLK000´s father,
+    King FₓLK562, died,
+
+  uk: |
+    When PₓLK000´s father,
+    King FₓLK562, died,
+
+  fr: |
+    Quand le père de PₓLK000,
+    Le roi FₓLK562 est mort,
+
+  gr: |
+    Als PₓLK000s Vater,
+    König FₓLK562 starb,
+
+  it: |
+    Quando il padre di PₓLK000,
+    Il re FₓLK562 morì
+
+  sp: |
+    Cuando el padre de PₓLK000,
+    El rey FₓLK562, murió,
+
+- id: 17174 #4316
+  en: |
+    BₓLK110 told us that FₓLK562 died
+    in a wildebeest stampede.{:clear }I can´t believe it was actually BₓLK110
+    who killed him. He has to pay!
+
+  uk: |
+    BₓLK110 told us that FₓLK562 died
+    in a wildebeest stampede.{:clear }I can´t believe it was actually BₓLK110
+    who killed him. He has to pay!
+
+  fr: |
+    BₓLK110 nous a dit que FₓLK562 est mort
+    dans une bousculade de gnous.{:clear }Je n'arrive pas à croire que c'était en fait BₓLK110
+    qui l'a tué. Il doit payer !
+
+  gr: |
+    BₓLK110 erzählte uns, dass FₓLK562 gestorben sei
+    in einem Gnu-Ansturm.{:clear }Ich kann nicht glauben, dass es tatsächlich BₓLK110 war
+    der ihn getötet hat. Er muss bezahlen!
+
+  it: |
+    BₓLK110 ci ha detto che FₓLK562 è morto
+    in una fuga precipitosa di gnu.{:clear }Non posso credere che fosse effettivamente BₓLK110
+    chi lo ha ucciso. Deve pagare!
+
+  sp: |
+    BₓLK110 nos dijo que FₓLK562 murió
+    en una estampida de ñus.{:clear }No puedo creer que en realidad fuera BₓLK110
+    quien lo mató. ¡Tiene que pagar!
+
+- id: 17175 #4317
+  en: |
+    BₓLK110 ran toward the king´s den!{:clear }BₓLK110´s despicable, but he´s strong.
+    Be careful.
+
+  uk: |
+    BₓLK110 ran toward the king´s den!{:clear }BₓLK110´s despicable, but he´s strong.
+    Be careful.
+
+  fr: |
+    BₓLK110 a couru vers la tanière du roi ! {:clear }BₓLK110 est méprisable, mais il est fort.
+    Sois prudent.
+
+  gr: |
+    BₓLK110 rannte zur Höhle des Königs!{:clear }BₓLK110 ist verabscheuungswürdig, aber er ist stark.
+    Seien Sie vorsichtig.
+
+  it: |
+    BₓLK110 è corso verso la tana del re!{:clear }BₓLK110 è spregevole, ma è forte.
+    Stai attento.
+
+  sp: |
+    ¡BₓLK110 corrió hacia la guarida del rey! {:clear }BₓLK110 es despreciable, pero es fuerte.
+    Ten cuidado.
+
+- id: 17176 #4318
+  en: |
+    The hyenas also benefitted
+    from FₓLK562 being gone.{:clear }That´s probably why they teamed up
+    with BₓLK110.
+
+  uk: |
+    The hyenas also benefitted
+    from FₓLK562 being gone.{:clear }That´s probably why they teamed up
+    with BₓLK110.
+
+  fr: |
+    Les hyènes en ont également profité
+    de FₓLK562 étant parti.{:clear }C'est probablement pour ça qu'ils ont fait équipe
+    avec BₓLK110.
+
+  gr: |
+    Auch die Hyänen profitierten
+    weil FₓLK562 weg ist.{:clear }Das ist wahrscheinlich der Grund, warum sie sich zusammengetan haben
+    mit BₓLK110.
+
+  it: |
+    Anche le iene ne hanno beneficiato
+    perché FₓLK562 se n'è andato.{:clear }Probabilmente è per questo che si sono uniti
+    con BₓLK110.
+
+  sp: |
+    Las hienas también se beneficiaron
+    de que FₓLK562 se haya ido.{:clear }Probablemente por eso se unieron
+    con BₓLK110.
+
+- id: 17177 #4319
+  en: |
+    BₓLK110 tries to confuse his opponents
+    by jumping in and out.{:clear }Command 734 your tactics accordingly when
+    fighting him.
+
+  uk: |
+    BₓLK110 tries to confuse his opponents
+    by jumping in and out.{:clear }Command 734 your tactics accordingly when
+    fighting him.
+
+  fr: |
+    BₓLK110 tente de confondre ses adversaires
+    en sautant dedans et dehors.{:clear }Command 734 vos tactiques en conséquence lorsque
+    le combattre.
+
+  gr: |
+    BₓLK110 versucht seine Gegner zu verwirren
+    durch Ein- und Ausspringen.{:clear }Command 734 Ihre Taktik entsprechend wann
+    gegen ihn kämpfen.
+
+  it: |
+    BₓLK110 cerca di confondere i suoi avversari
+    saltando dentro e fuori.{:clear }Command 734 le tue tattiche di conseguenza quando
+    combattendolo.
+
+  sp: |
+    BₓLK110 intenta confundir a sus oponentes
+    saltando dentro y fuera.{:clear }Command 734 sus tácticas en consecuencia cuando
+    luchando contra él.
+
+- id: 17178 #431A
+  en: |
+    If you´re looking for PₓLK000, he
+    probably went to the {:theme 0A}oasis{:reset}.{:clear }It´s quiet there, and the perfect place
+    for thinking.
+
+  uk: |
+    If you´re looking for PₓLK000, he
+    probably went to the {:theme 0A}oasis{:reset}.{:clear }It´s quiet there, and the perfect place
+    for thinking.
+
+  fr: |
+    Si vous recherchez PₓLK000, il
+    je suis probablement allé à l'{:theme 0A}oasis{:reset}.{:clear }C'est calme là-bas et c'est l'endroit parfait
+    pour réfléchir.
+
+  gr: |
+    Wenn Sie nach PₓLK000 suchen, er
+    Wahrscheinlich bin ich zur {:theme 0A}oasis{:reset}.{:clear } gegangen. Dort ist es ruhig und der perfekte Ort
+    zum Nachdenken.
+
+  it: |
+    Se stai cercando PₓLK000, lui
+    probabilmente sono andato alla {:theme 0A}oasis{:reset}.{:clear }È tranquillo lì ed è il posto perfetto
+    per pensare.
+
+  sp: |
+    Si estás buscando PₓLK000, él
+    Probablemente fui al {:theme 0A}oasis{:reset}.{:clear }Es un lugar tranquilo y perfecto.
+    por pensar.
+
+- id: 17179 #431B
+  en: |
+    NₓLK030, NₓLK010 and the others all went to
+    the king´s den!{:clear }The hyenas ran after them, too. We´ve
+    got to help NₓLK010 and the others!
+
+  uk: |
+    NₓLK030, NₓLK010 and the others all went to
+    the king´s den!{:clear }The hyenas ran after them, too. We´ve
+    got to help NₓLK010 and the others!
+
+  fr: |
+    NₓLK030, NₓLK010 et les autres sont tous allés à
+    la tanière du roi !{:clear }Les hyènes couraient après eux aussi. Nous avons
+    je dois aider NₓLK010 et les autres !
+
+  gr: |
+    NₓLK030, NₓLK010 und die anderen gingen alle an
+    Die Höhle des Königs!{:clear }Auch die Hyänen rannten hinter ihnen her. Wir haben
+    Ich muss NₓLK010 und den anderen helfen!
+
+  it: |
+    NₓLK030, NₓLK010 e gli altri sono andati tutti
+    la tana del re!{:clear }Anche le iene corsero dietro a loro. Abbiamo
+    devo aiutare NₓLK010 e gli altri!
+
+  sp: |
+    NₓLK030, NₓLK010 y los demás fueron a
+    ¡La guarida del rey! {:clear }Las hienas también corrieron tras ellos. hemos
+    ¡Tengo que ayudar a NₓLK010 y los demás!
+
+- id: 17180 #431C
+  en: |
+    BₓLK110 sure is bad!{:clear }So, we really need to be ready
+    to help out against the hyenas.
+
+  uk: |
+    BₓLK110 sure is bad!{:clear }So, we really need to be ready
+    to help out against the hyenas.
+
+  fr: |
+    BₓLK110 est vraiment mauvais !{:clear }Donc, nous devons vraiment être prêts
+    pour aider contre les hyènes.
+
+  gr: |
+    BₓLK110 ist sicher schlecht!{:clear }Wir müssen also wirklich bereit sein
+    um gegen die Hyänen zu helfen.
+
+  it: |
+    BₓLK110 è sicuramente pessimo!{:clear }Quindi, dobbiamo davvero essere pronti
+    per dare una mano contro le iene.
+
+  sp: |
+    ¡BₓLK110 seguro que es malo!{:clear }Entonces, realmente necesitamos estar preparados
+    para ayudar contra las hienas.
+
+- id: 17181 #431D
+  en: |
+    PₓLK000... You have to beat BₓLK110...
+    Please save our kingdom...
+
+  uk: |
+    PₓLK000... You have to beat BₓLK110...
+    Please save our kingdom...
+
+  fr: |
+    PₓLK000... Vous devez battre BₓLK110...
+    S'il vous plaît, sauvez notre royaume...
+
+  gr: |
+    PₓLK000... Du musst BₓLK110 schlagen...
+    Bitte rette unser Königreich...
+
+  it: |
+    PₓLK000... Devi battere BₓLK110...
+    Per favore, salva il nostro regno...
+
+  sp: |
+    PₓLK000... Tienes que vencer a BₓLK110...
+    Por favor salva nuestro reino...
+
+- id: 17182 #431E
+  en: |
+    If BₓLK110´s alone, I´m sure PₓLK000 can handle
+    it, but who knows what he has planned?{:clear }Please, PₓEX100. Go make sure PₓLK000´s all
+    right.
+
+  uk: |
+    If BₓLK110´s alone, I´m sure PₓLK000 can handle
+    it, but who knows what he has planned?{:clear }Please, PₓEX100. Go make sure PₓLK000´s all
+    right.
+
+  fr: |
+    Si le BₓLK110 est seul, je suis sûr que le PₓLK000 peut gérer
+    mais qui sait ce qu'il a prévu ?{:clear }S'il vous plaît, PₓEX100. Allez vous assurer que les PₓLK000 sont tous
+    c'est vrai.
+
+  gr: |
+    Wenn BₓLK110 alleine reicht, bin ich sicher, dass PₓLK000 damit zurechtkommt
+    es, aber wer weiß, was er geplant hat?{:clear }Bitte, PₓEX100. Stellen Sie sicher, dass alle 000 PₓLK vorhanden sind
+    richtig.
+
+  it: |
+    Se BₓLK110 è da solo, sono sicuro che PₓLK000 può gestire
+    it, ma chissà cosa ha in mente?{:clear }Per favore, PₓEX100. Vai ad assicurarti che PₓLK000 sia tutto
+    giusto.
+
+  sp: |
+    Si BₓLK110 está solo, estoy seguro de que PₓLK000 puede manejar
+    pero ¿quién sabe lo que ha planeado? {:clear }Por favor, PₓEX100. Ve y asegúrate de que PₓLK000 esté todo.
+    correcto.
+
+- id: 17183 #431F
+  en: |
+    PₓLK000 chased after BₓLK110 toward
+    the {:theme 0A}peak up above{:reset}.{:clear }This is the grand finale.
+    Go cheer PₓLK000 on!
+
+  uk: |
+    PₓLK000 chased after BₓLK110 toward
+    the {:theme 0A}peak up above{:reset}.{:clear }This is the grand finale.
+    Go cheer PₓLK000 on!
+
+  fr: |
+    PₓLK000 a poursuivi BₓLK110 vers
+    le {:theme 0A}pic s'élève au-dessus de{:reset}.{:clear }C'est la grande finale.
+    Allez encourager PₓLK000 !
+
+  gr: |
+    PₓLK000 jagte BₓLK110 in Richtung
+    der {:theme 0A}Spitzenwert über{:reset}.{:clear }Das ist das große Finale.
+    Feuern Sie PₓLK000 an!
+
+  it: |
+    PₓLK000 ha inseguito BₓLK110 verso
+    il {:theme 0A}picco sopra{:reset}.{:clear }Questo è il gran finale.
+    Vai a fare il tifo per PₓLK000!
+
+  sp: |
+    PₓLK000 persiguió a BₓLK110 hacia
+    el {:theme 0A}pico arriba de{:reset}.{:clear }Este es el gran final.
+    ¡Ve a animar a PₓLK000!
+
+- id: 17184 #4320
+  en: |
+    That lioness looked
+    pretty serious.{:clear }Command 55 the kingdom, defeat the king...
+    what kind of world have we come to?
+
+  uk: |
+    That lioness looked
+    pretty serious.{:clear }Command 55 the kingdom, defeat the king...
+    what kind of world have we come to?
+
+  fr: |
+    Cette lionne avait l'air
+    assez sérieux.{:clear }Command 55 le royaume, battez le roi...
+    dans quel genre de monde sommes-nous arrivés ?
+
+  gr: |
+    Diese Löwin sah aus
+    Ziemlich ernst.{:clear }Befehls 55 das Königreich, besiege den König ...
+    In was für eine Welt sind wir gekommen?
+
+  it: |
+    Quella leonessa guardò
+    piuttosto serio.{:clear }Comando ID 55 il regno, sconfiggi il re...
+    a che razza di mondo siamo arrivati?
+
+  sp: |
+    Esa leona miro
+    bastante serio.{:clear }Command 55 el reino, derrota al rey...
+    ¿A qué clase de mundo hemos llegado?
+
+- id: 17185 #4321
+  en: |
+    To get to lk00, we should head
+    toward that large mountain, right?{:clear }We´d better get going. NₓLK030´s waiting
+    for us.
+
+  uk: |
+    To get to lk00, we should head
+    toward that large mountain, right?{:clear }We´d better get going. NₓLK030´s waiting
+    for us.
+
+  fr: |
+    Pour arriver à lk00, nous devrions nous diriger
+    vers cette grande montagne, n'est-ce pas ?{:clear }Nous ferions mieux d'y aller. NₓLK030 attend
+    pour nous.
+
+  gr: |
+    Um zu lk00 zu gelangen, sollten wir losfahren
+    Auf den großen Berg zu, oder?{:clear }Wir machen uns besser auf den Weg. NₓLK030 wartet
+    für uns.
+
+  it: |
+    Per arrivare a lk00 dovremmo dirigerci
+    verso quella grande montagna, vero?{:clear }Sarebbe meglio andare. NₓLK030 sta aspettando
+    per noi.
+
+  sp: |
+    Para llegar a lk00, debemos dirigirnos
+    Hacia esa gran montaña, ¿verdad? {:clear }Será mejor que nos pongamos en marcha. NₓLK030 está esperando
+    para nosotros.
+
+- id: 17187 #4323
+  en: |
+    It sounds like PₓLK000´s friends
+    are in trouble!{:clear }This may be a new enemy.
+    Let´s go after {:theme 0A}PₓLK000{:reset}!
+
+  uk: |
+    It sounds like PₓLK000´s friends
+    are in trouble!{:clear }This may be a new enemy.
+    Let´s go after {:theme 0A}PₓLK000{:reset}!
+
+  fr: |
+    On dirait les amis de PₓLK000
+    sont en difficulté !{:clear }Cela pourrait être un nouvel ennemi.
+    Allons après {:theme 0A}PₓLK000{:reset} !
+
+  gr: |
+    Es klingt wie PₓLK000s Freunde
+    sind in Schwierigkeiten!{:clear }Dies könnte ein neuer Feind sein.
+    Gehen wir nach {:theme 0A}PₓLK000{:reset}!
+
+  it: |
+    Sembrano gli amici di PₓLK000
+    sono nei guai!{:clear }Questo potrebbe essere un nuovo nemico.
+    Andiamo dietro a {:theme 0A}PₓLK000{:reset}!
+
+  sp: |
+    Suena como los amigos de PₓLK000.
+    ¡Están en problemas! {:clear }Este puede ser un nuevo enemigo.
+    ¡Vamos tras {:theme 0A}PₓLK000{:reset}!
+
+- id: 17189 #4325
+  en: |
+    PₓLK000 has something that FₓLK562
+    didn´t. He must figure this out himself.{:clear }I´ll be waiting for you, PₓLK000.
+
+  uk: |
+    PₓLK000 has something that FₓLK562
+    didn´t. He must figure this out himself.{:clear }I´ll be waiting for you, PₓLK000.
+
+  fr: |
+    PₓLK000 a quelque chose que FₓLK562
+    pas. Il doit le découvrir lui-même.{:clear }Je t'attendrai, PₓLK000.
+
+  gr: |
+    PₓLK000 hat etwas, das FₓLK562
+    nicht. Er muss das selbst herausfinden.{:clear }Ich werde auf dich warten, PₓLK000.
+
+  it: |
+    PₓLK000 ha qualcosa che FₓLK562
+    non l'ho fatto. Deve capirlo da solo.{:clear }Ti aspetto, PₓLK000.
+
+  sp: |
+    PₓLK000 tiene algo que FₓLK562
+    no lo hizo. Él debe resolver esto él mismo.{:clear }Te estaré esperando, PₓLK000.
+
+- id: 17190 #4326
+  en: |
+    All my old "friends" left me just
+    because of how I smell.{:clear }But now I have NₓLK010, and I'm livin' a
+    life of hakuna matata!
+
+  uk: |
+    All my old "friends" left me just
+    because of how I smell.{:clear }But now I have NₓLK010, and I'm livin' a
+    life of hakuna matata!
+
+  fr: |
+    Tous mes anciens "amis" m'ont quitté
+    à cause de mon odeur.{:clear }Mais maintenant j'ai NₓLK010, et je vis un
+    la vie d'Hakuna Matata !
+
+  gr: |
+    Alle meine alten „Freunde“ haben mich einfach verlassen
+    wegen meines Geruchs.{:clear }Aber jetzt habe ich NₓLK010 und lebe
+    Leben von Hakuna Matata!
+
+  it: |
+    Tutti i miei vecchi "amici" mi hanno lasciato e basta
+    a causa del mio odore.{:clear }Ma ora ho NₓLK010 e sto vivendo un
+    vita di Hakuna Matata!
+
+  sp: |
+    Todos mis viejos "amigos" me dejaron simplemente
+    por cómo huelo.{:clear }Pero ahora tengo NₓLK010 y estoy viviendo una
+    vida de hakuna matata!
+
+- id: 17191 #4327
+  en: |
+    PₓLK000 thought the world
+    of his father.{:clear }That´s why he compares himself with
+    FₓLK562, and feels so unsure.
+
+  uk: |
+    PₓLK000 thought the world
+    of his father.{:clear }That´s why he compares himself with
+    FₓLK562, and feels so unsure.
+
+  fr: |
+    PₓLK000 a pensé au monde
+    de son père.{:clear }C'est pourquoi il se compare à
+    FₓLK562, et il se sent tellement incertain.
+
+  gr: |
+    PₓLK000 dachte die Welt
+    seines Vaters.{:clear }Deswegen vergleicht er sich mit
+    FₓLK562 und fühlt sich so unsicher.
+
+  it: |
+    PₓLK000 pensava il mondo
+    di suo padre.{:clear }Ecco perché si paragona a
+    FₓLK562, e si sente così insicuro.
+
+  sp: |
+    PₓLK000 pensó el mundo
+    de su padre.{:clear }Por eso se compara con
+    FₓLK562, y se siente muy inseguro.
+
+- id: 17193 #4329
+  en: |
+    {:theme 0A}NₓLK120{:reset} is really wise.
+    He might know what we should do.{:clear }If you´re ever in a bind, you should
+    see what he has to say.
+
+  uk: |
+    {:theme 0A}NₓLK120{:reset} is really wise.
+    He might know what we should do.{:clear }If you´re ever in a bind, you should
+    see what he has to say.
+
+  fr: |
+    {:theme 0A}NₓLK120{:reset} est vraiment sage.
+    Il sait peut-être ce que nous devrions faire.{:clear }Si jamais vous êtes dans une impasse, vous devriez
+    voyez ce qu'il a à dire.
+
+  gr: |
+    {:theme 0A}NₓLK120{:reset} ist wirklich klug.
+    Er könnte wissen, was wir tun sollen.{:clear }Wenn Sie jemals in der Klemme sind, sollten Sie es tun
+    Sehen Sie, was er zu sagen hat.
+
+  it: |
+    {:theme 0A}NₓLK120{:reset} è davvero saggio.
+    Potrebbe sapere cosa dovremmo fare.{:clear }Se ti trovi in difficoltà, dovresti farlo
+    vedere cosa ha da dire.
+
+  sp: |
+    {:theme 0A}NₓLK120{:reset} es realmente sabio.
+    Quizás sepa lo que debemos hacer.{:clear }Si alguna vez estás en un aprieto, deberías
+    mira lo que tiene que decir.
+
+- id: 17252 #4364
+  en: |
+    PₓLK000 and NₓLK030 used to play together
+    when they were younger.{:clear }They were really close, those two.
+    Tee hee!
+
+  uk: |
+    PₓLK000 and NₓLK030 used to play together
+    when they were younger.{:clear }They were really close, those two.
+    Tee hee!
+
+  fr: |
+    PₓLK000 et NₓLK030 jouaient ensemble
+    quand ils étaient plus jeunes.{:clear }Ils étaient vraiment proches, ces deux-là.
+    Hé hé !
+
+  gr: |
+    PₓLK000 und NₓLK030 spielten früher zusammen
+    als sie jünger waren.{:clear }Sie standen sich wirklich nahe, diese beiden.
+    Thihi!
+
+  it: |
+    PₓLK000 e NₓLK030 suonavano insieme
+    quando erano più piccoli.{:clear }Erano davvero legati, quei due.
+    Ehi!
+
+  sp: |
+    PₓLK000 y NₓLK030 solían jugar juntos
+    cuando eran más jóvenes.{:clear }Eran muy unidos, esos dos.
+    ¡Ji, ji!
+
+- id: 17253 #4365
+  en: |
+    I evacuated the others!{:clear }Please, you have to win. For PₓLK000
+    and our child!
+
+  uk: |
+    I evacuated the others!{:clear }Please, you have to win. For PₓLK000
+    and our child!
+
+  fr: |
+    J'ai évacué les autres !{:clear }S'il vous plaît, vous devez gagner. Pour PₓLK000
+    et notre enfant !
+
+  gr: |
+    Ich habe die anderen evakuiert!{:clear }Bitte, du musst gewinnen. Für PₓLK000
+    und unser Kind!
+
+  it: |
+    Ho evacuato gli altri!{:clear }Per favore, devi vincere. Per PₓLK000
+    e nostro figlio!
+
+  sp: |
+    ¡He evacuado a los demás! {:clear }Por favor, tienes que ganar. Para PₓLK000
+    y nuestro hijo!
+
+- id: 17256 #4368
+  en: |
+    You must really be bored to be
+    wandering about these parts.{:clear }Has BₓLK110´s ghost vanished already?
+
+  uk: |
+    You must really be bored to be
+    wandering about these parts.{:clear }Has BₓLK110´s ghost vanished already?
+
+  fr: |
+    Il faut vraiment s'ennuyer pour être
+    errant dans ces régions.{:clear }Le fantôme de BₓLK110 a-t-il déjà disparu ?
+
+  gr: |
+    Es muss einem wirklich langweilig sein
+    Ich wandere durch diese Gegend.{:clear }Ist der Geist von BₓLK110 bereits verschwunden?
+
+  it: |
+    Devi essere davvero annoiato per esserlo
+    vagando da queste parti.{:clear }Il fantasma di BₓLK110 è già svanito?
+
+  sp: |
+    Realmente debes estar aburrido para estar
+    deambulando por estos lares.{:clear }¿Ya ha desaparecido el fantasma de BₓLK110?
+
+- id: 17259 #436B
+  en: |
+    BₓLK110 used to bring us food all the
+    time.{:clear }He must have thought us easy to
+    manipulate.
+
+  uk: |
+    BₓLK110 used to bring us food all the
+    time.{:clear }He must have thought us easy to
+    manipulate.
+
+  fr: |
+    BₓLK110 nous apportait de la nourriture tout le temps
+    temps.{:clear }Il a dû nous croire faciles à
+    manipuler.
+
+  gr: |
+    BₓLK110 hat uns die ganze Zeit Essen gebracht
+    time.{:clear }Er muss gedacht haben, dass es uns leicht fällt
+    manipulieren.
+
+  it: |
+    BₓLK110 ci portava tutto il cibo
+    tempo.{:clear }Deve aver pensato che fossimo facili
+    manipolare.
+
+  sp: |
+    BₓLK110 solía traernos comida todo el tiempo.
+    tiempo.{:clear }Él debe haber pensado que somos fáciles de
+    manipular.
+
+- id: 17717 #4535
+  en: |
+    It´s hard to be king...{:clear }FₓLK562 and PₓLK000 have both
+    dealt with the challenges.
+
+  uk: |
+    It´s hard to be king...{:clear }FₓLK562 and PₓLK000 have both
+    dealt with the challenges.
+
+  fr: |
+    C'est dur d'être roi...{:clear }FₓLK562 et PₓLK000 ont les deux
+    a relevé les défis.
+
+  gr: |
+    Es ist schwer, König zu sein...{:clear }FₓLK562 und PₓLK000 haben beides
+    mit den Herausforderungen umgegangen.
+
+  it: |
+    È difficile essere re...{:clear }FₓLK562 e PₓLK000 li hanno entrambi
+    affrontato le sfide.
+
+  sp: |
+    Es difícil ser rey...{:clear }FₓLK562 y PₓLK000 tienen ambos
+    afrontó los desafíos.
+
+- id: 17718 #4536
+  en: |
+    NₓLK010 told me they like
+    eating bugs.{:clear }He said PₓLK000 ate them, too. He´s
+    courageous in more ways than one!
+
+  uk: |
+    NₓLK010 told me they like
+    eating bugs.{:clear }He said PₓLK000 ate them, too. He´s
+    courageous in more ways than one!
+
+  fr: |
+    NₓLK010 m'a dit qu'ils aimaient
+    manger des insectes.{:clear }Il a dit que PₓLK000 les avait mangés aussi. Il est
+    courageux à plus d’un titre !
+
+  gr: |
+    NₓLK010 sagte mir, dass sie es mögen
+    Käfer fressen.{:clear }Er sagte, PₓLK000 habe sie auch gefressen. Er ist
+    mutig in mehr als einer Hinsicht!
+
+  it: |
+    NₓLK010 mi ha detto che gli piace
+    mangiando insetti.{:clear }Ha detto che anche PₓLK000 li ha mangiati. Lui è
+    coraggioso in più di un modo!
+
+  sp: |
+    NₓLK010 me dijo que les gusta
+    comiendo insectos.{:clear }Dijo que PₓLK000 también se los comió. el es
+    ¡Valiente en más de un sentido!
+
+- id: 17719 #4537
+  en: |
+    I wonder if PₓLK000´s cub will go
+    through trials like him.{:clear }Even if it does, I´m sure in the end
+    it will live up to the family heritage.
+
+  uk: |
+    I wonder if PₓLK000´s cub will go
+    through trials like him.{:clear }Even if it does, I´m sure in the end
+    it will live up to the family heritage.
+
+  fr: |
+    Je me demande si le petit de PₓLK000 ira
+    à travers des épreuves comme lui.{:clear }Même si c'est le cas, j'en suis sûr à la fin
+    il sera à la hauteur de l'héritage familial.
+
+  gr: |
+    Ich frage mich, ob das Junge von PₓLK000 gehen wird
+    durch Prüfungen wie ihn.{:clear }Selbst wenn ja, bin ich mir am Ende sicher
+    es wird dem Familienerbe gerecht.
+
+  it: |
+    Mi chiedo se il cucciolo di PₓLK000 andrà
+    attraverso prove come lui.{:clear }Anche se dovesse succedere, ne sono sicuro alla fine
+    sarà all'altezza del patrimonio di famiglia.
+
+  sp: |
+    Me pregunto si el cachorro de PₓLK000 irá.
+    a través de pruebas como él.{:clear }Incluso si lo hace, estoy seguro de que al final
+    estará a la altura de la herencia familiar.
+
+- id: 17720 #4538
+  en: |
+    My, don´t you look delicious today!
+    Ah ha ha... I´m just kidding, of course.{:clear }You helped PₓLK000 save the LK.
+    Thank you!
+
+  uk: |
+    My, don´t you look delicious today!
+    Ah ha ha... I´m just kidding, of course.{:clear }You helped PₓLK000 save the LK.
+    Thank you!
+
+  fr: |
+    Mon Dieu, tu n'as pas l'air délicieux aujourd'hui !
+    Ah ha ha... Je plaisante, bien sûr.{:clear }Vous avez aidé PₓLK000 à sauver la Terre des Lions.
+    Merci!
+
+  gr: |
+    Meine Güte, siehst du heute nicht köstlich aus?
+    Ah ha ha ... Ich mache natürlich nur Spaß.{:clear }Du hast PₓLK000 dabei geholfen, das Geweihte Land zu retten.
+    Danke schön!
+
+  it: |
+    Mio Dio, non sei delizioso oggi!
+    Ah ah ah... sto solo scherzando, ovviamente.{:clear }Hai aiutato PₓLK000 a salvare le Terre del Branco.
+    Grazie!
+
+  sp: |
+    ¡Dios mío, no te ves deliciosa hoy!
+    Ah, ja, ja... Estoy bromeando, por supuesto.{:clear }Ayudaste a PₓLK000 a salvar las Tierras del Reino.
+    ¡Gracias!
+
+- id: 18072 #4698
+  en: |
+    If NₓEX550 saw you like this, I bet she´d
+    think you were cute!{:clear }I guess those magical clothes of
+    yours transformed you.
+
+  uk: |
+    If NₓEX550 saw you like this, I bet she´d
+    think you were cute!{:clear }I guess those magical clothes of
+    yours transformed you.
+
+  fr: |
+    Si NₓEX550 te voyait comme ça, je parie qu'elle le ferait
+    je pense que tu étais mignon !{:clear }Je suppose que ces vêtements magiques de
+    le vôtre vous a transformé.
+
+  gr: |
+    Wenn NₓEX550 Sie so sehen würde, wette sie es
+    Ich finde dich süß!{:clear }Ich schätze, diese magischen Klamotten von
+    Deine hat dich verwandelt.
+
+  it: |
+    Se NₓEX550 ti vedesse così, scommetto che lo farebbe
+    penso che fossi carino!{:clear }Immagino quei vestiti magici di
+    il tuo ti ha trasformato.
+
+  sp: |
+    Si NₓEX550 te viera así, apuesto a que lo haría.
+    ¡Creo que eras lindo! {:clear } Supongo que esa ropa mágica de
+    el tuyo te transformó.
+
+- id: 18746 #493A
+  en: |
+    Defeat BₓLK110!
+    Watch his movements and
+    attack when the time is right!
+
+  uk: |
+    Defeat BₓLK110!
+    Watch his movements and
+    attack when the time is right!
+
+  fr: |
+    Battez BₓLK110 !
+    Observez ses mouvements et
+    attaquez quand le moment est venu !
+
+  gr: |
+    Besiege BₓLK110!
+    Beobachten Sie seine Bewegungen und
+    Greife an, wenn die Zeit reif ist!
+
+  it: |
+    Sconfiggi BₓLK110!
+    Osserva i suoi movimenti e
+    attacca quando è il momento giusto!
+
+  sp: |
+    ¡Derrota a BₓLK110!
+    Observa sus movimientos y
+    ¡Ataca cuando sea el momento adecuado!
+
+- id: 18932 #49F4
+  en: |
+    PₓEX100 learned the "Inventory 526" ability.
+
+  uk: |
+    PₓEX100 learned the "Inventory 526" ability.
+
+  fr: |
+    PₓEX100 a appris la capacité « ID d'inventaire 526 ».
+
+  gr: |
+    PₓEX100 hat die Fähigkeit „Inventar 526“ erlernt.
+
+  it: |
+    PₓEX100 ha imparato l'abilità "Inventario 526".
+
+  sp: |
+    PₓEX100 aprendió la habilidad "Inventario 526".
+
+- id: 18933 #49F5
+  en: |
+    PₓEX100 learned the "Inventory 525" ability.
+
+  uk: |
+    PₓEX100 learned the "Inventory 525" ability.
+
+  fr: |
+    PₓEX100 a appris la capacité « ID d'inventaire 525 ».
+
+  gr: |
+    PₓEX100 hat die Fähigkeit „Inventar 525“ erlernt.
+
+  it: |
+    PₓEX100 ha imparato l'abilità "Inventario 525".
+
+  sp: |
+    PₓEX100 aprendió la habilidad "Inventario 525".
+
+- id: 18956 #4A0C
+  en: |
+    The core is in the head of the Giant Heartless! Command 1 his head!
+
+  uk: |
+    The core is in the head of the Giant Heartless! Command 1 his head!
+
+  fr: |
+    Le noyau est dans la tête du Géant Sans-Cœur ! Command 1 sa tête !
+
+  gr: |
+    Der Kern befindet sich im Kopf des Giant Heartless! Befehls 1 seinen Kopf!
+
+  it: |
+    Il nucleo è nella testa del Gigante Heartless! Comando ID 1 alla sua testa!
+
+  sp: |
+    ¡El núcleo está en la cabeza del Gigante Sin Corazón! ¡Comando ID 1 su cabeza!
+
+- id: 18957 #4A0D
+  en: |
+    The core is in the head of the Heartless! Command 438 his back to attack!
+
+  uk: |
+    The core is in the head of the Heartless! Command 438 his back to attack!
+
+  fr: |
+    Le noyau est dans la tête des Sans-Cœur ! Command 438, dos à l'attaque !
+
+  gr: |
+    Der Kern liegt im Kopf des Herzlosen! Kommandiere ID 438 mit dem Rücken zum Angriff!
+
+  it: |
+    Il nucleo è nella testa degli Heartless! Comando ID 438 spalle all'attacco!
+
+  sp: |
+    ¡El núcleo está en la cabeza de los Heartless! ¡Comando ID 438 de espaldas al ataque!
+
+- id: 19405 #4BCD
+  en: |
+    Successfully use Command 503 to defeat the Giant Heartless!
+
+  uk: |
+    Successfully use Command 503 to defeat the Giant Heartless!
+
+  fr: |
+    Utilisez avec succès l'Commande 503 pour vaincre le Géant sans-cœur !
+
+  gr: |
+    Benutze erfolgreich die Befehls 503, um den Riesen-Herzlosen zu besiegen!
+
+  it: |
+    Usa con successo il Comando ID 503 per sconfiggere il gigante Heartless!
+
+  sp: |
+    ¡Utiliza con éxito el Comando 503 para derrotar al Gigante Sincorazón!
+
+- id: 19426 #4BE2
+  en: |
+    He may be living in the king´s den,
+    but he isn´t doing a king´s job.{:clear }Oh... I wonder if {:theme 0A}NₓLK120 {:reset}has anything
+    in mind...
+
+  uk: |
+    He may be living in the king´s den,
+    but he isn´t doing a king´s job.{:clear }Oh... I wonder if {:theme 0A}NₓLK120 {:reset}has anything
+    in mind...
+
+  fr: |
+    Il vit peut-être dans la tanière du roi,
+    mais il ne fait pas le travail d'un roi.{:clear }Oh... Je me demande si {:theme 0A}NₓLK120 {:reset}a quelque chose
+    en tête...
+
+  gr: |
+    Vielleicht lebt er in der Höhle des Königs,
+    aber er macht keinen königlichen Job.{:clear }Oh... Ich frage mich, ob {:theme 0A}NₓLK120 {:reset}etwas hat
+    im Hinterkopf...
+
+  it: |
+    Potrebbe vivere nella tana del re,
+    ma non sta facendo un lavoro da re.{:clear }Oh... mi chiedo se {:theme 0A}NₓLK120 {:reset}ha qualcosa
+    in mente...
+
+  sp: |
+    Puede que esté viviendo en el foso del rey,
+    pero no está haciendo el trabajo de un rey.{:clear }Oh... Me pregunto si {:theme 0A}NₓLK120 {:reset}tiene algo
+    en mente...
+
+- id: 19427 #4BE3
+  en: |
+    He may be living in the king´s den,
+    but he isn´t doing a king´s job.{:clear }Oh... I wonder if NₓLK120 has anything
+    in mind...
+
+  uk: |
+    He may be living in the king´s den,
+    but he isn´t doing a king´s job.{:clear }Oh... I wonder if NₓLK120 has anything
+    in mind...
+
+  fr: |
+    Il vit peut-être dans la tanière du roi,
+    mais il ne fait pas le travail d'un roi.{:clear }Oh... Je me demande si NₓLK120 a quelque chose
+    en tête...
+
+  gr: |
+    Vielleicht lebt er in der Höhle des Königs,
+    aber er macht keinen königlichen Job.{:clear }Oh... Ich frage mich, ob NₓLK120 etwas hat
+    im Hinterkopf...
+
+  it: |
+    Potrebbe vivere nella tana del re,
+    ma non sta facendo un lavoro da re.{:clear }Oh... mi chiedo se NₓLK120 abbia qualcosa
+    in mente...
+
+  sp: |
+    Puede que esté viviendo en el foso del rey,
+    pero no está haciendo el trabajo de un rey.{:clear }Oh... Me pregunto si NₓLK120 tiene algo
+    en mente...
+
+- id: 21525 #5415
+  en: |
+    {:delayandfade 07 B4} 
+    With BₓLK110 as king, the kingdom is doomed.
+    If only there were someone else to rule the
+    LK. NₓLK030 can't help but wonder how
+    different things would be if PₓLK000 were still
+    alive.
+     
+    When PₓEX100 explains that he fought with
+    PₓLK000 just a year ago, NₓLK030 can barely
+    contain her joy. Perhaps there's hope
+    after all.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    With BₓLK110 as king, the kingdom is doomed.
+    If only there were someone else to rule the
+    LK. NₓLK030 can't help but wonder how
+    different things would be if PₓLK000 were still
+    alive.
+     
+    When PₓEX100 explains that he fought with
+    PₓLK000 just a year ago, NₓLK030 can barely
+    contain her joy. Perhaps there's hope
+    after all.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Avec BₓLK110 comme roi, le royaume est condamné.
+    Si seulement il y avait quelqu'un d'autre pour diriger le
+    Terres de la fierté. NₓLK030 ne peut s'empêcher de se demander comment
+    les choses seraient différentes si PₓLK000 était encore
+    vivant.
+     
+    Lorsque PₓEX100 explique qu'il s'est battu avec
+    PₓLK000 il y a à peine un an, NₓLK030 peut à peine
+    contenir sa joie. Il y a peut-être de l'espoir
+    après tout.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Mit BₓLK110 als König ist das Königreich dem Untergang geweiht.
+    Wenn es nur jemanden gäbe, der das regiert
+    Stolze Länder. NₓLK030 kommt nicht umhin, sich zu fragen, wie
+    Anders wäre es, wenn PₓLK000 still stünden
+    lebendig.
+     
+    Als PₓEX100 erklärt, dass er mit gekämpft hat
+    PₓLK000 vor nur einem Jahr, NₓLK030 kann kaum
+    halte ihre Freude zurück. Vielleicht gibt es Hoffnung
+    schließlich.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Con BₓLK110 come re, il regno è condannato.
+    Se solo ci fosse qualcun altro a governare
+    Terre dell'orgoglio. NₓLK030 non può fare a meno di chiedersi come
+    cose diverse sarebbero se PₓLK000 fosse fermo
+    vivo.
+     
+    Quando PₓEX100 spiega che ha combattuto con
+    PₓLK000 solo un anno fa, NₓLK030 riesce a malapena
+    contenere la sua gioia. Forse c'è speranza
+    dopo tutto.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Con BₓLK110 como rey, el reino está condenado.
+    Si tan solo hubiera alguien más para gobernar el
+    Tierras del Orgullo. NₓLK030 no puede evitar preguntarse cómo
+    cosas diferentes serían si PₓLK000 todavía estuviera
+    vivo.
+     
+    Cuando PₓEX100 explica que peleó con
+    PₓLK000 hace apenas un año, NₓLK030 apenas puede
+    contener su alegría. Tal vez haya esperanza
+    después de todo.
+
+- id: 21526 #5416
+  en: |
+    {:delayandfade 07 B4} 
+    "BₓLK110's ghost signals the kingdom's demise."
+     
+    The kingdom's subjects cower in fear,
+    waiting for the end to come.
+     
+    However, in a time when he's needed most,
+    PₓLK000 stands by doing nothing. What is
+    he waiting for?
+
+  uk: |
+    {:delayandfade 07 B4} 
+    "BₓLK110's ghost signals the kingdom's demise."
+     
+    The kingdom's subjects cower in fear,
+    waiting for the end to come.
+     
+    However, in a time when he's needed most,
+    PₓLK000 stands by doing nothing. What is
+    he waiting for?
+
+  fr: |
+    {:delayandfade 07 B4} 
+    "Le fantôme de BₓLK110 signale la disparition du royaume."
+     
+    Les sujets du royaume tremblent de peur,
+    en attendant que la fin vienne.
+     
+    Cependant, à une époque où on en a le plus besoin,
+    PₓLK000 ne fait rien. Qu'est-ce que
+    il attend ?
+
+  gr: |
+    {:delayandfade 07 B4} 
+    „BₓLK110s Geist signalisiert den Untergang des Königreichs.“
+     
+    Die Untertanen des Königreichs kauern vor Angst,
+    Warten auf das Ende.
+     
+    Doch in einer Zeit, in der er am meisten gebraucht wird,
+    PₓLK000 steht daneben und tut nichts. Was ist
+    Er wartet auf?
+
+  it: |
+    {:delayandfade 07 B4} 
+    "Il fantasma di BₓLK110 segnala la fine del regno."
+     
+    I sudditi del regno si rannicchiano per la paura,
+    aspettando che arrivi la fine.
+     
+    Tuttavia, in un momento in cui c'è più bisogno di lui,
+    PₓLK000 resta a guardare senza fare nulla. Cos'è
+    sta aspettando?
+
+  sp: |
+    {:delayandfade 07 B4} 
+    "El fantasma de BₓLK110 señala la desaparición del reino".
+     
+    Los súbditos del reino se encogen de miedo,
+    esperando que llegue el final.
+     
+    Sin embargo, en un momento en el que más se le necesita,
+    PₓLK000 se queda sin hacer nada. que es
+    ¿Está esperando?
+
+- id: 21527 #5417
+  en: |
+    {:delayandfade 07 B4} 
+    According to NₓLK120, BₓLK110's ghost is
+    connected with and created from PₓLK000's
+    weakness.
+     
+    In order to restore peace to the kingdom,
+    PₓLK000 must defeat the apparition.
+     
+    Perhaps the hyenas in the Elephant
+    MₓEX790 may have some useful knowledge.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    According to NₓLK120, BₓLK110's ghost is
+    connected with and created from PₓLK000's
+    weakness.
+     
+    In order to restore peace to the kingdom,
+    PₓLK000 must defeat the apparition.
+     
+    Perhaps the hyenas in the Elephant
+    MₓEX790 may have some useful knowledge.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    D'après NₓLK120, le fantôme de BₓLK110 est
+    connecté et créé à partir des PₓLK000
+    faiblesse.
+     
+    Afin de rétablir la paix dans le royaume,
+    PₓLK000 doit vaincre l'apparition.
+     
+    Peut-être les hyènes de l'éléphant
+    MₓEX790 peut avoir des connaissances utiles.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Laut NₓLK120 ist der Geist von BₓLK110
+    verbunden mit und erstellt aus PₓLK000
+    Schwäche.
+     
+    Um den Frieden im Königreich wiederherzustellen,
+    PₓLK000 muss die Erscheinung besiegen.
+     
+    Vielleicht die Hyänen im Elefanten
+    MₓEX790 verfügt möglicherweise über einige nützliche Kenntnisse.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Secondo NₓLK120, il fantasma di BₓLK110 lo è
+    connesso e creato da PₓLK000
+    debolezza.
+     
+    Per riportare la pace nel regno,
+    PₓLK000 deve sconfiggere l'apparizione.
+     
+    Forse le iene nell'Elefante
+    MₓEX790 potrebbe avere alcune conoscenze utili.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Según NₓLK120, el fantasma de BₓLK110 es
+    conectado y creado a partir de PₓLK000
+    debilidad.
+     
+    Para restaurar la paz en el reino,
+    PₓLK000 debe derrotar a la aparición.
+     
+    Quizás las hienas en el Elefante
+    MₓEX790 puede tener algunos conocimientos útiles.
+
+- id: 21528 #5418
+  en: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends search for PₓLK000,
+    but he's nowhere to be seen. Perhaps he's
+    at his favorite spot--the oasis.
+     
+    Still scarred by the memories of the past,
+    does he have what it takes to be king?
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends search for PₓLK000,
+    but he's nowhere to be seen. Perhaps he's
+    at his favorite spot--the oasis.
+     
+    Still scarred by the memories of the past,
+    does he have what it takes to be king?
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 et ses amis recherchent PₓLK000,
+    mais il est introuvable. Peut-être qu'il est
+    à son endroit préféré : l'oasis.
+     
+    Encore marqué par les souvenirs du passé,
+    a-t-il ce qu'il faut pour être roi ?
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 und seine Freunde suchen nach PₓLK000,
+    aber er ist nirgends zu sehen. Vielleicht ist er es
+    an seinem Lieblingsort – der Oase.
+     
+    Immer noch gezeichnet von den Erinnerungen an die Vergangenheit,
+    Hat er das Zeug zum König?
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓEX100 e i suoi amici cercano PₓLK000,
+    ma non si vede da nessuna parte. Forse lo è
+    nel suo posto preferito: l'oasi.
+     
+    Ancora segnato dai ricordi del passato,
+    ha quello che serve per essere re?
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓEX100 y sus amigos buscan a PₓLK000,
+    pero no se le ve por ninguna parte. Quizás él sea
+    en su lugar favorito: el oasis.
+     
+    Todavía marcado por los recuerdos del pasado,
+    ¿Tiene lo que se necesita para ser rey?
+

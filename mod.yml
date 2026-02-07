@@ -1,0 +1,474 @@
+title: Modder Brainrot
+author: danimalforlife
+description: |+
+  Too much time in front of the OpenKH.
+
+  Original Comic Sans font by Dee-Ayy
+
+assets:
+#PS2 Font Replacement - en#
+- name: msg/us/fontimage.bar
+  multi: 
+  - name: msg/fr/fontimage.bar
+  - name: msg/gr/fontimage.bar
+  - name: msg/it/fontimage.bar
+  - name: msg/sp/fontimage.bar
+  platform: ps2
+  package: kh2_first
+  method: copy
+  source:
+  - name: font/usfontimage.bar
+
+#PS2 Font Replacement - jp#
+- name: msg/jp/fontimage.bar
+  platform: ps2
+  package: kh2_first
+  method: copy
+  source:
+  - name: font/jpfontimage.bar
+
+#Remastered Font Replacement
+- name: remastered\msg\us\fontimage.bar\US_fontimage_bar0.png
+  multi: 
+  - name: remastered\msg\fr\fontimage.bar\FR_fontimage_bar0.png
+  - name: remastered\msg\gr\fontimage.bar\GR_fontimage_bar0.png
+  - name: remastered\msg\it\fontimage.bar\IT_fontimage_bar0.png
+  - name: remastered\msg\sp\fontimage.bar\SP_fontimage_bar0.png
+  platform: pc
+  package: kh2_first
+  method: copy
+  source:
+  - name: font/Remastered0.png
+
+- name: remastered\msg\us\fontimage.bar\US_fontimage_bar1.png
+  multi: 
+  - name: remastered\msg\fr\fontimage.bar\FR_fontimage_bar1.png
+  - name: remastered\msg\gr\fontimage.bar\GR_fontimage_bar1.png
+  - name: remastered\msg\it\fontimage.bar\IT_fontimage_bar1.png
+  - name: remastered\msg\sp\fontimage.bar\SP_fontimage_bar1.png
+  platform: pc
+  package: kh2_first
+  method: copy
+  source:
+  - name: font/Remastered1.png
+
+
+###Text Replacements###
+
+#al.bar#
+- method: binarc
+  multi:
+  - name: msg/us/al.bar
+  - name: msg/uk/al.bar
+  - name: msg/fr/al.bar
+  - name: msg/gr/al.bar
+  - name: msg/it/al.bar
+  - name: msg/sp/al.bar
+  name: msg/jp/al.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: al
+    source:
+    - language: en
+      name: Super Brainrot 64/al.yml
+    type: list
+
+#bb.bar#
+- method: binarc
+  multi:
+  - name: msg/us/bb.bar
+  - name: msg/uk/bb.bar
+  - name: msg/fr/bb.bar
+  - name: msg/gr/bb.bar
+  - name: msg/it/bb.bar
+  - name: msg/sp/bb.bar
+  name: msg/jp/bb.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: bb
+    source:
+    - language: en
+      name: Super Brainrot 64/bb.yml
+    type: list
+
+#ca.bar#
+- method: binarc
+  multi:
+  - name: msg/us/ca.bar
+  - name: msg/uk/ca.bar
+  - name: msg/fr/ca.bar
+  - name: msg/gr/ca.bar
+  - name: msg/it/ca.bar
+  - name: msg/sp/ca.bar
+  name: msg/jp/ca.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: ca
+    source:
+    - language: en
+      name: Super Brainrot 64/ca.yml
+    type: list
+
+#dc.bar#
+- method: binarc
+  multi:
+  - name: msg/us/dc.bar
+  - name: msg/uk/dc.bar
+  - name: msg/fr/dc.bar
+  - name: msg/gr/dc.bar
+  - name: msg/it/dc.bar
+  - name: msg/sp/dc.bar
+  name: msg/jp/dc.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: dc
+    source:
+    - language: en
+      name: Super Brainrot 64/dc.yml
+    type: list
+
+#di.bar#
+- method: binarc
+  multi:
+  - name: msg/us/di.bar
+  - name: msg/uk/di.bar
+  - name: msg/fr/di.bar
+  - name: msg/gr/di.bar
+  - name: msg/it/di.bar
+  - name: msg/sp/di.bar
+  name: msg/jp/di.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: di
+    source:
+    - language: en
+      name: Super Brainrot 64/di.yml
+    type: list
+
+#eh.bar#
+- method: binarc
+  multi:
+  - name: msg/us/eh.bar
+  - name: msg/uk/eh.bar
+  - name: msg/fr/eh.bar
+  - name: msg/gr/eh.bar
+  - name: msg/it/eh.bar
+  - name: msg/sp/eh.bar
+  name: msg/jp/eh.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: eh
+    source:
+    - language: en
+      name: Super Brainrot 64/eh.yml
+    type: list
+
+#es.bar#
+- method: binarc
+  multi:
+  - name: msg/us/es.bar
+  - name: msg/uk/es.bar
+  - name: msg/fr/es.bar
+  - name: msg/gr/es.bar
+  - name: msg/it/es.bar
+  - name: msg/sp/es.bar
+  name: msg/jp/es.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: es
+    source:
+    - language: en
+      name: Super Brainrot 64/es.yml
+    type: list
+
+#gumi.bar#
+- method: binarc
+  multi:
+  - name: msg/us/gumi.bar
+  - name: msg/uk/gumi.bar
+  - name: msg/fr/gumi.bar
+  - name: msg/gr/gumi.bar
+  - name: msg/it/gumi.bar
+  - name: msg/sp/gumi.bar
+  name: msg/jp/gumi.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: gumi
+    source:
+    - language: en
+      name: Super Brainrot 64/gumi.yml
+    type: list
+
+#hb.bar#
+- method: binarc
+  multi:
+  - name: msg/us/hb.bar
+  - name: msg/uk/hb.bar
+  - name: msg/fr/hb.bar
+  - name: msg/gr/hb.bar
+  - name: msg/it/hb.bar
+  - name: msg/sp/hb.bar
+  name: msg/jp/hb.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: hb
+    source:
+    - language: en
+      name: Super Brainrot 64/hb.yml
+    type: list
+
+#he.bar#
+- method: binarc
+  multi:
+  - name: msg/us/he.bar
+  - name: msg/uk/he.bar
+  - name: msg/fr/he.bar
+  - name: msg/gr/he.bar
+  - name: msg/it/he.bar
+  - name: msg/sp/he.bar
+  name: msg/jp/he.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: he
+    source:
+    - language: en
+      name: Super Brainrot 64/he.yml
+    type: list
+
+#jm.bar#
+- method: binarc
+  multi:
+  - name: msg/us/jm.bar
+  - name: msg/uk/jm.bar
+  - name: msg/fr/jm.bar
+  - name: msg/gr/jm.bar
+  - name: msg/it/jm.bar
+  - name: msg/sp/jm.bar
+  name: msg/jp/jm.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: jm
+    source:
+    - language: en
+      name: Super Brainrot 64/jm.yml
+    type: list
+
+#lk.bar#
+- method: binarc
+  multi:
+  - name: msg/us/lk.bar
+  - name: msg/uk/lk.bar
+  - name: msg/fr/lk.bar
+  - name: msg/gr/lk.bar
+  - name: msg/it/lk.bar
+  - name: msg/sp/lk.bar
+  name: msg/jp/lk.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: lk
+    source:
+    - language: en
+      name: Super Brainrot 64/lk.yml
+    type: list
+
+#lm.bar#
+- method: binarc
+  multi:
+  - name: msg/us/lm.bar
+  - name: msg/uk/lm.bar
+  - name: msg/fr/lm.bar
+  - name: msg/gr/lm.bar
+  - name: msg/it/lm.bar
+  - name: msg/sp/lm.bar
+  name: msg/jp/lm.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: lm
+    source:
+    - language: en
+      name: Super Brainrot 64/lm.yml
+    type: list
+
+#mu.bar#
+- method: binarc
+  multi:
+  - name: msg/us/mu.bar
+  - name: msg/uk/mu.bar
+  - name: msg/fr/mu.bar
+  - name: msg/gr/mu.bar
+  - name: msg/it/mu.bar
+  - name: msg/sp/mu.bar
+  name: msg/jp/mu.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: mu
+    source:
+    - language: en
+      name: Super Brainrot 64/mu.yml
+    type: list
+
+#nm.bar#
+- method: binarc
+  multi:
+  - name: msg/us/nm.bar
+  - name: msg/uk/nm.bar
+  - name: msg/fr/nm.bar
+  - name: msg/gr/nm.bar
+  - name: msg/it/nm.bar
+  - name: msg/sp/nm.bar
+  name: msg/jp/nm.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: nm
+    source:
+    - language: en
+      name: Super Brainrot 64/nm.yml
+    type: list
+
+#po.bar#
+- method: binarc
+  multi:
+  - name: msg/us/po.bar
+  - name: msg/uk/po.bar
+  - name: msg/fr/po.bar
+  - name: msg/gr/po.bar
+  - name: msg/it/po.bar
+  - name: msg/sp/po.bar
+  name: msg/jp/po.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: po
+    source:
+    - language: en
+      name: Super Brainrot 64/po.yml
+    type: list
+
+#sys.bar#
+- method: binarc
+  multi:
+  - name: msg/us/sys.bar
+  - name: msg/uk/sys.bar
+  - name: msg/fr/sys.bar
+  - name: msg/gr/sys.bar
+  - name: msg/it/sys.bar
+  - name: msg/sp/sys.bar
+  name: msg/jp/sys.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: sys
+    source:
+    - language: en
+      name: Super Brainrot 64/sys.yml
+    type: list
+
+#title.bar#
+- method: binarc
+  multi:
+  - name: msg/us/title.bar
+  - name: msg/uk/title.bar
+  - name: msg/fr/title.bar
+  - name: msg/gr/title.bar
+  - name: msg/it/title.bar
+  - name: msg/sp/title.bar
+  name: msg/jp/title.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: titl
+    source:
+    - language: en
+      name: Super Brainrot 64/title.yml
+    type: list
+
+#tr.bar#
+- method: binarc
+  multi:
+  - name: msg/us/tr.bar
+  - name: msg/uk/tr.bar
+  - name: msg/fr/tr.bar
+  - name: msg/gr/tr.bar
+  - name: msg/it/tr.bar
+  - name: msg/sp/tr.bar
+  name: msg/jp/tr.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: tr
+    source:
+    - language: en
+      name: Super Brainrot 64/tr.yml
+    type: list
+
+#tt.bar#
+- method: binarc
+  multi:
+  - name: msg/us/tt.bar
+  - name: msg/uk/tt.bar
+  - name: msg/fr/tt.bar
+  - name: msg/gr/tt.bar
+  - name: msg/it/tt.bar
+  - name: msg/sp/tt.bar
+  name: msg/jp/tt.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: tt
+    source:
+    - language: en
+      name: Super Brainrot 64/tt.yml
+    type: list
+
+#wi.bar#
+- method: binarc
+  multi:
+  - name: msg/us/wi.bar
+  - name: msg/uk/wi.bar
+  - name: msg/fr/wi.bar
+  - name: msg/gr/wi.bar
+  - name: msg/it/wi.bar
+  - name: msg/sp/wi.bar
+  name: msg/jp/wi.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: wi
+    source:
+    - language: en
+      name: Super Brainrot 64/wi.yml
+    type: list
+
+#wm.bar#
+- method: binarc
+  multi:
+  - name: msg/us/wm.bar
+  - name: msg/uk/wm.bar
+  - name: msg/fr/wm.bar
+  - name: msg/gr/wm.bar
+  - name: msg/it/wm.bar
+  - name: msg/sp/wm.bar
+  name: msg/jp/wm.bar
+  package: kh2_first
+  source:
+  - method: kh2msg
+    name: wm
+    source:
+    - language: en
+      name: Super Brainrot 64/wm.yml
+    type: list

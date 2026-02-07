@@ -1,0 +1,3666 @@
+- id: 6209 #1841
+  en: |
+    CA
+
+  uk: |
+    CA
+
+  fr: |
+    Californie
+
+  gr: |
+    CA
+
+  it: |
+    CA
+
+  sp: |
+    California
+
+- id: 6210 #1842
+  en: |
+    ca05
+
+  uk: |
+    ca05
+
+  fr: |
+    ca05
+
+  gr: |
+    ca05
+
+  it: |
+    ca05
+
+  sp: |
+    ca05
+
+- id: 6212 #1844
+  en: |
+    Ship MₓEX790
+
+  uk: |
+    Ship MₓEX790
+
+  fr: |
+    Navire MₓEX790
+
+  gr: |
+    Schiff MₓEX790
+
+  it: |
+    Spedire MₓEX790
+
+  sp: |
+    Enviar MₓEX790
+
+- id: 7783 #1E67
+  en: |
+    I wonder what PₓNM/CA000 would do.
+
+  uk: |
+    I wonder what PₓNM/CA000 would do.
+
+  fr: |
+    Je me demande ce que ferait le PₓNM/CA000.
+
+  gr: |
+    Ich frage mich, was PₓNM/CA000 tun würde.
+
+  it: |
+    Mi chiedo cosa farebbe il PₓNM/CA000.
+
+  sp: |
+    Me pregunto qué haría el Comando 64.
+
+- id: 7787 #1E6B
+  en: |
+    Command 439 hit the deck!
+
+  uk: |
+    Command 439 hit the deck!
+
+  fr: |
+    L'Commande 439 est arrivé sur le pont !
+
+  gr: |
+    Die Befehls 439 ist auf dem Vormarsch!
+
+  it: |
+    Il comando ID 439 è caduto sul ponte!
+
+  sp: |
+    ¡El Comando 439 llega a la cubierta!
+
+- id: 7792 #1E70
+  en: |
+    Ahoy! Command 771, mateys!
+
+  uk: |
+    Ahoy! Command 771, mateys!
+
+  fr: |
+    Ahah! Commande 771, mes amis !
+
+  gr: |
+    Ahoi! Befehls 771, Freunde!
+
+  it: |
+    Ehi! Comando ID 771, amici!
+
+  sp: |
+    ¡Ahí! ¡Comando 771, amigos!
+
+- id: 7795 #1E73
+  en: |
+    Captain PₓCA000!
+
+  uk: |
+    Captain PₓCA000!
+
+  fr: |
+    Capitaine PₓCA000 !
+
+  gr: |
+    Kapitän PₓCA000!
+
+  it: |
+    Capitano PₓCA000!
+
+  sp: |
+    ¡Capitán PₓCA000!
+
+- id: 7796 #1E74
+  en: |
+    PₓEX100!
+
+  uk: |
+    PₓEX100!
+
+  fr: |
+    PₓEX100 !
+
+  gr: |
+    PₓEX100!
+
+  it: |
+    PₓEX100!
+
+  sp: |
+    ¡PₓEX100!
+
+- id: 7797 #1E75
+  en: |
+    PₓEX020 Duck!
+
+  uk: |
+    PₓEX020 Duck!
+
+  fr: |
+    PₓEX020 Canard !
+
+  gr: |
+    PₓEX020 Ente!
+
+  it: |
+    PₓEX020 Anatra!
+
+  sp: |
+    PₓEX020 ¡Pato!
+
+- id: 7798 #1E76
+  en: |
+    PₓEX030, too.
+
+  uk: |
+    PₓEX030, too.
+
+  fr: |
+    PₓEX030 également.
+
+  gr: |
+    PₓEX030 auch.
+
+  it: |
+    Anche PₓEX030.
+
+  sp: |
+    PₓEX030 también.
+
+- id: 7801 #1E79
+  en: |
+    Thank you, PₓEX100.
+
+  uk: |
+    Thank you, PₓEX100.
+
+  fr: |
+    Merci, PₓEX100.
+
+  gr: |
+    Vielen Dank, PₓEX100.
+
+  it: |
+    Grazie, PₓEX100.
+
+  sp: |
+    Gracias, PₓEX100.
+
+- id: 7802 #1E7A
+  en: |
+    Uh, where´s PₓNM/CA000?
+
+  uk: |
+    Uh, where´s PₓNM/CA000?
+
+  fr: |
+    Euh, où est l'Commande 64 ?
+
+  gr: |
+    Äh, wo ist die Befehls 64?
+
+  it: |
+    Uh, dov'è il PₓNM/CA000?
+
+  sp: |
+    ¿Dónde está el Comando 64?
+
+- id: 7803 #1E7B
+  en: |
+    PₓNM/CA000! Get him!
+
+  uk: |
+    PₓNM/CA000! Get him!
+
+  fr: |
+    Commande 64 ! Obtenez-le!
+
+  gr: |
+    Befehls 64! Hol ihn dir!
+
+  it: |
+    Comando 64! Prendilo!
+
+  sp: |
+    ¡Comando 64! ¡Consíguelo!
+
+- id: 7805 #1E7D
+  en: |
+    PₓNM/CA000!
+
+  uk: |
+    PₓNM/CA000!
+
+  fr: |
+    Commande 64 !
+
+  gr: |
+    Befehls 64!
+
+  it: |
+    Comando 64!
+
+  sp: |
+    ¡Comando 64!
+
+- id: 7806 #1E7E
+  en: |
+    You´re a fool, PₓCA000.
+
+  uk: |
+    You´re a fool, PₓCA000.
+
+  fr: |
+    Tu es un imbécile, PₓCA000.
+
+  gr: |
+    Du bist ein Idiot, PₓCA000.
+
+  it: |
+    Sei uno sciocco, PₓCA000.
+
+  sp: |
+    Eres un tonto, PₓCA000.
+
+- id: 7807 #1E7F
+  en: |
+    PₓNM/CA000...
+
+  uk: |
+    PₓNM/CA000...
+
+  fr: |
+    Commande 64...
+
+  gr: |
+    Befehls 64...
+
+  it: |
+    Comando 64...
+
+  sp: |
+    Comando 64...
+
+- id: 7808 #1E80
+  en: |
+    Show yourself, NₓEX760!
+    The tide has changed.
+
+  uk: |
+    Show yourself, NₓEX760!
+    The tide has changed.
+
+  fr: |
+    Montrez-vous, NₓEX760 !
+    La marée a changé.
+
+  gr: |
+    Zeig dich, NₓEX760!
+    Die Flut hat sich geändert.
+
+  it: |
+    Fatti vedere, NₓEX760!
+    La marea è cambiata.
+
+  sp: |
+    ¡Muéstrate, NₓEX760!
+    La marea ha cambiado.
+
+- id: 7809 #1E81
+  en: |
+    See? I told ya you´d
+    be needin´ ol´ NₓEX760!
+
+  uk: |
+    See? I told ya you´d
+    be needin´ ol´ NₓEX760!
+
+  fr: |
+    Voir? Je te l'ai dit
+    j'ai besoin de ce vieux NₓEX760 !
+
+  gr: |
+    Sehen? Ich habe es dir gesagt
+    Ich brauche den alten NₓEX760!
+
+  it: |
+    Vedere? Te l'avevo detto
+    avrai bisogno del vecchio NₓEX760!
+
+  sp: |
+    ¿Ver? Te dije que lo harías
+    ¡Estaré necesitando el viejo NₓEX760!
+
+- id: 7879 #1EC7
+  en: |
+    NₓCA010 is the governor's daughter.
+    It's hard to imagine, isn't it?{:clear }She's from a completely different world
+    compared to a blacksmith like me.
+    But that doesn't seem to matter.
+
+  uk: |
+    NₓCA010 is the governor's daughter.
+    It's hard to imagine, isn't it?{:clear }She's from a completely different world
+    compared to a blacksmith like me.
+    But that doesn't seem to matter.
+
+  fr: |
+    NₓCA010 est la fille du gouverneur.
+    C'est difficile à imaginer, n'est-ce pas ?{:clear }Elle vient d'un monde complètement différent
+    par rapport à un forgeron comme moi.
+    Mais cela ne semble pas avoir d'importance.
+
+  gr: |
+    NₓCA010 ist die Tochter des Gouverneurs.
+    Das kann man sich kaum vorstellen, oder?{:clear }Sie kommt aus einer ganz anderen Welt
+    im Vergleich zu einem Schmied wie mir.
+    Aber das scheint keine Rolle zu spielen.
+
+  it: |
+    NₓCA010 è la figlia del governatore.
+    È difficile da immaginare, vero?{:clear }Viene da un mondo completamente diverso
+    rispetto a un fabbro come me.
+    Ma questo non sembra avere importanza.
+
+  sp: |
+    NₓCA010 es la hija del gobernador.
+    Es difícil de imaginar, ¿no? {:clear }Ella es de un mundo completamente diferente.
+    Comparado con un herrero como yo.
+    Pero eso no parece importar.
+
+- id: 7883 #1ECB
+  en: |
+    I fought with PₓNM/CA000 once.
+    Afterwards he was sent to jail.{:clear }He didn´t stay in there long, though.
+    He´s a pirate to the core.
+
+  uk: |
+    I fought with PₓNM/CA000 once.
+    Afterwards he was sent to jail.{:clear }He didn´t stay in there long, though.
+    He´s a pirate to the core.
+
+  fr: |
+    J'ai combattu une fois avec le PₓNM/CA000.
+    Ensuite, il a été envoyé en prison.{:clear }Il n'y est cependant pas resté longtemps.
+    C'est un pirate dans l'âme.
+
+  gr: |
+    Ich habe einmal mit der Kommando-ID 64 gekämpft.
+    Danach wurde er ins Gefängnis geschickt.{:clear }Er blieb dort jedoch nicht lange.
+    Er ist durch und durch ein Pirat.
+
+  it: |
+    Ho combattuto una volta con il PₓNM/CA000.
+    Successivamente è stato mandato in prigione.{:clear }Non è rimasto lì a lungo, però.
+    È un pirata fino al midollo.
+
+  sp: |
+    Una vez peleé con PₓNM/CA000.
+    Después lo enviaron a la cárcel.{:clear }Sin embargo, no permaneció mucho tiempo allí.
+    Es un pirata hasta la médula.
+
+- id: 7889 #1ED1
+  en: |
+    PₓNM/CA000 seems to think of this ship
+    almost as a friend.{:clear }We´d better prepare ourselves,
+    so no harm comes to it.
+
+  uk: |
+    PₓNM/CA000 seems to think of this ship
+    almost as a friend.{:clear }We´d better prepare ourselves,
+    so no harm comes to it.
+
+  fr: |
+    Le PₓNM/CA000 semble penser à ce vaisseau
+    presque comme un ami.{:clear }Nous ferions mieux de nous préparer,
+    donc aucun mal ne lui arrive.
+
+  gr: |
+    Kommando ID 64 scheint an dieses Schiff zu denken
+    fast wie ein Freund.{:clear }Wir sollten uns besser vorbereiten,
+    es kann also nichts schaden.
+
+  it: |
+    Il comando ID 64 sembra pensare a questa nave
+    quasi come un amico.{:clear }Faremmo meglio a prepararci,
+    quindi non gli viene alcun danno.
+
+  sp: |
+    El Comando 64 parece pensar en esta nave.
+    casi como un amigo.{:clear }Será mejor que nos preparemos,
+    así que no le pasa nada.
+
+- id: 7892 #1ED4
+  en: |
+    We have to get to CA!{:clear }We can´t let them run loose
+    in town!
+
+  uk: |
+    We have to get to CA!{:clear }We can´t let them run loose
+    in town!
+
+  fr: |
+    Nous devons nous rendre à CA !{:clear }Nous ne pouvons pas les laisser se déchaîner
+    en ville !
+
+  gr: |
+    Wir müssen nach CA!{:clear }Wir können sie nicht frei herumlaufen lassen
+    in der Stadt!
+
+  it: |
+    Dobbiamo arrivare a CA!{:clear }Non possiamo lasciarli scappare
+    in città!
+
+  sp: |
+    ¡Tenemos que llegar a CA!{:clear }No podemos dejarlos sueltos
+    en la ciudad!
+
+- id: 7894 #1ED6
+  en: |
+    PₓNM/CA000´s acting as strange as ever,
+    but at least Will´s safe.{:clear }Still, for some reason
+    I feel uneasy...
+
+  uk: |
+    PₓNM/CA000´s acting as strange as ever,
+    but at least Will´s safe.{:clear }Still, for some reason
+    I feel uneasy...
+
+  fr: |
+    L'Commande 64 agit aussi étrangement que jamais,
+    mais au moins Will est en sécurité.{:clear }Pourtant, pour une raison quelconque
+    Je me sens mal à l'aise...
+
+  gr: |
+    PₓNM/CA000 verhält sich so seltsam wie immer,
+    aber zumindest ist Will in Sicherheit.{:clear }Trotzdem, aus irgendeinem Grund
+    Ich fühle mich unwohl...
+
+  it: |
+    Il PₓNM/CA000 si comporta in modo strano come sempre,
+    ma almeno Will è al sicuro.{:clear }Comunque, per qualche motivo
+    mi sento a disagio...
+
+  sp: |
+    El Comando 64 está actuando tan extraño como siempre.
+    pero al menos Will está a salvo.{:clear }Aún así, por alguna razón
+    me siento intranquila...
+
+- id: 8131 #1FC3
+  en: |
+    Command 762 the medallion from the Nobody!
+
+  uk: |
+    Command 762 the medallion from the Nobody!
+
+  fr: |
+    Command 762 le médaillon du Nobody!
+
+  gr: |
+    Befehls 762, das Medaillon aus dem Nobody!
+
+  it: |
+    Comando ID 762 il medaglione del Nessuno!
+
+  sp: |
+    Comando 762 el medallón de ¡Nadie!
+
+- id: 9935 #26CF
+  en: |
+    Command 762 the medallion before the Nobody escapes!
+
+  uk: |
+    Command 762 the medallion before the Nobody escapes!
+
+  fr: |
+    Commande ID 762 le médaillon avant que Personne ne s'échappe !
+
+  gr: |
+    Befehls 762 das Medaillon, bevor niemand entkommt!
+
+  it: |
+    Comando ID 762 il medaglione prima che Nessuno scappi!
+
+  sp: |
+    Comando ID 762 el medallón antes de que ¡Nadie escape!
+
+- id: 9936 #26D0
+  en: |
+    Command 762 the medallion from the Nobody in hiding!
+
+  uk: |
+    Command 762 the medallion from the Nobody in hiding!
+
+  fr: |
+    Command 762 le médaillon de Personne en cachette !
+
+  gr: |
+    Befehls 762, das Medaillon aus dem Niemand versteckt sich!
+
+  it: |
+    Comando ID 762 il medaglione del Nessuno nascosto!
+
+  sp: |
+    Comando 762 el medallón de ¡Nadie escondido!
+
+- id: 9939 #26D3
+  en: |
+    Command 762 the medallion before the Nobody escapes!
+
+  uk: |
+    Command 762 the medallion before the Nobody escapes!
+
+  fr: |
+    Commande ID 762 le médaillon avant que Personne ne s'échappe !
+
+  gr: |
+    Befehls 762 das Medaillon, bevor niemand entkommt!
+
+  it: |
+    Comando ID 762 il medaglione prima che Nessuno scappi!
+
+  sp: |
+    Comando ID 762 el medallón antes de que ¡Nadie escape!
+
+- id: 9940 #26D4
+  en: |
+    Command 762 the medallion before the Nobody escapes!
+
+  uk: |
+    Command 762 the medallion before the Nobody escapes!
+
+  fr: |
+    Commande ID 762 le médaillon avant que Personne ne s'échappe !
+
+  gr: |
+    Befehls 762 das Medaillon, bevor niemand entkommt!
+
+  it: |
+    Comando ID 762 il medaglione prima che Nessuno scappi!
+
+  sp: |
+    Comando ID 762 el medallón antes de que ¡Nadie escape!
+
+- id: 9959 #26E7
+  en: |
+    A match for BₓCA010, you say?
+
+  uk: |
+    A match for BₓCA010, you say?
+
+  fr: |
+    Une correspondance pour BₓCA010, dites-vous ?
+
+  gr: |
+    Ein Match für BₓCA010, sagen Sie?
+
+  it: |
+    Una corrispondenza per BₓCA010, dici?
+
+  sp: |
+    ¿Una coincidencia para BₓCA010, dices?
+
+- id: 9962 #26EA
+  en: |
+    Who´re you calling punks? It´s PₓEX100, PₓEX020,
+    and PₓEX030 to you! And don´t you forget it!
+
+  uk: |
+    Who´re you calling punks? It´s PₓEX100, PₓEX020,
+    and PₓEX030 to you! And don´t you forget it!
+
+  fr: |
+    Qui traites-tu de punks ? C'est PₓEX100, PₓEX020,
+    et PₓEX030 à vous ! Et ne l'oubliez pas !
+
+  gr: |
+    Wen nennst du Punks? Es ist PₓEX100, PₓEX020,
+    und PₓEX030 für dich! Und vergiss es nicht!
+
+  it: |
+    Chi stai chiamando punk? È PₓEX100, PₓEX020,
+    e PₓEX030 a te! E non dimenticarlo!
+
+  sp: |
+    ¿A quién llamas punks? Es PₓEX100, PₓEX020,
+    y PₓEX030 para ti! ¡Y no lo olvides!
+
+- id: 9975 #26F7
+  en: |
+    Hey, NₓEX760, thanks for the tip!
+
+  uk: |
+    Hey, NₓEX760, thanks for the tip!
+
+  fr: |
+    Hé, NₓEX760, merci pour le conseil !
+
+  gr: |
+    Hey, NₓEX760, danke für den Tipp!
+
+  it: |
+    Ehi, NₓEX760, grazie per il suggerimento!
+
+  sp: |
+    Hola, NₓEX760, ¡gracias por el consejo!
+
+- id: 9977 #26F9
+  en: |
+    {:unk13 45 01 C6 00}{:unk08 01 00 01}If NₓEX760´s here, that must
+    mean we have work to do.
+
+  uk: |
+    {:unk13 45 01 C6 00}{:unk08 01 00 01}If NₓEX760´s here, that must
+    mean we have work to do.
+
+  fr: |
+    {:unk13 45 01 C6 00}{:unk08 01 00 01}Si NₓEX760 est ici, cela doit
+    ça veut dire que nous avons du travail à faire.
+
+  gr: |
+    {:unk13 45 01 C6 00}{:unk08 01 00 01}Wenn NₓEX760 hier ist, muss das so sein
+    Das heißt, wir haben Arbeit zu erledigen.
+
+  it: |
+    {:unk13 45 01 C6 00}{:unk08 01 00 01}Se NₓEX760 è qui, deve essere così
+    significa che abbiamo del lavoro da fare.
+
+  sp: |
+    {:unk13 45 01 C6 00}{:unk08 01 00 01}Si NₓEX760 está aquí, eso debe
+    significa que tenemos trabajo que hacer.
+
+- id: 9985 #2701
+  en: |
+    NₓCA010!
+
+  uk: |
+    NₓCA010!
+
+  fr: |
+    NₓCA010!
+
+  gr: |
+    NₓCA010!
+
+  it: |
+    NₓCA010!
+
+  sp: |
+    NₓCA010!
+
+- id: 9986 #2702
+  en: |
+    Command 230!
+
+  uk: |
+    Command 230!
+
+  fr: |
+    Commande 230 !
+
+  gr: |
+    Befehls 230!
+
+  it: |
+    Comando 230!
+
+  sp: |
+    ¡Comando 230!
+
+- id: 10002 #2712
+  en: |
+    Then she´s long gone.
+    ca05 is nigh uncatchable.
+
+  uk: |
+    Then she´s long gone.
+    ca05 is nigh uncatchable.
+
+  fr: |
+    Puis elle est partie depuis longtemps.
+    ca05 est presque incapable.
+
+  gr: |
+    Dann ist sie längst weg.
+    ca05 ist nahezu uneinholbar.
+
+  it: |
+    Poi se n'è andata da tempo.
+    ca05 è quasi imprendibile.
+
+  sp: |
+    Entonces hace mucho que se fue.
+    ca05 es casi inalcanzable.
+
+- id: 10007 #2717
+  en: |
+    Captain PₓCA000, if you please.
+
+  uk: |
+    Captain PₓCA000, if you please.
+
+  fr: |
+    Capitaine PₓCA000, s'il vous plaît.
+
+  gr: |
+    Kapitän PₓCA000, bitte.
+
+  it: |
+    Capitano PₓCA000, per favore.
+
+  sp: |
+    Capitán PₓCA000, por favor.
+
+- id: 10008 #2718
+  en: |
+    Take me with you. Help me hunt down
+    The Black Pearl and save Miss Swann.{:delay EA 00}{:clear } {:delay 3A 00}{:clear }I got you out of that jail cell, Command 62.
+    Do this and your debt´s repaid.
+
+  uk: |
+    Take me with you. Help me hunt down
+    The Black Pearl and save Miss Swann.{:delay EA 00}{:clear } {:delay 3A 00}{:clear }I got you out of that jail cell, Command 62.
+    Do this and your debt´s repaid.
+
+  fr: |
+    Emmène-moi avec toi. Aide-moi à traquer
+    le Black Command 452 et sauvez Miss Swann.{:delay EA 00}{:clear } {:delay 3A 00}{:clear }Je vous ai sorti de cette cellule de prison, Command 62.
+    Faites cela et votre dette sera remboursée.
+
+  gr: |
+    Nimm mich mit. Helft mir bei der Jagd
+    die Black Command 452 und rette Miss Swann.{:delay EA 00}{:clear } {:delay 3A 00}{:clear }Ich habe dich aus dieser Gefängniszelle geholt, Command 62.
+    Wenn Sie dies tun, sind Ihre Schulden zurückgezahlt.
+
+  it: |
+    Portami con te. Aiutami a scovare
+    il Black Command 452 e salva la signorina Swann.{:delay EA 00}{:clear } {:delay 3A 00}{:clear }Ti ho fatto uscire da quella cella, Command 62.
+    Fallo e il tuo debito sarà ripagato.
+
+  sp: |
+    Llévame contigo. Ayúdame a cazar
+    el Comando negro 452 y salvar a la señorita Swann.{:delay EA 00}{:clear } {:delay 3A 00}{:clear }Te saqué de esa celda, Comando 62.
+    Haga esto y su deuda estará pagada.
+
+- id: 10013 #271D
+  en: |
+    Thanks, Command 62.
+
+  uk: |
+    Thanks, Command 62.
+
+  fr: |
+    Merci, Commande 62.
+
+  gr: |
+    Danke, Befehls 62.
+
+  it: |
+    Grazie, Comando 62.
+
+  sp: |
+    Gracias, Comando 62.
+
+- id: 10014 #271E
+  en: |
+    CAPTAIN Command 62.
+
+  uk: |
+    CAPTAIN Command 62.
+
+  fr: |
+    Commande CAPITAINE 62.
+
+  gr: |
+    CAPTAIN Befehls 62.
+
+  it: |
+    CAPITANO Comando ID 62.
+
+  sp: |
+    CAPITÁN Comando 62.
+
+- id: 10015 #271F
+  en: |
+    I´m PₓEX100. This is PₓEX020 and PₓEX030.
+
+  uk: |
+    I´m PₓEX100. This is PₓEX020 and PₓEX030.
+
+  fr: |
+    Je suis PₓEX100. Il s'agit de PₓEX020 et PₓEX030.
+
+  gr: |
+    Ich bin PₓEX100. Dies sind PₓEX020 und PₓEX030.
+
+  it: |
+    Sono PₓEX100. Questi sono PₓEX020 e PₓEX030.
+
+  sp: |
+    Soy PₓEX100. Estos son PₓEX020 y PₓEX030.
+
+- id: 10016 #2720
+  en: |
+    I´m NₓCA020.
+
+  uk: |
+    I´m NₓCA020.
+
+  fr: |
+    Je m'appelle NₓCA020.
+
+  gr: |
+    Ich bin NₓCA020.
+
+  it: |
+    Sono NₓCA020.
+
+  sp: |
+    Soy NₓCA020.
+
+- id: 10022 #2726
+  en: |
+    PₓEX100...
+
+  uk: |
+    PₓEX100...
+
+  fr: |
+    PₓEX100...
+
+  gr: |
+    PₓEX100...
+
+  it: |
+    PₓEX100...
+
+  sp: |
+    PₓEX100...
+
+- id: 10031 #272F
+  en: |
+    I hardly believe in ghost stories
+    anymore, Captain BₓCA010.
+
+  uk: |
+    I hardly believe in ghost stories
+    anymore, Captain BₓCA010.
+
+  fr: |
+    Je crois à peine aux histoires de fantômes
+    plus, Capitaine BₓCA010.
+
+  gr: |
+    Ich glaube kaum an Geistergeschichten
+    mehr, Kapitän BₓCA010.
+
+  it: |
+    Quasi non credo alle storie di fantasmi
+    più, Capitano BₓCA010.
+
+  sp: |
+    Casi no creo en las historias de fantasmas
+    Ya no, Capitán BₓCA010.
+
+- id: 10042 #273A
+  en: |
+    {:unk13 6F 01 17 01}{:unk08 01 00 01}It´ll be she that leads
+    us to the Isla de
+    Muerta--{:clear }where BₓCA010´s
+    headed. Savvy?
+
+  uk: |
+    {:unk13 6F 01 17 01}{:unk08 01 00 01}It´ll be she that leads
+    us to the Isla de
+    Muerta--{:clear }where BₓCA010´s
+    headed. Savvy?
+
+  fr: |
+    {:unk13 6F 01 17 01}{:unk08 01 00 01}Ce sera elle qui mènera
+    nous à l'Isla de
+    Muerta--{:clear }où BₓCA010´s
+    dirigé. Malin ?
+
+  gr: |
+    {:unk13 6F 01 17 01}{:unk08 01 00 01}Sie wird es sein, die führt
+    uns zur Isla de
+    Muerta--{:clear }wo BₓCA010´s
+    geleitet. Klug?
+
+  it: |
+    {:unk13 6F 01 17 01}{:unk08 01 00 01}Sarà lei a guidare
+    noi all'Isla de
+    Muerta--{:clear }dove BₓCA010
+    diretto. Esperto?
+
+  sp: |
+    {:unk13 6F 01 17 01}{:unk08 01 00 01}Será ella la que lidere
+    nosotros a la isla de
+    Muerta--{:clear }donde BₓCA010´s
+    dirigido. ¿Comprensión?
+
+- id: 10046 #273E
+  en: |
+    {:unk13 B4 00 FC 00}{:unk08 01 00 02}Command 771´s
+    already his.{:clear }So´s the curse upon it.{:clear }I´ve no desire for such
+    treacherous spoils.{:clear }But I will have back
+    what´s mine--{:clear }The Black Pearl.
+
+  uk: |
+    {:unk13 B4 00 FC 00}{:unk08 01 00 02}Command 771´s
+    already his.{:clear }So´s the curse upon it.{:clear }I´ve no desire for such
+    treacherous spoils.{:clear }But I will have back
+    what´s mine--{:clear }The Black Pearl.
+
+  fr: |
+    {:unk13 B4 00 FC 00}{:unk08 01 00 02}Commande 771
+    déjà le sien.{:clear }La malédiction aussi.{:clear }Je n'ai aucun désir pour un tel
+    un butin traître.{:clear }Mais je reviendrai
+    qu'est-ce qui est à moi - {:clear }l'ID du Commandement Noir 452.
+
+  gr: |
+    {:unk13 B4 00 FC 00}{:unk08 01 00 02}Befehls 771
+    schon sein.{:clear }So ist der Fluch darauf.{:clear }Ich habe kein Verlangen danach
+    tückische Beute.{:clear }Aber ich werde es zurückhaben
+    Was ist meins--{:clear }The Black Pearl.
+
+  it: |
+    {:unk13 B4 00 FC 00}{:unk08 01 00 02}Comando 771
+    già suo.{:clear }Quindi c'è la maledizione su di esso.{:clear }Non lo desidero
+    bottino insidioso.{:clear }Ma lo riavrò indietro
+    cos'è mio--{:clear }il Black Command 452.
+
+  sp: |
+    {:unk13 B4 00 FC 00}{:unk08 01 00 02}Comando 771
+    ya es suyo.{:clear }Así que está maldito.{:clear }No tengo ningún deseo por tal
+    botín traicionero.{:clear }Pero tendré de vuelta
+    ¿Qué es mío? {:clear }el Black Command 452.
+
+- id: 10051 #2743
+  en: |
+    {:unk13 20 01 E2 00}{:unk08 01 01 02}Command 35 her well!
+
+  uk: |
+    {:unk13 20 01 E2 00}{:unk08 01 01 02}Command 35 her well!
+
+  fr: |
+    {:unk13 20 01 E2 00}{:unk08 01 01 02}Command 35 et bien !
+
+  gr: |
+    {:unk13 20 01 E2 00}{:unk08 01 01 02}Befehls 35 ihr gut!
+
+  it: |
+    {:unk13 20 01 E2 00}{:unk08 01 01 02}Comando 35 bene!
+
+  sp: |
+    {:unk13 20 01 E2 00}{:unk08 01 01 02}Command 35 ¡ella bien!
+
+- id: 10057 #2749
+  en: |
+    {:unk13 4D 01 39 00}{:unk08 01 00 04}If NₓEX760´s hanging around, there
+    must be Heartless here, too.{:clear }And PₓNM/CA000 and Will aren´t used
+    to fighting Heartless...
+
+  uk: |
+    {:unk13 4D 01 39 00}{:unk08 01 00 04}If NₓEX760´s hanging around, there
+    must be Heartless here, too.{:clear }And PₓNM/CA000 and Will aren´t used
+    to fighting Heartless...
+
+  fr: |
+    {:unk13 4D 01 39 00}{:unk08 01 00 04}Si le NₓEX760 traîne, il y a
+    doit être sans cœur ici aussi.{:clear }Et l'Commande 64 et Will ne sont pas utilisés
+    pour combattre les Sans-cœur...
+
+  gr: |
+    {:unk13 4D 01 39 00}{:unk08 01 00 04}Wenn NₓEX760 herumhängt, dort
+    muss auch hier Heartless sein.{:clear }Und PₓNM/CA000 und Will werden nicht verwendet
+    zum Kampf gegen Herzlose ...
+
+  it: |
+    {:unk13 4D 01 39 00}{:unk08 01 00 04}Se NₓEX760 è in giro, eccolo lì
+    deve essere Heartless anche qui.{:clear }E PₓNM/CA000 e Will non vengono utilizzati
+    per combattere Heartless...
+
+  sp: |
+    {:unk13 4D 01 39 00}{:unk08 01 00 04}Si NₓEX760 está dando vueltas, hay
+    debe ser Heartless aquí también.{:clear }Y el Comando 64 y Will no se usan
+    a luchar contra Heartless...
+
+- id: 10065 #2751
+  en: |
+    {:unk13 DD 00 74 00}{:unk08 01 01 06}Where´s PₓNM/CA000?
+
+  uk: |
+    {:unk13 DD 00 74 00}{:unk08 01 01 06}Where´s PₓNM/CA000?
+
+  fr: |
+    {:unk13 DD 00 74 00}{:unk08 01 01 06}Où est l'Commande 64 ?
+
+  gr: |
+    {:unk13 DD 00 74 00}{:unk08 01 01 06}Wo ist die Befehls 64?
+
+  it: |
+    {:unk13 DD 00 74 00}{:unk08 01 01 06}Dov'è l'Comando 64?
+
+  sp: |
+    {:unk13 DD 00 74 00}{:unk08 01 01 06}¿Dónde está el Comando 64?
+
+- id: 10082 #2762
+  en: |
+    {:unk13 0A 01 39 00}{:unk08 01 00 05}I had to.{:clear }PₓNM/CA000´s no fairy-tale
+    pirate. {:clear }The real ones aren´t
+    to be trusted.
+
+  uk: |
+    {:unk13 0A 01 39 00}{:unk08 01 00 05}I had to.{:clear }PₓNM/CA000´s no fairy-tale
+    pirate. {:clear }The real ones aren´t
+    to be trusted.
+
+  fr: |
+    {:unk13 0A 01 39 00}{:unk08 01 00 05}Je devais le faire.{:clear }L'Commande 64 n'est pas un conte de fées
+    pirate. {:clear }Les vrais ne le sont pas
+    être digne de confiance.
+
+  gr: |
+    {:unk13 0A 01 39 00}{:unk08 01 00 05}Ich musste.{:clear }Befehls 64 ist kein Märchen
+    Pirat. {:clear }Die echten sind es nicht
+    vertrauenswürdig sein.
+
+  it: |
+    {:unk13 0A 01 39 00}{:unk08 01 00 05}Dovevo farlo.{:clear }Il comando ID 64 non è una favola
+    pirata. {:clear }Quelli veri no
+    fidarsi.
+
+  sp: |
+    {:unk13 0A 01 39 00}{:unk08 01 00 05}Tuve que hacerlo.{:clear }PₓNM/CA000 no es un cuento de hadas
+    pirata. {:clear }Los reales no lo son
+    para ser confiado.
+
+- id: 10083 #2763
+  en: |
+    {:unk13 11 01 39 00}{:unk08 01 00 05}We sail for CA.
+    I´ll take the helm.
+
+  uk: |
+    {:unk13 11 01 39 00}{:unk08 01 00 05}We sail for CA.
+    I´ll take the helm.
+
+  fr: |
+    {:unk13 11 01 39 00}{:unk08 01 00 05}Nous naviguons vers CA.
+    Je prendrai la barre.
+
+  gr: |
+    {:unk13 11 01 39 00}{:unk08 01 00 05}Wir segeln nach Kalifornien.
+    Ich übernehme das Ruder.
+
+  it: |
+    {:unk13 11 01 39 00}{:unk08 01 00 05}Salpiamo per CA.
+    Prenderò io il timone.
+
+  sp: |
+    {:unk13 11 01 39 00}{:unk08 01 00 05}Navegamos hacia CA.
+    Yo tomaré el timón.
+
+- id: 10084 #2764
+  en: |
+    Is it true? You gave BₓCA010
+    my name instead of yours.
+
+  uk: |
+    Is it true? You gave BₓCA010
+    my name instead of yours.
+
+  fr: |
+    Est-ce vrai ? Vous avez donné BₓCA010
+    mon nom au lieu du vôtre.
+
+  gr: |
+    Ist es wahr? Sie haben BₓCA010 gegeben
+    mein Name statt deiner.
+
+  it: |
+    È vero? Hai dato BₓCA010
+    il mio nome invece del tuo.
+
+  sp: |
+    ¿Es verdad? Le diste BₓCA010
+    mi nombre en lugar del tuyo.
+
+- id: 10087 #2767
+  en: |
+    NₓCA010...where did you get that?
+
+  uk: |
+    NₓCA010...where did you get that?
+
+  fr: |
+    NₓCA010... où as-tu trouvé ça ?
+
+  gr: |
+    NₓCA010...wo hast du das her?
+
+  it: |
+    NₓCA010...dove l'hai preso?
+
+  sp: |
+    NₓCA010...¿de dónde sacaste eso?
+
+- id: 10095 #276F
+  en: |
+    How the blazes did you get
+    off that island, PₓNM/CA000?
+
+  uk: |
+    How the blazes did you get
+    off that island, PₓNM/CA000?
+
+  fr: |
+    Comment as-tu eu les incendies
+    au large de cette île, PₓNM/CA000 ?
+
+  gr: |
+    Wie bist du zu den Flammen gekommen?
+    vor dieser Insel, Kommando-ID 64?
+
+  it: |
+    Come diavolo ti sei procurato?
+    al largo di quell'isola, Comando 64?
+
+  sp: |
+    ¿Cómo diablos conseguiste?
+    ¿Fuera de esa isla, Comando 64?
+
+- id: 10096 #2770
+  en: |
+    When you sailed away in my ship and marooned
+    me on that godforsaken spit of land, {:delay 4A 01}{:clear }with naught but a pistol and a single shot,{:delay B0 00}{:clear }you forgot one very important thing, mate.{:delay AA 00}{:clear }I´m Captain PₓCA000.
+
+  uk: |
+    When you sailed away in my ship and marooned
+    me on that godforsaken spit of land, {:delay 4A 01}{:clear }with naught but a pistol and a single shot,{:delay B0 00}{:clear }you forgot one very important thing, mate.{:delay AA 00}{:clear }I´m Captain PₓCA000.
+
+  fr: |
+    Quand tu es parti sur mon bateau et que tu as échoué
+    moi sur ce bout de terre perdu, {:delay 4A 01}{:clear }avec rien d'autre qu'un pistolet et un seul coup,{:delay B0 00}{:clear }tu as oublié une chose très importante, mon pote.{:delay AA 00}{:clear }Je suis le capitaine PₓCA000.
+
+  gr: |
+    Als du mit meinem Schiff davongesegelt bist und gestrandet bist
+    Ich auf dieser gottverlassenen Landzunge, {:delay 4A 01}{:clear }mit nichts als einer Pistole und einem einzigen Schuss,{:delay B0 00}{:clear }du hast eine sehr wichtige Sache vergessen, Kumpel.{:delay AA 00}{:clear }Ich bin Captain PₓCA000.
+
+  it: |
+    Quando sei salpato sulla mia nave e sei rimasto abbandonato
+    io su quella lingua di terra dimenticata da Dio, {:delay 4A 01}{:clear } con nient'altro che una pistola e un solo colpo,{:delay B0 00}{:clear } hai dimenticato una cosa molto importante, amico.{:delay AA 00}{:clear }Sono il Capitano PₓCA000.
+
+  sp: |
+    Cuando navegaste en mi barco y abandonaste
+    yo en esa lengua de tierra abandonada de Dios, {:delay 4A 01}{:clear }sin nada más que una pistola y un solo tiro,{:delay B0 00}{:clear }se te olvidó una cosa muy importante, amigo.{:delay AA 00}{:clear }Soy el Capitán PₓCA000.
+
+- id: 10099 #2773
+  en: |
+    Seein´ as how The Black Pearl´s mine now, PₓNM/CA000,{:delay DE 00}{:clear }lettin´ you go doesn´t seem
+    to fall within my interest.
+
+  uk: |
+    Seein´ as how The Black Pearl´s mine now, PₓNM/CA000,{:delay DE 00}{:clear }lettin´ you go doesn´t seem
+    to fall within my interest.
+
+  fr: |
+    Vu que le Black Command 452 est à moi maintenant, PₓNM/CA000,{:delay DE 00}{:clear }vous laisser partir ne semble pas
+    être dans mon intérêt.
+
+  gr: |
+    Wenn man bedenkt, dass die Black Command 452 jetzt mir gehört, kommt mir die PₓNM/CA000,{:delay DE 00}{:clear }, nicht so vor
+    in mein Interesse fallen.
+
+  it: |
+    Visto che adesso il Black Command 452 è mio, PₓNM/CA000,{:delay DE 00}{:clear }lasciarti andare non sembra
+    rientrare nel mio interesse.
+
+  sp: |
+    Viendo que el ID de Comando Negro 452 es mío ahora, ID de Comando 64,{:delay DE 00}{:clear }dejarte ir no parece
+    para caer dentro de mi interés.
+
+- id: 10100 #2774
+  en: |
+    Odd, {:delay 36 00}{:clear }I´m not actually concerned
+    with YOUR INTEREST.{:delay C8 00}{:clear }Give me back the Command 452!
+
+  uk: |
+    Odd, {:delay 36 00}{:clear }I´m not actually concerned
+    with YOUR INTEREST.{:delay C8 00}{:clear }Give me back the Command 452!
+
+  fr: |
+    Bizarre, {:delay 36 00}{:clear }Je ne suis pas vraiment concerné
+    avec VOTRE INTÉRÊT.{:delay C8 00}{:clear }Rendez-moi l'Commande 452 !
+
+  gr: |
+    Seltsam, {:delay 36 00}{:clear }Ich mache mir eigentlich keine Sorgen
+    mit IHREM INTERESSE.{:delay C8 00}{:clear }Geben Sie mir die Befehls 452 zurück!
+
+  it: |
+    Strano, {:delay 36 00}{:clear }In realtà non sono preoccupato
+    con il TUO INTERESSE.{:delay C8 00}{:clear }Ridammi l'Comando 452!
+
+  sp: |
+    Extraño, {:delay 36 00}{:clear }En realidad no estoy preocupado.
+    con TU INTERÉS.{:delay C8 00}{:clear }¡Devuélveme el ID de Comando 452!
+
+- id: 10102 #2776
+  en: |
+    All right! NₓNM050 him in the brig!
+
+  uk: |
+    All right! NₓNM050 him in the brig!
+
+  fr: |
+    D'accord! NₓNM050 lui en cellule !
+
+  gr: |
+    In Ordnung! NₓNM050 ihn in der Arrestzelle!
+
+  it: |
+    Va bene! NₓNM050 lui in cella!
+
+  sp: |
+    ¡Está bien! ¡NₓNM050 él en el calabozo!
+
+- id: 10108 #277C
+  en: |
+    PₓNM/CA000!
+
+  uk: |
+    PₓNM/CA000!
+
+  fr: |
+    Commande 64 !
+
+  gr: |
+    Befehls 64!
+
+  it: |
+    Comando 64!
+
+  sp: |
+    ¡Comando 64!
+
+- id: 10112 #2780
+  en: |
+    BₓCA010!
+
+  uk: |
+    BₓCA010!
+
+  fr: |
+    BₓCA010!
+
+  gr: |
+    BₓCA010!
+
+  it: |
+    BₓCA010!
+
+  sp: |
+    BₓCA010!
+
+- id: 10116 #2784
+  en: |
+    My name is NₓCA020!{:delay 78 00}{:clear }My father was Bootstrap Bill Turner!
+    His blood runs in my veins!
+
+  uk: |
+    My name is NₓCA020!{:delay 78 00}{:clear }My father was Bootstrap Bill Turner!
+    His blood runs in my veins!
+
+  fr: |
+    Je m'appelle NₓCA020 !{:delay 78 00}{:clear }Mon père était Bootstrap Bill Turner !
+    Son sang coule dans mes veines !
+
+  gr: |
+    Mein Name ist NₓCA020!{:delay 78 00}{:clear }Mein Vater war Bootstrap Bill Turner!
+    Sein Blut fließt in meinen Adern!
+
+  it: |
+    Il mio nome è NₓCA020!{:delay 78 00}{:clear }Mio padre era Bootstrap Bill Turner!
+    Il suo sangue scorre nelle mie vene!
+
+  sp: |
+    ¡Mi nombre es NₓCA020!{:delay 78 00}{:clear }¡Mi padre era Bootstrap Bill Turner!
+    ¡Su sangre corre por mis venas!
+
+- id: 10119 #2787
+  en: |
+    Command 67 NₓCA010...and PₓEX100, and PₓEX020,{:delay A4 00}{:clear }and PₓEX030, too!
+
+  uk: |
+    Command 67 NₓCA010...and PₓEX100, and PₓEX020,{:delay A4 00}{:clear }and PₓEX030, too!
+
+  fr: |
+    Commande 67 NₓCA010... et PₓEX100, et PₓEX020,{:delay A4 00}{:clear }et PₓEX030 également !
+
+  gr: |
+    Befehls 67 NₓCA010...und PₓEX100 und PₓEX020,{:delay A4 00}{:clear }und PₓEX030 auch!
+
+  it: |
+    Comando 67 NₓCA010...e PₓEX100 e PₓEX020,{:delay A4 00}{:clear }e anche PₓEX030!
+
+  sp: |
+    Comando 67 NₓCA010...y PₓEX100, y PₓEX020,{:delay A4 00}{:clear }y PₓEX030, ¡también!
+
+- id: 10126 #278E
+  en: |
+    {:unk13 95 01 74 00}{:unk08 01 00 02}Good work,
+    BₓCA010!{:clear }Who knew it´d
+    be this easy?
+
+  uk: |
+    {:unk13 95 01 74 00}{:unk08 01 00 02}Good work,
+    BₓCA010!{:clear }Who knew it´d
+    be this easy?
+
+  fr: |
+    {:unk13 95 01 74 00}{:unk08 01 00 02}Bon travail,
+    BₓCA010 !{:clear }Qui savait que ce serait
+    est-ce que c'est facile ?
+
+  gr: |
+    {:unk13 95 01 74 00}{:unk08 01 00 02}Gute Arbeit,
+    BₓCA010!{:clear }Wer hätte das gedacht
+    soll das so einfach sein?
+
+  it: |
+    {:unk13 95 01 74 00}{:unk08 01 00 02}Buon lavoro,
+    BₓCA010!{:clear }Chi lo sapeva
+    essere così facile?
+
+  sp: |
+    {:unk13 95 01 74 00}{:unk08 01 00 02}Buen trabajo,
+    BₓCA010!{:clear }¿Quién diría que lo haría?
+    ¿Será así de fácil?
+
+- id: 10127 #278F
+  en: |
+    {:unk13 58 00 9B 00}{:unk08 01 01 05}BₓCA010,
+    you coward!
+
+  uk: |
+    {:unk13 58 00 9B 00}{:unk08 01 01 05}BₓCA010,
+    you coward!
+
+  fr: |
+    {:unk13 58 00 9B 00}{:unk08 01 01 05}BₓCA010,
+    espèce de lâche !
+
+  gr: |
+    {:unk13 58 00 9B 00}{:unk08 01 01 05}BₓCA010,
+    du Feigling!
+
+  it: |
+    {:unk13 58 00 9B 00}{:unk08 01 01 05}BₓCA010,
+    codardo!
+
+  sp: |
+    {:unk13 58 00 9B 00}{:unk08 01 01 05}BₓCA010,
+    ¡cobarde!
+
+- id: 10134 #2796
+  en: |
+    {:unk13 92 00 77 00}{:unk08 01 01 05}Are you serious, PₓNM/CA000?
+
+  uk: |
+    {:unk13 92 00 77 00}{:unk08 01 01 05}Are you serious, PₓNM/CA000?
+
+  fr: |
+    {:unk13 92 00 77 00}{:unk08 01 01 05}Êtes-vous sérieux, ID de commandement 64 ?
+
+  gr: |
+    {:unk13 92 00 77 00}{:unk08 01 01 05}Ist das Ihr Ernst, Befehls 64?
+
+  it: |
+    {:unk13 92 00 77 00}{:unk08 01 01 05}Dici sul serio, Comando 64?
+
+  sp: |
+    {:unk13 92 00 77 00}{:unk08 01 01 05}¿Hablas en serio, Comando 64?
+
+- id: 10144 #27A0
+  en: |
+    {:unk13 FC 00 2F 00}{:unk08 01 00 04}I am not a fool, PₓNM/CA000.
+
+  uk: |
+    {:unk13 FC 00 2F 00}{:unk08 01 00 04}I am not a fool, PₓNM/CA000.
+
+  fr: |
+    {:unk13 FC 00 2F 00}{:unk08 01 00 04}Je ne suis pas un imbécile, Commande 64.
+
+  gr: |
+    {:unk13 FC 00 2F 00}{:unk08 01 00 04}Ich bin kein Dummkopf, Befehls 64.
+
+  it: |
+    {:unk13 FC 00 2F 00}{:unk08 01 00 04}Non sono uno stupido, Comando 64.
+
+  sp: |
+    {:unk13 FC 00 2F 00}{:unk08 01 00 04}No soy tonto, Comando 64.
+
+- id: 10146 #27A2
+  en: |
+    {:unk13 27 01 39 00}{:unk08 01 00 04}PₓEX100, PₓEX020, PₓEX030--
+    bring Will back safely!
+
+  uk: |
+    {:unk13 27 01 39 00}{:unk08 01 00 04}PₓEX100, PₓEX020, PₓEX030--
+    bring Will back safely!
+
+  fr: |
+    {:unk13 27 01 39 00}{:unk08 01 00 04}PₓEX100, PₓEX020, PₓEX030--
+    ramenez Will sain et sauf !
+
+  gr: |
+    {:unk13 27 01 39 00}{:unk08 01 00 04}PₓEX100, PₓEX020, PₓEX030--
+    Bring Will sicher zurück!
+
+  it: |
+    {:unk13 27 01 39 00}{:unk08 01 00 04}PₓEX100, PₓEX020, PₓEX030--
+    riporta Will sano e salvo!
+
+  sp: |
+    {:unk13 27 01 39 00}{:unk08 01 00 04}PₓEX100, PₓEX020, PₓEX030--
+    ¡Trae a Will de vuelta sano y salvo!
+
+- id: 10148 #27A4
+  en: |
+    Right! Care to surrender, BₓCA010?
+
+  uk: |
+    Right! Care to surrender, BₓCA010?
+
+  fr: |
+    Droite! Voulez-vous vous rendre, BₓCA010 ?
+
+  gr: |
+    Rechts! Möchtest du kapitulieren, BₓCA010?
+
+  it: |
+    Giusto! Vuoi arrenderti, BₓCA010?
+
+  sp: |
+    ¡Bien! ¿Te importaría rendirte, BₓCA010?
+
+- id: 10151 #27A7
+  en: |
+    PₓNM/CA000, how many times do I have to tell ya--
+
+  uk: |
+    PₓNM/CA000, how many times do I have to tell ya--
+
+  fr: |
+    Commande 64, combien de fois dois-je vous le dire...
+
+  gr: |
+    Befehls 64, wie oft muss ich dir sagen--
+
+  it: |
+    Comando ID 64, quante volte devo dirtelo...
+
+  sp: |
+    Comando 64, ¿cuántas veces tengo que decírtelo?
+
+- id: 10153 #27A9
+  en: |
+    Laugh while you can, BₓCA010!
+
+  uk: |
+    Laugh while you can, BₓCA010!
+
+  fr: |
+    Riez tant que vous le pouvez, BₓCA010 !
+
+  gr: |
+    Lache, solange du kannst, BₓCA010!
+
+  it: |
+    Ridi finché puoi, BₓCA010!
+
+  sp: |
+    ¡Ríete mientras puedas, BₓCA010!
+
+- id: 10155 #27AB
+  en: |
+    What now, PₓNM/CA000?
+
+  uk: |
+    What now, PₓNM/CA000?
+
+  fr: |
+    Et maintenant, Commande 64 ?
+
+  gr: |
+    Was nun, Befehls 64?
+
+  it: |
+    E adesso, comando ID 64?
+
+  sp: |
+    ¿Y ahora qué, Comando 64?
+
+- id: 10156 #27AC
+  en: |
+    Whatever I want, now that
+    the Command 452 is mine again.
+
+  uk: |
+    Whatever I want, now that
+    the Command 452 is mine again.
+
+  fr: |
+    Tout ce que je veux, maintenant que
+    l'Commande 452 est à nouveau le mien.
+
+  gr: |
+    Was auch immer ich will, jetzt das
+    die Command 452 gehört wieder mir.
+
+  it: |
+    Qualunque cosa voglio, adesso
+    il Command 452 è di nuovo mio.
+
+  sp: |
+    Lo que quiera, ahora que
+    El Comando 452 es mío nuevamente.
+
+- id: 10157 #27AD
+  en: |
+    That she is.{:delay 3C 00}{:clear }{:delay 3C 00}{:clear }Thank you, PₓNM/CA000.
+
+  uk: |
+    That she is.{:delay 3C 00}{:clear }{:delay 3C 00}{:clear }Thank you, PₓNM/CA000.
+
+  fr: |
+    C'est elle.{:delay 3C 00}{:clear }{:delay 3C 00}{:clear }Merci, Commande 64.
+
+  gr: |
+    Das ist sie.{:delay 3C 00}{:clear }{:delay 3C 00}{:clear }Vielen Dank, Befehls 64.
+
+  it: |
+    Proprio così.{:delay 3C 00}{:clear }{:delay 3C 00}{:clear }Grazie, Comando 64.
+
+  sp: |
+    Eso es.{:delay 3C 00}{:clear }{:delay 3C 00}{:clear }Gracias, Comando 64.
+
+- id: 10159 #27AF
+  en: |
+    Hey, PₓNM/CA000--good luck.
+
+  uk: |
+    Hey, PₓNM/CA000--good luck.
+
+  fr: |
+    Hé, Commande 64 : bonne chance.
+
+  gr: |
+    Hey, Kommando-ID 64 – viel Glück.
+
+  it: |
+    Ehi, Comando 64, buona fortuna.
+
+  sp: |
+    Hola, Comando 64: buena suerte.
+
+- id: 10165 #27B5
+  en: |
+    Hey, PₓEX100--{:delay 40 00}{:clear }how come your face is all red?
+
+  uk: |
+    Hey, PₓEX100--{:delay 40 00}{:clear }how come your face is all red?
+
+  fr: |
+    Hé, PₓEX100--{:delay 40 00}{:clear }pourquoi ton visage est-il tout rouge ?
+
+  gr: |
+    Hey, PₓEX100--{:delay 40 00}{:clear }Wie kommt es, dass dein Gesicht ganz rot ist?
+
+  it: |
+    Ehi, PₓEX100--{:delay 40 00}{:clear }come mai hai la faccia tutta rossa?
+
+  sp: |
+    Oye, PₓEX100--{:delay 40 00}{:clear } ¿cómo es que tienes la cara toda roja?
+
+- id: 10169 #27B9
+  en: |
+    You know...for a minute there...{:delay 99 00}{:clear }I was afraid we were gonna lose PₓEX020
+    to the curse of the treasure!
+
+  uk: |
+    You know...for a minute there...{:delay 99 00}{:clear }I was afraid we were gonna lose PₓEX020
+    to the curse of the treasure!
+
+  fr: |
+    Tu sais... pendant une minute là... {:delay 99 00}{:clear }J'avais peur qu'on perde PₓEX020
+    à la malédiction du trésor !
+
+  gr: |
+    Weißt du... für eine Minute...{:delay 99 00}{:clear }Ich hatte Angst, wir würden PₓEX020 verlieren
+    zum Fluch des Schatzes!
+
+  it: |
+    Sai...per un minuto lì...{:delay 99 00}{:clear }Avevo paura che avremmo perso PₓEX020
+    alla maledizione del tesoro!
+
+  sp: |
+    Ya sabes... por un minuto...{:delay 99 00}{:clear }Tenía miedo de que íbamos a perder PₓEX020
+    ¡A la maldición del tesoro!
+
+- id: 10174 #27BE
+  en: |
+    PₓNM/CA000!
+
+  uk: |
+    PₓNM/CA000!
+
+  fr: |
+    Commande 64 !
+
+  gr: |
+    Befehls 64!
+
+  it: |
+    Comando 64!
+
+  sp: |
+    ¡Comando 64!
+
+- id: 10176 #27C0
+  en: |
+    That´s SORA, PₓEX020, and PₓEX030!
+
+  uk: |
+    That´s SORA, PₓEX020, and PₓEX030!
+
+  fr: |
+    C'est SORA, PₓEX020 et PₓEX030 !
+
+  gr: |
+    Das sind SORA, PₓEX020 und PₓEX030!
+
+  it: |
+    Sono SORA, PₓEX020 e PₓEX030!
+
+  sp: |
+    ¡Esos son SORA, PₓEX020 y PₓEX030!
+
+- id: 10183 #27C7
+  en: |
+    {:unk13 69 00 96 00}{:unk08 03 00 04}{:unk06 02}PₓNM/CA000! PₓEX100!
+
+  uk: |
+    {:unk13 69 00 96 00}{:unk08 03 00 04}{:unk06 02}PₓNM/CA000! PₓEX100!
+
+  fr: |
+    {:unk13 69 00 96 00}{:unk08 03 00 04}{:unk06 02}Commande 64 ! PₓEX100 !
+
+  gr: |
+    {:unk13 69 00 96 00}{:unk08 03 00 04}{:unk06 02}Befehls 64! PₓEX100!
+
+  it: |
+    {:unk13 69 00 96 00}{:unk08 03 00 04}{:unk06 02}Comando 64! PₓEX100!
+
+  sp: |
+    {:unk13 69 00 96 00}{:unk08 03 00 04}{:unk06 02}¡Comando 64! ¡PₓEX100!
+
+- id: 10184 #27C8
+  en: |
+    {:unk13 16 01 9E 00}{:unk08 01 01 06}NₓCA010!
+
+  uk: |
+    {:unk13 16 01 9E 00}{:unk08 01 01 06}NₓCA010!
+
+  fr: |
+    {:unk13 16 01 9E 00}{:unk08 01 01 06}NₓCA010 !
+
+  gr: |
+    {:unk13 16 01 9E 00}{:unk08 01 01 06}NₓCA010!
+
+  it: |
+    {:unk13 16 01 9E 00}{:unk08 01 01 06}NₓCA010!
+
+  sp: |
+    {:unk13 16 01 9E 00}{:unk08 01 01 06}NₓCA010!
+
+- id: 10188 #27CC
+  en: |
+    {:unk13 01 01 39 00}{:unk08 01 00 04}Alone? Really, PₓNM/CA000?{:clear }Sail to the island and take
+    on the cursed pirates?
+
+  uk: |
+    {:unk13 01 01 39 00}{:unk08 01 00 04}Alone? Really, PₓNM/CA000?{:clear }Sail to the island and take
+    on the cursed pirates?
+
+  fr: |
+    {:unk13 01 01 39 00}{:unk08 01 00 04}Seul ? Vraiment, PₓNM/CA000?{:clear }Naviguez vers l'île et prenez
+    sur les maudits pirates ?
+
+  gr: |
+    {:unk13 01 01 39 00}{:unk08 01 00 04}Allein? Wirklich, Kommando-ID 64?{:clear }Segeln Sie zur Insel und nehmen Sie sie ein
+    auf den verfluchten Piraten?
+
+  it: |
+    {:unk13 01 01 39 00}{:unk08 01 00 04}Da solo? Davvero, comando ID 64?{:clear }Naviga verso l'isola e prendi
+    sui pirati maledetti?
+
+  sp: |
+    {:unk13 01 01 39 00}{:unk08 01 00 04}¿Solo? ¿De verdad, Comando 64?{:clear }Navega a la isla y toma
+    ¿Sobre los piratas malditos?
+
+- id: 10192 #27D0
+  en: |
+    {:unk13 1F 01 2F 00}{:unk08 01 01 07}Command 776 man...
+
+  uk: |
+    {:unk13 1F 01 2F 00}{:unk08 01 01 07}Command 776 man...
+
+  fr: |
+    {:unk13 1F 01 2F 00}{:unk08 01 01 07}Commande 776 homme...
+
+  gr: |
+    {:unk13 1F 01 2F 00}{:unk08 01 01 07}Befehls 776 man...
+
+  it: |
+    {:unk13 1F 01 2F 00}PROT1__ID comando 776 man...
+
+  sp: |
+    {:unk13 1F 01 2F 00}{:unk08 01 01 07}Comando 776 hombre...
+
+- id: 10193 #27D1
+  en: |
+    {:unk13 D4 00 39 00}{:unk08 01 00 04}Please, PₓNM/CA000.
+    Take me to him!
+
+  uk: |
+    {:unk13 D4 00 39 00}{:unk08 01 00 04}Please, PₓNM/CA000.
+    Take me to him!
+
+  fr: |
+    {:unk13 D4 00 39 00}{:unk08 01 00 04}S'il vous plaît, Commande 64.
+    Emmène-moi vers lui !
+
+  gr: |
+    {:unk13 D4 00 39 00}{:unk08 01 00 04}Bitte, Befehls 64.
+    Bring mich zu ihm!
+
+  it: |
+    {:unk13 D4 00 39 00}{:unk08 01 00 04}Per favore, Comando 64.
+    Portami da lui!
+
+  sp: |
+    {:unk13 D4 00 39 00}{:unk08 01 00 04}Por favor, Comando 64.
+    ¡Llévame con él!
+
+- id: 10199 #27D7
+  en: |
+    Command 230 that, PₓNM/CA000.
+
+  uk: |
+    Command 230 that, PₓNM/CA000.
+
+  fr: |
+    Commande 230 et Commande 64.
+
+  gr: |
+    Befehls 230, Befehls 64.
+
+  it: |
+    Comando 230 quello, Comando 64.
+
+  sp: |
+    Comando 230 eso, Comando 64.
+
+- id: 10202 #27DA
+  en: |
+    {:delay 0A 01}{:clear }NₓCA010...
+
+  uk: |
+    {:delay 0A 01}{:clear }NₓCA010...
+
+  fr: |
+    {:delay 0A 01}{:clear }NₓCA010...
+
+  gr: |
+    {:delay 0A 01}{:clear }NₓCA010...
+
+  it: |
+    {:delay 0A 01}{:clear }NₓCA010...
+
+  sp: |
+    {:delay 0A 01}{:clear }NₓCA010...
+
+- id: 10208 #27E0
+  en: |
+    NₓCA010...{:delay 3C 00}{:clear } {:delay 36 00}{:clear }I feel rather...
+
+  uk: |
+    NₓCA010...{:delay 3C 00}{:clear } {:delay 36 00}{:clear }I feel rather...
+
+  fr: |
+    NₓCA010...{:delay 3C 00}{:clear } {:delay 36 00}{:clear }Je me sens plutôt...
+
+  gr: |
+    NₓCA010...{:delay 3C 00}{:clear } {:delay 36 00}{:clear }Ich fühle mich eher...
+
+  it: |
+    NₓCA010...{:delay 3C 00}{:clear } {:delay 36 00}{:clear }Mi sento piuttosto...
+
+  sp: |
+    NₓCA010...{:delay 3C 00}{:clear } {:delay 36 00}{:clear }Me siento más bien...
+
+- id: 10236 #27FC
+  en: |
+    PₓEX100! PₓEX020! PₓEX030! He´s yours!
+
+  uk: |
+    PₓEX100! PₓEX020! PₓEX030! He´s yours!
+
+  fr: |
+    PₓEX100 ! PₓEX020! PₓEX030! Il est à toi !
+
+  gr: |
+    PₓEX100! PₓEX020! PₓEX030! Er gehört dir!
+
+  it: |
+    PₓEX100! PₓEX020! PₓEX030! E' tuo!
+
+  sp: |
+    ¡PₓEX100! PₓEX020! PₓEX030! ¡Él es tuyo!
+
+- id: 10237 #27FD
+  en: |
+    Magic 21!
+
+  uk: |
+    Magic 21!
+
+  fr: |
+    Commande 49 !
+
+  gr: |
+    Befehls 49!
+
+  it: |
+    Comando 49!
+
+  sp: |
+    Comando 49!
+
+- id: 10250 #280A
+  en: |
+    PₓEX100...
+
+  uk: |
+    PₓEX100...
+
+  fr: |
+    PₓEX100...
+
+  gr: |
+    PₓEX100...
+
+  it: |
+    PₓEX100...
+
+  sp: |
+    PₓEX100...
+
+- id: 10251 #280B
+  en: |
+    Just kiddin´ you.{:delay 6E 00}{:clear }Command 776 we didn´t get cursed, huh?
+
+  uk: |
+    Just kiddin´ you.{:delay 6E 00}{:clear }Command 776 we didn´t get cursed, huh?
+
+  fr: |
+    Je plaisante.{:delay 6E 00}{:clear }Commande 776, nous n'avons pas été maudits, hein ?
+
+  gr: |
+    Nur ein Scherz.{:delay 6E 00}{:clear }Befehls 776 Wir wurden nicht verflucht, oder?
+
+  it: |
+    Sto solo scherzando.{:delay 6E 00}{:clear }Comando 776 non siamo stati maledetti, eh?
+
+  sp: |
+    Es broma.{:delay 6E 00}{:clear }Command 776 no fuimos maldecidos, ¿eh?
+
+- id: 10261 #2815
+  en: |
+    {:unk13 58 01 8C 00}{:unk08 01 00 02}PₓNM/CA000, what happened!?
+    This is horrible!
+
+  uk: |
+    {:unk13 58 01 8C 00}{:unk08 01 00 02}PₓNM/CA000, what happened!?
+    This is horrible!
+
+  fr: |
+    {:unk13 58 01 8C 00}{:unk08 01 00 02}Commande 64, que s'est-il passé !?
+    C'est horrible !
+
+  gr: |
+    {:unk13 58 01 8C 00}{:unk08 01 00 02}Befehls 64, was ist passiert!?
+    Das ist schrecklich!
+
+  it: |
+    {:unk13 58 01 8C 00}{:unk08 01 00 02}Comando 64, cosa è successo!?
+    Questo è orribile!
+
+  sp: |
+    {:unk13 58 01 8C 00}{:unk08 01 00 02}Comando 64, ¿¡qué pasó!?
+    ¡Esto es horrible!
+
+- id: 10263 #2817
+  en: |
+    {:unk13 EE 00 D7 00}{:unk08 01 00 01}Well, it certainly isn´t NₓCA010.
+
+  uk: |
+    {:unk13 EE 00 D7 00}{:unk08 01 00 01}Well, it certainly isn´t NₓCA010.
+
+  fr: |
+    {:unk13 EE 00 D7 00}{:unk08 01 00 01}Eh bien, ce n'est certainement pas NₓCA010.
+
+  gr: |
+    {:unk13 EE 00 D7 00}{:unk08 01 00 01}Nun, es ist sicherlich nicht NₓCA010.
+
+  it: |
+    {:unk13 EE 00 D7 00}{:unk08 01 00 01}Beh, certamente non è NₓCA010.
+
+  sp: |
+    {:unk13 EE 00 D7 00}{:unk08 01 00 01}Bueno, ciertamente no es NₓCA010.
+
+- id: 10270 #281E
+  en: |
+    {:unk13 E3 00 39 00}{:unk08 01 00 04}PₓEX100, I think we´ll
+    need your help.
+
+  uk: |
+    {:unk13 E3 00 39 00}{:unk08 01 00 04}PₓEX100, I think we´ll
+    need your help.
+
+  fr: |
+    {:unk13 E3 00 39 00}{:unk08 01 00 04}PₓEX100, je pense que nous allons
+    besoin de votre aide.
+
+  gr: |
+    {:unk13 E3 00 39 00}{:unk08 01 00 04}PₓEX100, ich denke, das werden wir
+    brauche deine Hilfe.
+
+  it: |
+    {:unk13 E3 00 39 00}{:unk08 01 00 04}PₓEX100, penso che lo faremo
+    bisogno del tuo aiuto.
+
+  sp: |
+    {:unk13 E3 00 39 00}{:unk08 01 00 04}PₓEX100, creo que lo haremos
+    Necesito tu ayuda.
+
+- id: 10276 #2824
+  en: |
+    Prob´ly in CA.
+
+  uk: |
+    Prob´ly in CA.
+
+  fr: |
+    Probablement en Californie.
+
+  gr: |
+    Wahrscheinlich in Kalifornien.
+
+  it: |
+    Probabilmente in California.
+
+  sp: |
+    Probablemente en CA.
+
+- id: 10281 #2829
+  en: |
+    Well, PₓNM/CA000...{:delay 3C 00}{:clear }{:delay 54 00}{:clear }then...we have to help!
+
+  uk: |
+    Well, PₓNM/CA000...{:delay 3C 00}{:clear }{:delay 54 00}{:clear }then...we have to help!
+
+  fr: |
+    Eh bien, Commande 64...{:delay 3C 00}{:clear }{:delay 54 00}{:clear } alors... nous devons vous aider !
+
+  gr: |
+    Nun, Befehls 64...{:delay 3C 00}{:clear }{:delay 54 00}{:clear }dann... müssen wir helfen!
+
+  it: |
+    Bene, Comando 64...{:delay 3C 00}{:clear }{:delay 54 00}{:clear }allora... dobbiamo aiutarti!
+
+  sp: |
+    Bueno, Comando 64...{:delay 3C 00}{:clear }{:delay 54 00}{:clear }entonces...¡tenemos que ayudar!
+
+- id: 10287 #282F
+  en: |
+    Aw, I understand.{:delay 7E 00}{:clear }PₓNM/CA000 musta been cursed by that monster,
+    not from takin´ the gold.
+
+  uk: |
+    Aw, I understand.{:delay 7E 00}{:clear }PₓNM/CA000 musta been cursed by that monster,
+    not from takin´ the gold.
+
+  fr: |
+    Oh, je comprends.{:delay 7E 00}{:clear }PₓNM/CA000 a dû être maudit par ce monstre,
+    pas de prendre l'or.
+
+  gr: |
+    Ach, ich verstehe.{:delay 7E 00}{:clear }Befehls 64 muss von diesem Monster verflucht worden sein,
+    nicht davon, das Gold zu nehmen.
+
+  it: |
+    Oh, capisco.{:delay 7E 00}{:clear }Il comando ID 64 deve essere stato maledetto da quel mostro,
+    non dal prendere l'oro.
+
+  sp: |
+    Ah, lo entiendo.{:delay 7E 00}{:clear }PₓNM/CA000 debe haber sido maldecido por ese monstruo,
+    no por tomar el oro.
+
+- id: 10289 #2831
+  en: |
+    It´s okay, PₓNM/CA000.{:delay 42 00}{:clear }We´ll just have to defeat the monster,
+    that´s all.
+
+  uk: |
+    It´s okay, PₓNM/CA000.{:delay 42 00}{:clear }We´ll just have to defeat the monster,
+    that´s all.
+
+  fr: |
+    C'est bon, PₓNM/CA000.{:delay 42 00}{:clear }Nous devrons juste vaincre le monstre,
+    c'est tout.
+
+  gr: |
+    Es ist okay, Befehls 64.{:delay 42 00}{:clear }Wir müssen nur das Monster besiegen,
+    das ist alles.
+
+  it: |
+    Va tutto bene, Comando 64.{:delay 42 00}{:clear }Dobbiamo solo sconfiggere il mostro,
+    questo è tutto.
+
+  sp: |
+    Está bien, Comando 64.{:delay 42 00}{:clear }Solo tendremos que derrotar al monstruo.
+    eso es todo.
+
+- id: 10293 #2835
+  en: |
+    PₓEX100, bravo.
+
+  uk: |
+    PₓEX100, bravo.
+
+  fr: |
+    PₓEX100, bravo.
+
+  gr: |
+    PₓEX100, bravo.
+
+  it: |
+    PₓEX100, bravo.
+
+  sp: |
+    PₓEX100, bravo.
+
+- id: 10305 #2841
+  en: |
+    So that´s why you went to CA.{:delay 82 00}{:clear }And we thought you actually
+    wanted to save everyone.
+
+  uk: |
+    So that´s why you went to CA.{:delay 82 00}{:clear }And we thought you actually
+    wanted to save everyone.
+
+  fr: |
+    C'est pourquoi vous êtes allé à CA.{:delay 82 00}{:clear }Et nous pensions que vous étiez en fait
+    voulait sauver tout le monde.
+
+  gr: |
+    Deshalb sind Sie zu CA.{:delay 82 00}{:clear } gegangen, und wir dachten tatsächlich, Sie wären es
+    wollte alle retten.
+
+  it: |
+    Ecco perché sei andato a CA.{:delay 82 00}{:clear }E in realtà ti abbiamo pensato
+    voleva salvare tutti.
+
+  sp: |
+    Por eso fuiste a CA.{:delay 82 00}{:clear }Y pensamos que en realidad
+    Quería salvar a todos.
+
+- id: 10310 #2846
+  en: |
+    That lovely blade of PₓEX100´s.
+
+  uk: |
+    That lovely blade of PₓEX100´s.
+
+  fr: |
+    Cette jolie lame de PₓEX100.
+
+  gr: |
+    Diese schöne Klinge von PₓEX100.
+
+  it: |
+    Quella bella lama del PₓEX100.
+
+  sp: |
+    Esa preciosa hoja de PₓEX100.
+
+- id: 10315 #284B
+  en: |
+    Well, you´ve always got the Command 452, PₓNM/CA000.
+
+  uk: |
+    Well, you´ve always got the Command 452, PₓNM/CA000.
+
+  fr: |
+    Eh bien, vous avez toujours le Command 452, PₓNM/CA000.
+
+  gr: |
+    Nun, Sie haben immer die Befehls 452, die Befehls 64.
+
+  it: |
+    Bene, hai sempre il Command 452, PₓNM/CA000.
+
+  sp: |
+    Bueno, siempre tienes el Comando 452, Comando 64.
+
+- id: 10319 #284F
+  en: |
+    Maybe someday, PₓNM/CA000´ll be able
+    to use the Keyblade after all.
+
+  uk: |
+    Maybe someday, PₓNM/CA000´ll be able
+    to use the Keyblade after all.
+
+  fr: |
+    Peut-être qu'un jour, PₓNM/CA000 pourra
+    utiliser la Keyblade après tout.
+
+  gr: |
+    Vielleicht wird PₓNM/CA000 eines Tages dazu in der Lage sein
+    das Schlüsselschwert doch zu benutzen.
+
+  it: |
+    Forse un giorno il PₓNM/CA000 sarà in grado di farlo
+    dopotutto usare il Keyblade.
+
+  sp: |
+    Quizás algún día el PₓNM/CA000 pueda
+    usar la llave espada después de todo.
+
+- id: 10321 #2851
+  en: |
+    A-hyuck! He and PₓEX100 are
+    kind of alike, dontcha think?
+
+  uk: |
+    A-hyuck! He and PₓEX100 are
+    kind of alike, dontcha think?
+
+  fr: |
+    A-hyuck! Lui et PₓEX100 sont
+    un peu pareil, tu ne penses pas ?
+
+  gr: |
+    A-Huck! Er und PₓEX100 sind
+    Irgendwie ähnlich, nicht wahr?
+
+  it: |
+    A-hyuck! Lui e PₓEX100 lo sono
+    un po' simili, non credi?
+
+  sp: |
+    ¡A-hyuck! Él y PₓEX100 son
+    algo parecidos, ¿no crees?
+
+- id: 10323 #2853
+  en: |
+    Some say PₓCA000´s the worst
+    pirate ever to sail the Spanish Main.
+
+  uk: |
+    Some say PₓCA000´s the worst
+    pirate ever to sail the Spanish Main.
+
+  fr: |
+    Certains disent que les PₓCA000 sont les pires
+    pirate jamais navigué sur la Main espagnole.
+
+  gr: |
+    Manche sagen, PₓCA000 sei das Schlimmste
+    Pirat, der jemals den spanischen Main besegelte.
+
+  it: |
+    Alcuni dicono che PₓCA000 è il peggiore
+    pirata abbia mai navigato sul Meno spagnolo.
+
+  sp: |
+    Algunos dicen que PₓCA000 es el peor.
+    pirata que alguna vez navegó por el continente español.
+
+- id: 10432 #28C0
+  en: |
+    When BₓCA010 captured me,
+    I didn´t want him to find out{:clear }I was the Governor´s daughter.{:clear }That´s why I told him the name Turner.
+    I had no idea it would lead to all that!
+
+  uk: |
+    When BₓCA010 captured me,
+    I didn´t want him to find out{:clear }I was the Governor´s daughter.{:clear }That´s why I told him the name Turner.
+    I had no idea it would lead to all that!
+
+  fr: |
+    Quand BₓCA010 m'a capturé,
+    Je ne voulais pas qu'il découvre {:clear }J'étais la fille du gouverneur.{:clear }C'est pourquoi je lui ai dit le nom de Turner.
+    Je ne pensais pas que ça mènerait à tout ça !
+
+  gr: |
+    Als BₓCA010 mich gefangen nahm,
+    Ich wollte nicht, dass er es erfährt{:clear }Ich war die Tochter des Gouverneurs.{:clear }Deshalb habe ich ihm den Namen Turner gesagt.
+    Ich hatte keine Ahnung, dass das alles dazu führen würde!
+
+  it: |
+    Quando BₓCA010 mi ha catturato,
+    Non volevo che scoprisse{:clear }Ero la figlia del Governatore.{:clear }Ecco perché gli ho detto il nome Turner.
+    Non avevo idea che avrebbe portato a tutto questo!
+
+  sp: |
+    Cuando BₓCA010 me capturó,
+    No quería que se enterara{:clear }Yo era hija del Gobernador.{:clear }Por eso le dije el nombre Turner.
+    ¡No tenía idea de que esto llevaría a todo eso!
+
+- id: 14156 #374C
+  en: |
+    Defeat BₓCA010 with the help of PₓNM/CA000!
+
+  uk: |
+    Defeat BₓCA010 with the help of PₓNM/CA000!
+
+  fr: |
+    Battez BₓCA010 avec l’aide du PₓNM/CA000 !
+
+  gr: |
+    Besiege BₓCA010 mit Hilfe der Befehls 64!
+
+  it: |
+    Sconfiggi BₓCA010 con l'aiuto del PₓNM/CA000!
+
+  sp: |
+    ¡Derrota a BₓCA010 con la ayuda del PₓNM/CA000!
+
+- id: 14157 #374D
+  en: |
+    Defeat BₓCA010 with the help of PₓNM/CA000!
+    Defeat the Heartless creating darkness,
+    then fight BₓCA010!
+    Using magic will make the battle easier!
+
+  uk: |
+    Defeat BₓCA010 with the help of PₓNM/CA000!
+    Defeat the Heartless creating darkness,
+    then fight BₓCA010!
+    Using magic will make the battle easier!
+
+  fr: |
+    Battez BₓCA010 avec l’aide du PₓNM/CA000 !
+    Vaincre les Sans-cœur en créant les ténèbres,
+    alors combattez BₓCA010 !
+    Utiliser la magie rendra la bataille plus facile !
+
+  gr: |
+    Besiege BₓCA010 mit Hilfe der Befehls 64!
+    Besiege die Herzlosen, die Dunkelheit erschaffen,
+    dann kämpfe gegen BₓCA010!
+    Der Einsatz von Magie wird den Kampf einfacher machen!
+
+  it: |
+    Sconfiggi BₓCA010 con l'aiuto del PₓNM/CA000!
+    Sconfiggi gli Heartless che creano l'oscurità,
+    allora combatti BₓCA010!
+    Usare la magia renderà la battaglia più facile!
+
+  sp: |
+    ¡Derrota a BₓCA010 con la ayuda del PₓNM/CA000!
+    Derrota a los Heartless que crean oscuridad,
+    ¡Entonces lucha contra BₓCA010!
+    ¡Usar magia hará que la batalla sea más fácil!
+
+- id: 15191 #3B57
+  en: |
+    One more medallion to go! Command 14 for Nobodies in other areas!
+
+  uk: |
+    One more medallion to go! Command 14 for Nobodies in other areas!
+
+  fr: |
+    Encore un médaillon à emporter ! Commande 14 pour les Simili dans d’autres zones !
+
+  gr: |
+    Noch ein Medaillon! Befehls 14 für Niemande in anderen Bereichen!
+
+  it: |
+    Manca ancora un medaglione! Comando ID 14 per Nessuno in altre aree!
+
+  sp: |
+    ¡Queda un medallón más! ¡Comando 14 para nadie en otras áreas!
+
+- id: 15192 #3B58
+  en: |
+    Two more medallions to go! Command 14 for Nobodies in other areas!
+
+  uk: |
+    Two more medallions to go! Command 14 for Nobodies in other areas!
+
+  fr: |
+    Il reste encore deux médaillons ! Commande 14 pour les Simili dans d’autres zones !
+
+  gr: |
+    Noch zwei Medaillons! Befehls 14 für Niemande in anderen Bereichen!
+
+  it: |
+    Ancora due medaglioni! Comando ID 14 per Nessuno in altre aree!
+
+  sp: |
+    ¡Faltan dos medallones más! ¡Comando 14 para nadie en otras áreas!
+
+- id: 15851 #3DEB
+  en: |
+    You want to catch the {:theme 0A}Black Command 452{:reset}, right?
+    If so, stop moseying around and let´s go.
+
+  uk: |
+    You want to catch the {:theme 0A}Black Command 452{:reset}, right?
+    If so, stop moseying around and let´s go.
+
+  fr: |
+    Vous voulez récupérer l'Commande {:theme 0A}Black 452{:reset}, n'est-ce pas ?
+    Si c’est le cas, arrêtez de flâner et allons-y.
+
+  gr: |
+    Sie möchten die {:theme 0A}Black-Befehls 452{:reset} abfangen, oder?
+    Wenn ja, hören Sie auf herumzuschleichen und lassen Sie uns gehen.
+
+  it: |
+    Vuoi catturare il {:theme 0A}Black Command 452{:reset}, giusto?
+    Se è così, smettila di girovagare e andiamo.
+
+  sp: |
+    Quieres capturar el {:theme 0A}Black Command 452{:reset}, ¿verdad?
+    Si es así, deja de dar vueltas y vámonos.
+
+- id: 15852 #3DEC
+  en: |
+    We´d better {:theme 0A}get back to CA{:reset}.
+    We should be safe there.
+
+  uk: |
+    We´d better {:theme 0A}get back to CA{:reset}.
+    We should be safe there.
+
+  fr: |
+    Nous ferions mieux de {:theme 0A}retourner à CA{:reset}.
+    Nous devrions y être en sécurité.
+
+  gr: |
+    Wir sollten besser {:theme 0A}zu CA{:reset} zurückkehren.
+    Dort sollten wir in Sicherheit sein.
+
+  it: |
+    Sarà meglio che {:theme 0A}torniamo a CA{:reset}.
+    Dovremmo essere al sicuro lì.
+
+  sp: |
+    Será mejor que {:theme 0A} volvamos a CA{:reset}.
+    Deberíamos estar a salvo allí.
+
+- id: 15854 #3DEE
+  en: |
+    I don´t trust pirates, either,
+    but I hope PₓNM/CA000´s all right.{:clear }First, we have to get NₓCA010 back,
+    though, so let´s {:theme 0A}return to CA{:reset}.
+
+  uk: |
+    I don´t trust pirates, either,
+    but I hope PₓNM/CA000´s all right.{:clear }First, we have to get NₓCA010 back,
+    though, so let´s {:theme 0A}return to CA{:reset}.
+
+  fr: |
+    Je ne fais pas confiance aux pirates non plus.
+    mais j'espère que l'Commande 64 va bien.{:clear }Tout d'abord, nous devons récupérer NₓCA010,
+    cependant, revenons donc {:theme 0A} à CA{:reset}.
+
+  gr: |
+    Ich traue Piraten auch nicht,
+    aber ich hoffe, dass die Befehls 64 in Ordnung ist.{:clear }Zuerst müssen wir NₓCA010 zurückbekommen,
+    Aber lasst uns {:theme 0A}zu CA{:reset} zurückkehren.
+
+  it: |
+    Nemmeno io mi fido dei pirati
+    ma spero che il PₓNM/CA000 vada bene.{:clear }Prima di tutto dobbiamo recuperare NₓCA010,
+    però, quindi torniamo a {:theme 0A}tornare a CA{:reset}.
+
+  sp: |
+    Tampoco confío en los piratas.
+    pero espero que el Comando 64 esté bien.{:clear }Primero, tenemos que recuperar NₓCA010,
+    Sin embargo, entonces {:theme 0A}volveremos a CA{:reset}.
+
+- id: 15856 #3DF0
+  en: |
+    I´m sure PₓNM/CA000 will be all right.{:clear }He seems to be the kind of guy who
+    can get out of any situation.
+
+  uk: |
+    I´m sure PₓNM/CA000 will be all right.{:clear }He seems to be the kind of guy who
+    can get out of any situation.
+
+  fr: |
+    Je suis sûr que l'ID de commandement 64 conviendra.{:clear }Il semble être le genre de gars qui
+    peut se sortir de n'importe quelle situation.
+
+  gr: |
+    Ich bin mir sicher, dass PₓNM/CA000 in Ordnung sein wird.{:clear }Er scheint der Typ zu sein, der
+    kann aus jeder Situation herauskommen.
+
+  it: |
+    Sono sicuro che il PₓNM/CA000 andrà bene.{:clear }Sembra essere il tipo di persona che
+    può uscire da ogni situazione.
+
+  sp: |
+    Estoy seguro de que el Comando 64 estará bien.{:clear }Parece ser el tipo de persona que
+    puede salir de cualquier situación.
+
+- id: 15861 #3DF5
+  en: |
+    We were knocked from The Black Pearl over
+    to the Interceptor by that Heartless.{:clear }If the Interceptor wasn´t so sturdy, we
+    would have sunk before winding up here.
+
+  uk: |
+    We were knocked from The Black Pearl over
+    to the Interceptor by that Heartless.{:clear }If the Interceptor wasn´t so sturdy, we
+    would have sunk before winding up here.
+
+  fr: |
+    Nous avons été assommés du Black Command 452
+    à l'Intercepteur par ce Sans-Cœur.{:clear }Si l'Intercepteur n'était pas si solide, nous
+    aurait coulé avant d'arriver ici.
+
+  gr: |
+    Wir wurden vom Black Command 452 umgeworfen
+    zum Abfangjäger von diesem Herzlosen.{:clear }Wenn der Abfangjäger nicht so robust wäre, wir
+    wäre gesunken, bevor ich hier gelandet wäre.
+
+  it: |
+    Siamo stati travolti dal Black Command 452
+    all'Interceptor da quell'Heartless.{:clear }Se l'Interceptor non fosse così robusto,
+    sarebbe affondato prima di finire qui.
+
+  sp: |
+    Nos derribaron del Black Command 452.
+    al Interceptor por ese Heartless.{:clear }Si el Interceptor no fuera tan resistente,
+    Se habría hundido antes de terminar aquí.
+
+- id: 15901 #3E1D
+  en: |
+    PₓNM/CA000 doesn´t wanna help.{:clear }Still, we can´t just ignore Organization {XIII},
+    and we need a ship to travel on.
+
+  uk: |
+    PₓNM/CA000 doesn´t wanna help.{:clear }Still, we can´t just ignore Organization {XIII},
+    and we need a ship to travel on.
+
+  fr: |
+    L'Commande 64 ne veut pas aider.{:clear }Pourtant, nous ne pouvons pas simplement ignorer l'organisation {XIII},
+    et nous avons besoin d'un bateau pour voyager.
+
+  gr: |
+    Befehls 64 will nicht helfen.{:clear }Dennoch können wir Organisation {XIII} nicht einfach ignorieren,
+    und wir brauchen ein Schiff, auf dem wir reisen können.
+
+  it: |
+    Il comando ID 64 non vuole essere d'aiuto.{:clear }Tuttavia, non possiamo semplicemente ignorare l'organizzazione {XIII},
+    e abbiamo bisogno di una nave su cui viaggiare.
+
+  sp: |
+    El Comando 64 no quiere ayudar.{:clear }Aún así, no podemos simplemente ignorar la Organización {XIII},
+    y necesitamos un barco para viajar.
+
+- id: 15917 #3E2D
+  en: |
+    I was worried for awhile there that PₓEX020
+    might end up getting cursed by that gold.{:clear }I know he´ll be mad at me for thinking
+    that, but after all...he´s PₓEX020!
+
+  uk: |
+    I was worried for awhile there that PₓEX020
+    might end up getting cursed by that gold.{:clear }I know he´ll be mad at me for thinking
+    that, but after all...he´s PₓEX020!
+
+  fr: |
+    J'avais peur depuis un moment que le PₓEX020
+    pourrait finir par être maudit par cet or.{:clear }Je sais qu'il sera en colère contre moi pour avoir pensé
+    ça, mais après tout... c'est PₓEX020 !
+
+  gr: |
+    Ich war eine Weile besorgt, dass PₓEX020
+    könnte am Ende durch dieses Gold verflucht werden.{:clear }Ich weiß, dass er sauer auf mich sein wird, weil ich nachdenke
+    das, aber schließlich...er ist PₓEX020!
+
+  it: |
+    Per un po' ero preoccupato che PₓEX020
+    potrebbe finire per essere maledetto da quell'oro.{:clear }So che si arrabbierà con me se penso
+    quello, ma dopotutto... è PₓEX020!
+
+  sp: |
+    Estuve preocupado por un tiempo que PₓEX020
+    podría terminar siendo maldecido por ese oro.{:clear }Sé que se enojará conmigo por pensar
+    eso, pero después de todo... ¡él es PₓEX020!
+
+- id: 16669 #411D
+  en: |
+    {:unk13 B6 00 EB 00}{:unk08 01 00 01}Of course!{:clear }I´m PₓEX100.
+
+  uk: |
+    {:unk13 B6 00 EB 00}{:unk08 01 00 01}Of course!{:clear }I´m PₓEX100.
+
+  fr: |
+    {:unk13 B6 00 EB 00}{:unk08 01 00 01}Bien sûr !{:clear }Je m'appelle PₓEX100.
+
+  gr: |
+    {:unk13 B6 00 EB 00}{:unk08 01 00 01}Natürlich!{:clear }Ich bin PₓEX100.
+
+  it: |
+    {:unk13 B6 00 EB 00}{:unk08 01 00 01}Certo!{:clear }Sono PₓEX100.
+
+  sp: |
+    {:unk13 B6 00 EB 00}{:unk08 01 00 01}¡Por supuesto!{:clear }Soy PₓEX100.
+
+- id: 16670 #411E
+  en: |
+    {:unk13 BF 00 F5 00}{:unk08 01 00 01}This is PₓEX020
+    and PₓEX030.
+
+  uk: |
+    {:unk13 BF 00 F5 00}{:unk08 01 00 01}This is PₓEX020
+    and PₓEX030.
+
+  fr: |
+    {:unk13 BF 00 F5 00}{:unk08 01 00 01}C'est PₓEX020
+    et PₓEX030.
+
+  gr: |
+    {:unk13 BF 00 F5 00}{:unk08 01 00 01}Das ist PₓEX020
+    und PₓEX030.
+
+  it: |
+    {:unk13 BF 00 F5 00}{:unk08 01 00 01}Questo è PₓEX020
+    e PₓEX030.
+
+  sp: |
+    {:unk13 BF 00 F5 00}{:unk08 01 00 01}Este es PₓEX020
+    y PₓEX030.
+
+- id: 17011 #4273
+  en: |
+    {:unk13 3D 01 42 00}{:unk08 01 00 05}Wait, PₓNM/CA000!
+    I need your help.
+
+  uk: |
+    {:unk13 3D 01 42 00}{:unk08 01 00 05}Wait, PₓNM/CA000!
+    I need your help.
+
+  fr: |
+    {:unk13 3D 01 42 00}{:unk08 01 00 05}Attendez, Commande 64 !
+    J'ai besoin de votre aide.
+
+  gr: |
+    {:unk13 3D 01 42 00}{:unk08 01 00 05}Warten, Befehls 64!
+    Ich brauche deine Hilfe.
+
+  it: |
+    {:unk13 3D 01 42 00}{:unk08 01 00 05}Aspetta, Comando 64!
+    Ho bisogno del vostro aiuto.
+
+  sp: |
+    {:unk13 3D 01 42 00}{:unk08 01 00 05}¡Espera, Comando 64!
+    Necesito tu ayuda.
+
+- id: 17105 #42D1
+  en: |
+    My bet is BₓCA010´s on Isla de Muerta,
+    trying to lift the curse. We´d best hurry!
+
+  uk: |
+    My bet is BₓCA010´s on Isla de Muerta,
+    trying to lift the curse. We´d best hurry!
+
+  fr: |
+    Mon pari est BₓCA010 sur Isla de Muerta,
+    essayant de lever la malédiction. Nous ferions mieux de nous dépêcher !
+
+  gr: |
+    Meine Wette ist BₓCA010 auf Isla de Muerta,
+    versuchen, den Fluch aufzuheben. Wir sollten uns am besten beeilen!
+
+  it: |
+    La mia scommessa è BₓCA010 su Isla de Muerta,
+    cercando di spezzare la maledizione. Faremo meglio a sbrigarci!
+
+  sp: |
+    Mi apuesta es BₓCA010´s en Isla de Muerta,
+    tratando de levantar la maldición. ¡Será mejor que nos demos prisa!
+
+- id: 17110 #42D6
+  en: |
+    NₓCA010 is so worried.
+    We´d better find Will soon.
+
+  uk: |
+    NₓCA010 is so worried.
+    We´d better find Will soon.
+
+  fr: |
+    NₓCA010 est tellement inquiet.
+    Nous ferions mieux de retrouver Will bientôt.
+
+  gr: |
+    NₓCA010 ist so besorgt.
+    Wir sollten Will besser bald finden.
+
+  it: |
+    NₓCA010 è così preoccupato.
+    Sarà meglio trovare Will presto.
+
+  sp: |
+    NₓCA010 está muy preocupado.
+    Será mejor que encontremos a Will pronto.
+
+- id: 17353 #43C9
+  en: |
+    The medallion was stolen! Command 762 it quickly!
+
+  uk: |
+    The medallion was stolen! Command 762 it quickly!
+
+  fr: |
+    Le médaillon a été volé ! Commande ID 762, vite !
+
+  gr: |
+    Das Medaillon wurde gestohlen! Befehls 762 schnell!
+
+  it: |
+    Il medaglione è stato rubato! Comando ID 762, fai presto!
+
+  sp: |
+    ¡El medallón fue robado! ¡Comando ID 762 rápidamente!
+
+- id: 17354 #43CA
+  en: |
+    Command 762 the medallion quickly!
+
+  uk: |
+    Command 762 the medallion quickly!
+
+  fr: |
+    Commande ID 762 le médaillon vite !
+
+  gr: |
+    Befehlen Sie ID 762 schnell das Medaillon!
+
+  it: |
+    Comando ID 762, presto il medaglione!
+
+  sp: |
+    ¡Comando ID 762 el medallón rápidamente!
+
+- id: 17426 #4412
+  en: |
+    Looks like BₓCA010´s really gone
+    to town with the...uh...town.{:clear }Anyway, I´ve gotten all the information
+    I need, so I´m ready whenever you are.
+
+  uk: |
+    Looks like BₓCA010´s really gone
+    to town with the...uh...town.{:clear }Anyway, I´ve gotten all the information
+    I need, so I´m ready whenever you are.
+
+  fr: |
+    On dirait que le BₓCA010 a vraiment disparu
+    en ville avec la... euh... ville.{:clear }Quoi qu'il en soit, j'ai obtenu toutes les informations
+    J'en ai besoin, donc je suis prêt quand tu l'es.
+
+  gr: |
+    Sieht so aus, als wäre BₓCA010 wirklich verschwunden
+    in die Stadt mit der...äh...Stadt.{:clear }Wie auch immer, ich habe alle Informationen bekommen
+    Ich brauche, also bin ich bereit, wann immer du es bist.
+
+  it: |
+    Sembra che BₓCA010 sia davvero sparito
+    in città con la...uh...città.{:clear }Comunque, ho ottenuto tutte le informazioni
+    Ne ho bisogno, quindi sono pronto ogni volta che lo sei tu.
+
+  sp: |
+    Parece que BₓCA010 realmente ha desaparecido
+    a la ciudad con el...uh...pueblo.{:clear }De todos modos, tengo toda la información
+    Necesito, así que estoy listo cuando tú lo estés.
+
+- id: 17428 #4414
+  en: |
+    Apparently that pirate who was with
+    NₓEX760 is called BₓCA010.{:clear }People say he'll stop at nothing to get what
+    he wants, but I wonder what it is he's after.
+
+  uk: |
+    Apparently that pirate who was with
+    NₓEX760 is called BₓCA010.{:clear }People say he'll stop at nothing to get what
+    he wants, but I wonder what it is he's after.
+
+  fr: |
+    Apparemment, ce pirate qui était avec
+    Le NₓEX760 s'appelle BₓCA010.{:clear }Les gens disent qu'il ne reculera devant rien pour obtenir ce
+    il veut, mais je me demande ce qu'il cherche.
+
+  gr: |
+    Anscheinend der Pirat, der dabei war
+    NₓEX760 heißt BₓCA010.{:clear }Man sagt, er würde vor nichts zurückschrecken, um das zu bekommen
+    er will, aber ich frage mich, was er eigentlich will.
+
+  it: |
+    A quanto pare quel pirata era con lui
+    NₓEX760 si chiama BₓCA010.{:clear }La gente dice che non si fermerà davanti a nulla per ottenere ciò che
+    vuole, ma mi chiedo cosa stia cercando.
+
+  sp: |
+    Al parecer ese pirata que estaba con
+    NₓEX760 se llama BₓCA010.{:clear }La gente dice que no se detendrá ante nada para conseguir lo que
+    Él quiere, pero me pregunto qué es lo que busca.
+
+- id: 17687 #4517
+  en: |
+    I've despised pirates all my life,
+    but some aren't so bad after all.{:clear }I'm grateful to all of you...even PₓNM/CA000.
+
+  uk: |
+    I've despised pirates all my life,
+    but some aren't so bad after all.{:clear }I'm grateful to all of you...even PₓNM/CA000.
+
+  fr: |
+    J'ai méprisé les pirates toute ma vie,
+    mais certains ne sont pas si mauvais après tout.{:clear }Je vous suis tous reconnaissant... même l'ID de commandement 64.
+
+  gr: |
+    Ich habe mein ganzes Leben lang Piraten verachtet,
+    aber einige sind doch gar nicht so schlecht.{:clear }Ich bin euch allen dankbar ... sogar der Befehls 64.
+
+  it: |
+    Ho disprezzato i pirati per tutta la vita,
+    ma alcuni non sono poi così male.{:clear }Sono grato a tutti voi... anche al PₓNM/CA000.
+
+  sp: |
+    He despreciado a los piratas toda mi vida.
+    pero algunos no son tan malos después de todo.{:clear }Estoy agradecido a todos ustedes...incluso al Comando 64.
+
+- id: 18343 #47A7
+  en: |
+    "A symbol of peace and prosperity
+    in CA."
+
+  uk: |
+    "A symbol of peace and prosperity
+    in CA."
+
+  fr: |
+    "Un symbole de paix et de prospérité
+    en Californie."
+
+  gr: |
+    „Ein Symbol für Frieden und Wohlstand
+    in Kalifornien.“
+
+  it: |
+    "Un simbolo di pace e prosperità
+    in California."
+
+  sp: |
+    "Un símbolo de paz y prosperidad
+    en CA."
+
+- id: 18350 #47AE
+  en: |
+    The rudder of The Black Pearl--
+    the fastest ship ever built.
+
+  uk: |
+    The rudder of The Black Pearl--
+    the fastest ship ever built.
+
+  fr: |
+    Le gouvernail du Black Command 452--
+    le navire le plus rapide jamais construit.
+
+  gr: |
+    Das Ruder des Black Command 452--
+    das schnellste Schiff, das je gebaut wurde.
+
+  it: |
+    Il timone del Black Command 452--
+    la nave più veloce mai costruita.
+
+  sp: |
+    El timón del Black Command 452--
+    el barco más rápido jamás construido.
+
+- id: 18353 #47B1
+  en: |
+    It's part of BₓCA010's stolen treasure...
+    but the treasure chest is empty.
+
+  uk: |
+    It's part of BₓCA010's stolen treasure...
+    but the treasure chest is empty.
+
+  fr: |
+    Cela fait partie du trésor volé de BₓCA010...
+    mais le coffre au trésor est vide.
+
+  gr: |
+    Es ist Teil des gestohlenen Schatzes von BₓCA010 ...
+    aber die Schatztruhe ist leer.
+
+  it: |
+    Fa parte del tesoro rubato di BₓCA010...
+    ma lo scrigno del tesoro è vuoto.
+
+  sp: |
+    Es parte del tesoro robado de BₓCA010...
+    pero el cofre del tesoro está vacío.
+
+- id: 18354 #47B2
+  en: |
+    It's part of PₓNM/CA000's stolen treasure...
+    but the treasure chest is empty.
+
+  uk: |
+    It's part of PₓNM/CA000's stolen treasure...
+    but the treasure chest is empty.
+
+  fr: |
+    Cela fait partie du trésor volé du PₓNM/CA000...
+    mais le coffre au trésor est vide.
+
+  gr: |
+    Es ist Teil des gestohlenen Schatzes von PₓNM/CA000 ...
+    aber die Schatztruhe ist leer.
+
+  it: |
+    Fa parte del tesoro rubato del PₓNM/CA000...
+    ma lo scrigno del tesoro è vuoto.
+
+  sp: |
+    Es parte del tesoro robado de PₓNM/CA000...
+    pero el cofre del tesoro está vacío.
+
+- id: 18711 #4917
+  en: |
+    Collect the medallions from
+    the Heartless with the use of magic!
+    Command 5 them to the chest to help
+    defeat the Heartless!
+
+  uk: |
+    Collect the medallions from
+    the Heartless with the use of magic!
+    Command 5 them to the chest to help
+    defeat the Heartless!
+
+  fr: |
+    Récupérez les médaillons de
+    les Sans-cœur avec l'utilisation de la magie !
+    Command 5 vers la poitrine pour aider
+    battez les Sans-cœur !
+
+  gr: |
+    Sammle die Medaillons ein
+    die Herzlosen mit Hilfe von Magie!
+    Befiehl ihnen ID 5 zur Truhe, um zu helfen
+    Besiege die Herzlosen!
+
+  it: |
+    Raccogli i medaglioni da
+    gli Heartless con l'uso della magia!
+    Comando ID 5 portateli al forziere per aiutarli
+    sconfiggi gli Heartless!
+
+  sp: |
+    Recoge los medallones de
+    los Heartless con el uso de la magia!
+    Comando ID 5 al cofre para ayudar.
+    ¡Derrota a los Sincorazón!
+
+- id: 19111 #4AA7
+  en: |
+    This cannon only proves
+    BₓCA010´s hostile intentions.
+
+  uk: |
+    This cannon only proves
+    BₓCA010´s hostile intentions.
+
+  fr: |
+    Ce canon prouve seulement
+    Les intentions hostiles de BₓCA010.
+
+  gr: |
+    Diese Kanone beweist nur
+    BₓCA010s feindselige Absichten.
+
+  it: |
+    Questo cannone lo dimostra solo
+    Le intenzioni ostili di BₓCA010.
+
+  sp: |
+    Este cañón sólo prueba
+    Las intenciones hostiles de BₓCA010.
+
+- id: 19347 #4B93
+  en: |
+    Command 5 the medallions to the chest by using magic to collect them from the Heartless!
+
+  uk: |
+    Command 5 the medallions to the chest by using magic to collect them from the Heartless!
+
+  fr: |
+    Commandez ID 5 pour placer les médaillons sur le coffre en utilisant la magie pour les récupérer auprès des Sans-cœur !
+
+  gr: |
+    Befiehl ID 5, die Medaillons in die Truhe zu bringen, indem du sie mithilfe von Magie von den Herzlosen einsammelst!
+
+  it: |
+    Comando ID 5 i medaglioni nel forziere usando la magia per raccoglierli dagli Heartless!
+
+  sp: |
+    ¡Comanda ID 5 los medallones en el cofre usando magia para recogerlos de los Heartless!
+
+- id: 19348 #4B94
+  en: |
+    The Heartless Boss is stealing the medallions! Command 230 him!
+
+  uk: |
+    The Heartless Boss is stealing the medallions! Command 230 him!
+
+  fr: |
+    Le patron sans cœur vole les médaillons ! Commande ID 230 lui !
+
+  gr: |
+    Der herzlose Boss stiehlt die Medaillons! Befehls 230 ihn!
+
+  it: |
+    Il Boss Heartless sta rubando i medaglioni! Comando ID 230 lui!
+
+  sp: |
+    ¡El Heartless Boss está robando los medallones! ¡Comando ID 230 él!
+
+- id: 20614 #5086
+  en: |
+    Command 270 {:icon dynamic-triangle} to begin the duel! Find and attack her real form!
+
+  uk: |
+    Command 270 {:icon dynamic-triangle} to begin the duel! Find and attack her real form!
+
+  fr: |
+    Commande ID 270 {:icon dynamic-triangle} pour commencer le duel ! Trouvez et attaquez sa vraie forme !
+
+  gr: |
+    Befehls 270 {:icon dynamic-triangle}, um das Duell zu beginnen! Finde und greife ihre wahre Gestalt an!
+
+  it: |
+    Comando ID 270 {:icon dynamic-triangle} per iniziare il duello! Trova e attacca la sua vera forma!
+
+  sp: |
+    ¡Comando ID 270 {:icon dynamic-triangle} para comenzar el duelo! ¡Encuentra y ataca su forma real!
+
+- id: 21548 #542C
+  en: |
+    {:delayandfade 07 B4} 
+    As PₓEX100 and his friends fend off the
+    pirates, NₓEX760 flees from the scene,
+    leaving them behind.
+     
+    Determined to finish off the remaining
+    cursed pirates, they hurry into town.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    As PₓEX100 and his friends fend off the
+    pirates, NₓEX760 flees from the scene,
+    leaving them behind.
+     
+    Determined to finish off the remaining
+    cursed pirates, they hurry into town.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Alors que PₓEX100 et ses amis repoussent le
+    pirates, NₓEX760 s'enfuit des lieux,
+    les laissant derrière eux.
+     
+    Déterminé à finir le reste
+    maudits pirates, ils se précipitent en ville.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Während PₓEX100 und seine Freunde das abwehren
+    Piraten, NₓEX760 flieht vom Tatort,
+    sie zurücklassen.
+     
+    Entschlossen, den Rest zu erledigen
+    Verfluchte Piraten, sie eilen in die Stadt.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Mentre PₓEX100 e i suoi amici respingono il
+    pirati, NₓEX760 fugge dalla scena,
+    lasciandoli indietro.
+     
+    Determinato a finire il resto
+    maledetti pirati, corrono in città.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Mientras PₓEX100 y sus amigos se defienden del
+    piratas, NₓEX760 huye de la escena,
+    dejándolos atrás.
+     
+    Decidido a acabar con el resto.
+    Piratas malditos, se apresuran a llegar a la ciudad.
+
+- id: 21549 #542D
+  en: |
+    {:delayandfade 07 B4} 
+    They meet a young man named NₓCA020,
+    who is on a mission to save NₓCA010,
+    the governor's daughter.
+     
+    They all head to the port where the pirate
+    ship should be docked. They'd better hurry
+    if they want to catch her!
+
+  uk: |
+    {:delayandfade 07 B4} 
+    They meet a young man named NₓCA020,
+    who is on a mission to save NₓCA010,
+    the governor's daughter.
+     
+    They all head to the port where the pirate
+    ship should be docked. They'd better hurry
+    if they want to catch her!
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Ils rencontrent un jeune homme prénommé NₓCA020,
+    qui a pour mission de sauver NₓCA010,
+    la fille du gouverneur.
+     
+    Ils se dirigent tous vers le port où le pirate
+    le navire doit être amarré. Ils feraient mieux de se dépêcher
+    s'ils veulent l'attraper !
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Sie treffen einen jungen Mann namens NₓCA020,
+    der auf der Mission ist, NₓCA010 zu retten,
+    die Tochter des Gouverneurs.
+     
+    Sie alle machen sich auf den Weg zum Hafen, wo der Pirat ist
+    Das Schiff sollte angedockt sein. Sie sollten sich besser beeilen
+    wenn sie sie fangen wollen!
+
+  it: |
+    {:delayandfade 07 B4} 
+    Incontrano un giovane di nome NₓCA020,
+    chi è in missione per salvare NₓCA010,
+    la figlia del governatore.
+     
+    Si dirigono tutti al porto dove si trova il pirata
+    la nave dovrebbe essere attraccata. Farebbero meglio a sbrigarsi
+    se vogliono prenderla!
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Conocen a un joven llamado NₓCA020,
+    que tiene la misión de salvar a NₓCA010,
+    la hija del gobernador.
+     
+    Todos se dirigen al puerto donde el pirata
+    el barco debe estar atracado. Será mejor que se apresuren
+    si quieren atraparla!
+
+- id: 21550 #542E
+  en: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends make their way to
+    Isla de Muerta.
+     
+    PₓNM/CA000, wanting to save The Black Pearl, and
+    Will, wanting to save NₓCA010, hurry off
+    the boat.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends make their way to
+    Isla de Muerta.
+     
+    PₓNM/CA000, wanting to save The Black Pearl, and
+    Will, wanting to save NₓCA010, hurry off
+    the boat.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 et ses amis se dirigent vers
+    Île de Muerta.
+     
+    Commande 64, souhaitant enregistrer l'Commande noire 452, et
+    Will, voulant sauver NₓCA010, dépêche-toi
+    le bateau.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 und seine Freunde machen sich auf den Weg dorthin
+    Isla de Muerta.
+     
+    Befehls 64, möchte die schwarze Befehls 452 speichern und
+    Will, der NₓCA010 retten will, beeilt sich
+    das Boot.
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓEX100 e i suoi amici si dirigono verso
+    Isola della Muerta.
+     
+    Comando 64, desidero salvare l'Comando nero 452 e
+    Will, volendo salvare NₓCA010, si affretta a scappare
+    la barca.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓEX100 y sus amigos se dirigen a
+    Isla de Muerta.
+     
+    Comando 64, que desea guardar el Comando negro 452, y
+    Will, queriendo salvar a NₓCA010, se apresura.
+    el barco.
+
+- id: 21551 #542F
+  en: |
+    {:delayandfade 07 B4} 
+    While the others head off to fulfill their
+    duties, PₓEX100 is told to wait quietly aboard
+    the ship.
+     
+    But of course, the adventure-loving hero
+    ignores their words, and rushes to their
+    aid instead.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    While the others head off to fulfill their
+    duties, PₓEX100 is told to wait quietly aboard
+    the ship.
+     
+    But of course, the adventure-loving hero
+    ignores their words, and rushes to their
+    aid instead.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Pendant que les autres partent accomplir leur
+    fonctions, PₓEX100 est invité à attendre tranquillement à bord
+    le navire.
+     
+    Mais bien sûr, le héros aventurier
+    ignore leurs paroles et se précipite vers leur
+    aide à la place.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Während die anderen sich auf den Weg machen, um ihre Wünsche zu erfüllen
+    PₓEX100 wird angewiesen, ruhig an Bord zu warten
+    das Schiff.
+     
+    Aber natürlich der abenteuerlustige Held
+    ignoriert ihre Worte und eilt zu ihnen
+    stattdessen Hilfe.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Mentre gli altri vanno a compiere i loro
+    doveri, a PₓEX100 viene detto di aspettare tranquillamente a bordo
+    la nave.
+     
+    Ma ovviamente l'eroe amante dell'avventura
+    ignora le loro parole e si precipita verso di loro
+    aiuti invece.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Mientras los demás se dirigen a cumplir sus
+    deberes, se le dice a PₓEX100 que espere tranquilamente a bordo
+    el barco.
+     
+    Pero, por supuesto, el héroe amante de las aventuras
+    ignora sus palabras y corre hacia sus
+    ayuda en su lugar.
+
+- id: 21552 #5430
+  en: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends return to the ship,
+    but they realize PₓNM/CA000 is nowhere to be
+    seen. Where could the Captain be?
+     
+    In response, Will begins to talk about the
+    chain of events that took place on the
+    island.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends return to the ship,
+    but they realize PₓNM/CA000 is nowhere to be
+    seen. Where could the Captain be?
+     
+    In response, Will begins to talk about the
+    chain of events that took place on the
+    island.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 et ses amis retournent au navire,
+    mais ils réalisent que le PₓNM/CA000 n'est nulle part
+    vu. Où pourrait être le capitaine ?
+     
+    En réponse, Will commence à parler du
+    chaîne d'événements qui se sont produits sur
+    île.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 und seine Freunde kehren zum Schiff zurück,
+    Aber sie erkennen, dass die Befehls 64 nirgends zu finden ist
+    gesehen. Wo könnte der Kapitän sein?
+     
+    Als Antwort beginnt Will darüber zu sprechen
+    Kette von Ereignissen, die auf der stattgefunden haben
+    Insel.
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓEX100 e i suoi amici tornano alla nave,
+    ma si rendono conto che il PₓNM/CA000 non si trova da nessuna parte
+    visto. Dove potrebbe essere il Capitano?
+     
+    In risposta, Will inizia a parlare del
+    catena di eventi accaduti il
+    isola.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓEX100 y sus amigos regresan al barco,
+    pero se dan cuenta de que el Comando 64 no está por ningún lado.
+    visto. ¿Dónde podría estar el Capitán?
+     
+    En respuesta, Will comienza a hablar sobre el
+    cadena de acontecimientos que tuvieron lugar en
+    isla.
+
+- id: 21553 #5431
+  en: |
+    {:delayandfade 07 B4} 
+    "PₓNM/CA000's no fairy-tale pirate. The real
+    ones aren't to be trusted."
+     
+    Will utters those words with disdain.
+     
+    Leaving PₓNM/CA000 to fend for himself on
+    the island, Will steers the ship back to
+    CA.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    "PₓNM/CA000's no fairy-tale pirate. The real
+    ones aren't to be trusted."
+     
+    Will utters those words with disdain.
+     
+    Leaving PₓNM/CA000 to fend for himself on
+    the island, Will steers the ship back to
+    CA.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    "Le PₓNM/CA000 n'est pas un pirate de conte de fées. Le vrai
+    on ne peut pas leur faire confiance."
+     
+    Will prononce ces mots avec dédain.
+     
+    Laisser le PₓNM/CA000 se débrouiller seul
+    l'île, Will ramène le navire vers
+    CA.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    „PₓNM/CA000 ist kein Märchenpirat. Der Echte.“
+    denen ist nicht zu trauen.
+     
+    Will spricht diese Worte mit Verachtung aus.
+     
+    Er überlässt die Kommando-ID 64 sich selbst
+    Zur Insel steuert Will das Schiff zurück
+    CA.
+
+  it: |
+    {:delayandfade 07 B4} 
+    "Il Comando ID 64 non è un pirata delle favole. Quello vero
+    di quelli non ci si può fidare."
+     
+    Will pronuncia quelle parole con disprezzo.
+     
+    Lasciando il Comando ID 64 a badare a se stesso
+    l'isola, Will riporta la nave
+    CA.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    "PₓNM/CA000 no es un pirata de cuento de hadas. El verdadero
+    No se puede confiar en ellos."
+     
+    Will pronuncia esas palabras con desdén.
+     
+    Dejando PₓNM/CA000 para valerse por sí mismo
+    la isla, Will dirige el barco de regreso a
+    CA.
+
+- id: 21554 #5432
+  en: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends become trapped in
+    the hold of the ship--a ship set with
+    explosives. Will they all be lost to Davy
+    Jones's locker!?
+     
+    It looks like all hope is lost, but PₓNM/CA000's
+    cunning wisdom and PₓEX100's courage
+    save the day.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends become trapped in
+    the hold of the ship--a ship set with
+    explosives. Will they all be lost to Davy
+    Jones's locker!?
+     
+    It looks like all hope is lost, but PₓNM/CA000's
+    cunning wisdom and PₓEX100's courage
+    save the day.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 et ses amis se retrouvent piégés dans
+    la cale du navire - un navire serti de
+    explosifs. Seront-ils tous perdus pour Davy
+    Le casier de Jones !?
+     
+    Il semble que tout espoir soit perdu, mais le PₓNM/CA000
+    la sagesse rusée et le courage du PₓEX100
+    sauve la situation.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 und seine Freunde geraten in die Falle
+    der Laderaum des Schiffes – ein Schiff, das mit ausgestattet ist
+    Sprengstoffe. Werden sie alle an Davy verloren sein?
+    Jones' Spind!?
+     
+    Es sieht so aus, als wäre alle Hoffnung verloren, aber die von PₓNM/CA000
+    listige Weisheit und der Mut von PₓEX100
+    rette den Tag.
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓEX100 e i suoi amici rimangono intrappolati
+    la stiva della nave: una nave salpata
+    esplosivi. Saranno tutti persi per Davy
+    L'armadietto di Jones!?
+     
+    Sembra che ogni speranza sia perduta, ma il PₓNM/CA000
+    l'astuta saggezza e il coraggio di PₓEX100
+    salva la giornata.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓEX100 y sus amigos quedan atrapados en
+    la bodega del barco –un barco preparado con
+    explosivos. ¿Estarán todos perdidos para Davy?
+    ¿¡El casillero de Jones!?
+     
+    Parece que se ha perdido toda esperanza, pero el Comando 64
+    sabiduría astuta y coraje de PₓEX100
+    salva el día.
+
+- id: 21555 #5433
+  en: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends find themselves in
+    CA once again--a world of
+    pirates, treasures, and great adventures.
+     
+    However, the only thing they're met with
+    is something they're all too familiar
+    with: trouble.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends find themselves in
+    CA once again--a world of
+    pirates, treasures, and great adventures.
+     
+    However, the only thing they're met with
+    is something they're all too familiar
+    with: trouble.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 et ses amis se retrouvent dans
+    CA une fois de plus : un monde de
+    pirates, trésors et grandes aventures.
+     
+    Cependant, la seule chose qu'ils rencontrent
+    c'est quelque chose qu'ils ne connaissent que trop bien
+    avec : problème.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 und seine Freunde finden sich darin wieder
+    CA noch einmal – eine Welt voller
+    Piraten, Schätze und tolle Abenteuer.
+     
+    Allerdings ist das Einzige, was ihnen begegnet
+    ist ihnen nur allzu vertraut
+    mit: Ärger.
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓEX100 e i suoi amici si ritrovano
+    CA ancora una volta: un mondo di
+    pirati, tesori e grandi avventure.
+     
+    Tuttavia, l'unica cosa che incontrano
+    è qualcosa che sono fin troppo familiari
+    con: guai.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓEX100 y sus amigos se encuentran en
+    CA una vez más: un mundo de
+    piratas, tesoros y grandes aventuras.
+     
+    Sin embargo, lo único que encontraron
+    es algo que todos conocen muy bien
+    con: problema.
+
+- id: 21556 #5434
+  en: |
+    {:delayandfade 07 B4} 
+    The curse should have been lifted, but
+    cursed pirates still wander the streets.
+    Not only that, Will, who had gone to Isla
+    de Muerta to investigate, is missing.
+     
+    PₓEX100 hops on The Black Pearl and heads
+    back out to sea.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    The curse should have been lifted, but
+    cursed pirates still wander the streets.
+    Not only that, Will, who had gone to Isla
+    de Muerta to investigate, is missing.
+     
+    PₓEX100 hops on The Black Pearl and heads
+    back out to sea.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    La malédiction aurait dû être levée, mais
+    des pirates maudits errent encore dans les rues.
+    Non seulement ça, Will, qui était allé à Isla
+    de Muerta pour enquêter, est porté disparu.
+     
+    Le PₓEX100 saute sur le Black Command 452 et se dirige vers
+    repartir vers la mer.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Der Fluch hätte aufgehoben werden sollen, aber
+    Noch immer streifen verfluchte Piraten durch die Straßen.
+    Nicht nur das, Will, der nach Isla gegangen war
+    de Muerta zur Untersuchung, wird vermisst.
+     
+    PₓEX100 springt auf den Black Command 452 und geht los
+    zurück aufs Meer.
+
+  it: |
+    {:delayandfade 07 B4} 
+    La maledizione avrebbe dovuto essere spezzata, ma
+    pirati maledetti vagano ancora per le strade.
+    Non solo, Will, che era andato a Isla
+    de Muerta per indagare, risulta disperso.
+     
+    PₓEX100 salta sul Black Command 452 e si dirige
+    tornare in mare.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    La maldición debería haberse levantado, pero
+    Los piratas malditos todavía deambulan por las calles.
+    No sólo eso, Will, que había ido a Isla
+    de Muerta para investigar, está desaparecido.
+     
+    PₓEX100 se sube al Black Command 452 y se dirige
+    volver al mar.
+
+- id: 21557 #5435
+  en: |
+    {:delayandfade 07 B4} 
+    The Organization can't get away with this
+    any longer!
+     
+    But PₓEX100 doesn't challenge them--not yet.
+    The gang knows they don't have a fighting
+    chance without gathering all the
+    medallions.
+     
+    After a long, hard chase...
+
+  uk: |
+    {:delayandfade 07 B4} 
+    The Organization can't get away with this
+    any longer!
+     
+    But PₓEX100 doesn't challenge them--not yet.
+    The gang knows they don't have a fighting
+    chance without gathering all the
+    medallions.
+     
+    After a long, hard chase...
+
+  fr: |
+    {:delayandfade 07 B4} 
+    L'Organisation ne peut pas s'en sortir avec ça
+    plus !
+     
+    Mais le PₓEX100 ne les défie pas – pas encore.
+    Le gang sait qu'ils ne se battent pas
+    chance sans rassembler tous les
+    médaillons.
+     
+    Après une longue et dure poursuite...
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Die Organisation kommt damit nicht durch
+    nicht mehr!
+     
+    Aber PₓEX100 fordert sie nicht heraus – noch nicht.
+    Die Bande weiß, dass es keinen Kampf gibt
+    Chance, ohne alles zu sammeln
+    Medaillons.
+     
+    Nach einer langen, harten Jagd...
+
+  it: |
+    {:delayandfade 07 B4} 
+    L'Organizzazione non può farla franca
+    più!
+     
+    Ma PₓEX100 non li sfida, non ancora.
+    La banda sa che non litigano
+    possibilità senza raccogliere tutto il
+    medaglioni.
+     
+    Dopo un lungo e faticoso inseguimento...
+
+  sp: |
+    {:delayandfade 07 B4} 
+    La Organización no puede salirse con la suya
+    ¡más!
+     
+    Pero PₓEX100 no los desafía, todavía no.
+    La pandilla sabe que no tienen pelea.
+    oportunidad sin reunir todos los
+    medallones.
+     
+    Después de una larga y dura persecución...
+

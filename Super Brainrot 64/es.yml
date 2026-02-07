@@ -1,0 +1,221 @@
+- id: 16187 #3F3B
+  en: |
+    Command 532 of the road.
+
+  uk: |
+    Command 532 of the road.
+
+  fr: |
+    Commande 532 de la route.
+
+  gr: |
+    Befehls 532 der Straße.
+
+  it: |
+    Comando ID 532 della strada.
+
+  sp: |
+    Comando ID 532 de la vía.
+
+- id: 16191 #3F3F
+  en: |
+    PₓEH000!
+
+  uk: |
+    PₓEH000!
+
+  fr: |
+    PₓEH000 !
+
+  gr: |
+    PₓEH000!
+
+  it: |
+    PₓEH000!
+
+  sp: |
+    PₓEH000!
+
+- id: 16193 #3F41
+  en: |
+    PₓEH000...
+
+  uk: |
+    PₓEH000...
+
+  fr: |
+    PₓEH000...
+
+  gr: |
+    PₓEH000...
+
+  it: |
+    PₓEH000...
+
+  sp: |
+    PₓEH000...
+
+- id: 16195 #3F43
+  en: |
+    Yeah.{:delay 76 00}{:clear }The other side...{:delay 8A 00}{:clear }the realm of light is safe now.{:delay 90 00}{:clear }NₓEX550, the King, and the others are there.
+
+  uk: |
+    Yeah.{:delay 76 00}{:clear }The other side...{:delay 8A 00}{:clear }the realm of light is safe now.{:delay 90 00}{:clear }NₓEX550, the King, and the others are there.
+
+  fr: |
+    Ouais.{:delay 76 00}{:clear }L'autre côté...{:delay 8A 00}{:clear }le royaume de la lumière est en sécurité maintenant.{:delay 90 00}{:clear }NₓEX550, le roi et les autres sont là.
+
+  gr: |
+    Ja.{:delay 76 00}{:clear }Die andere Seite...{:delay 8A 00}{:clear }das Reich des Lichts ist jetzt sicher.{:delay 90 00}{:clear }NₓEX550, der König und die anderen sind da.
+
+  it: |
+    Già.{:delay 76 00}PROT1__L'altro lato...{:delay 8A 00}{:clear }il regno della luce è al sicuro adesso.{:delay 90 00}{:clear }NₓEX550, il Re e gli altri sono lì.
+
+  sp: |
+    Sí.{:delay 76 00}{:clear }El otro lado...{:delay 8A 00}{:clear }el reino de la luz está a salvo ahora.{:delay 90 00}{:clear }NₓEX550, el Rey y los demás están allí.
+
+- id: 16196 #3F44
+  en: |
+    That´s what I mean.{:delay 42 00}{:clear } {:delay 6C 00}{:clear }Hey, PₓEX100...{:delay A2 00}{:clear }Could you help me?
+    I want to get down to the water.
+
+  uk: |
+    That´s what I mean.{:delay 42 00}{:clear } {:delay 6C 00}{:clear }Hey, PₓEX100...{:delay A2 00}{:clear }Could you help me?
+    I want to get down to the water.
+
+  fr: |
+    C'est ce que je veux dire.{:delay 42 00}{:clear } {:delay 6C 00}{:clear }Hé, PₓEX100...{:delay A2 00}{:clear }Pourriez-vous m'aider ?
+    Je veux me mettre à l'eau.
+
+  gr: |
+    Das meine ich.{:delay 42 00}{:clear } {:delay 6C 00}{:clear }Hey, PₓEX100...{:delay A2 00}{:clear }Könnten Sie mir helfen?
+    Ich möchte zum Wasser hinunter.
+
+  it: |
+    Questo è ciò che intendo.{:delay 42 00}{:clear } {:delay 6C 00}{:clear }Ehi, PₓEX100...{:delay A2 00}{:clear }Puoi aiutarmi?
+    Voglio scendere in acqua.
+
+  sp: |
+    Eso es lo que quiero decir.{:delay 42 00}{:clear } {:delay 6C 00}{:clear }Hola, PₓEX100...{:delay A2 00}{:clear }¿Podrías ayudarme?
+    Quiero bajar al agua.
+
+- id: 16200 #3F48
+  en: |
+    To tell you the truth, PₓEX100...{:delay D2 00}{:clear }I was jealous of you.
+
+  uk: |
+    To tell you the truth, PₓEX100...{:delay D2 00}{:clear }I was jealous of you.
+
+  fr: |
+    Pour te dire la vérité, PₓEX100...{:delay D2 00}{:clear }J'étais jaloux de toi.
+
+  gr: |
+    Um die Wahrheit zu sagen, PₓEX100...{:delay D2 00}{:clear }Ich war eifersüchtig auf dich.
+
+  it: |
+    A dire il vero, PₓEX100...{:delay D2 00}{:clear }Ero geloso di te.
+
+  sp: |
+    A decir verdad, PₓEX100...{:delay D2 00}{:clear }Estaba celoso de ti.
+
+- id: 16210 #3F52
+  en: |
+    PₓEX100?
+
+  uk: |
+    PₓEX100?
+
+  fr: |
+    PₓEX100 ?
+
+  gr: |
+    PₓEX100?
+
+  it: |
+    PₓEX100?
+
+  sp: |
+    ¿PₓEX100?
+
+- id: 19632 #4CB0
+  en: |
+    Command 235.
+
+  uk: |
+    Command 235.
+
+  fr: |
+    Commande 235.
+
+  gr: |
+    Befehls 235.
+
+  it: |
+    Comando 235.
+
+  sp: |
+    Comando 235.
+
+- id: 19636 #4CB4
+  en: |
+    PₓEX100! PₓEH000!
+
+  uk: |
+    PₓEX100! PₓEH000!
+
+  fr: |
+    PₓEX100 ! PₓEH000 !
+
+  gr: |
+    PₓEX100! PₓEH000!
+
+  it: |
+    PₓEX100! PₓEH000!
+
+  sp: |
+    ¡PₓEX100! PₓEH000!
+
+- id: 19644 #4CBC
+  en: |
+    Hey PₓEH000...what do you think it was--
+    the door to the light?
+
+  uk: |
+    Hey PₓEH000...what do you think it was--
+    the door to the light?
+
+  fr: |
+    Hey PₓEH000... qu'est-ce que tu penses que c'était--
+    la porte vers la lumière ?
+
+  gr: |
+    Hey PₓEH000...was meinst du, was es war--
+    die Tür zum Licht?
+
+  it: |
+    Ehi PₓEH000... cosa pensi che fosse...
+    la porta della luce?
+
+  sp: |
+    Hola PₓEH000... ¿qué crees que fue?
+    la puerta a la luz?
+
+- id: 19648 #4CC0
+  en: |
+    PₓEX100! PₓEH000!
+
+  uk: |
+    PₓEX100! PₓEH000!
+
+  fr: |
+    PₓEX100 ! PₓEH000 !
+
+  gr: |
+    PₓEX100! PₓEH000!
+
+  it: |
+    PₓEX100! PₓEH000!
+
+  sp: |
+    ¡PₓEX100! PₓEH000!
+

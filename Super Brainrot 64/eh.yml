@@ -1,0 +1,4334 @@
+- id: 16214 #3F56
+  en: |
+    BₓEX110 said NₓEX550´s in the dungeon.
+
+  uk: |
+    BₓEX110 said NₓEX550´s in the dungeon.
+
+  fr: |
+    BₓEX110 a dit NₓEX550 dans le donjon.
+
+  gr: |
+    BₓEX110 sagte NₓEX550 im Kerker.
+
+  it: |
+    BₓEX110 dice che NₓEX550 sono nel dungeon.
+
+  sp: |
+    BₓEX110 dijo que NₓEX550 está en el calabozo.
+
+- id: 16216 #3F58
+  en: |
+    PₓEX100!
+
+  uk: |
+    PₓEX100!
+
+  fr: |
+    PₓEX100 !
+
+  gr: |
+    PₓEX100!
+
+  it: |
+    PₓEX100!
+
+  sp: |
+    ¡PₓEX100!
+
+- id: 16217 #3F59
+  en: |
+    PₓEX020! PₓEX030!
+
+  uk: |
+    PₓEX020! PₓEX030!
+
+  fr: |
+    PₓEX020! PₓEX030!
+
+  gr: |
+    PₓEX020! PₓEX030!
+
+  it: |
+    PₓEX020! PₓEX030!
+
+  sp: |
+    PₓEX020! PₓEX030!
+
+- id: 16222 #3F5E
+  en: |
+    You can´t be PₓEH000?
+
+  uk: |
+    You can´t be PₓEH000?
+
+  fr: |
+    Vous ne pouvez pas être PₓEH000 ?
+
+  gr: |
+    Du kannst nicht PₓEH000 sein?
+
+  it: |
+    Non puoi essere PₓEH000?
+
+  sp: |
+    ¿No puedes ser PₓEH000?
+
+- id: 16223 #3F5F
+  en: |
+    PₓEH000?{:delay 6C 00}{:clear }...I defeated a PₓEH000 once.
+
+  uk: |
+    PₓEH000?{:delay 6C 00}{:clear }...I defeated a PₓEH000 once.
+
+  fr: |
+    PₓEH000?{:delay 6C 00}{:clear }...J'ai vaincu un PₓEH000 une fois.
+
+  gr: |
+    PₓEH000?{:delay 6C 00}{:clear }...Ich habe einmal einen PₓEH000 besiegt.
+
+  it: |
+    PₓEH000?{:delay 6C 00}{:clear }...Ho sconfitto un PₓEH000 una volta.
+
+  sp: |
+    ¿PₓEH000?{:delay 6C 00}{:clear }... Derroté a un PₓEH000 una vez.
+
+- id: 16231 #3F67
+  en: |
+    Gawrsh, I dunno.{:delay 76 00}{:clear }You just disappeared.{:delay 6C 00}{:clear }Then me and PₓEX020 had to
+    fight some Nobodies.
+
+  uk: |
+    Gawrsh, I dunno.{:delay 76 00}{:clear }You just disappeared.{:delay 6C 00}{:clear }Then me and PₓEX020 had to
+    fight some Nobodies.
+
+  fr: |
+    Gawrsh, je ne sais pas.{:delay 76 00}{:clear }Tu viens de disparaître.{:delay 6C 00}{:clear }Puis moi et PₓEX020 avons dû
+    combattre des Simili.
+
+  gr: |
+    Gawrsh, ich weiß nicht.{:delay 76 00}{:clear }Du bist einfach verschwunden.{:delay 6C 00}{:clear }Dann mussten ich und PₓEX020
+    Kämpfe gegen einige Niemande.
+
+  it: |
+    Cavolo, non lo so.{:delay 76 00}{:clear }Sei appena scomparso.{:delay 6C 00}{:clear }Allora io e PₓEX020 abbiamo dovuto
+    combattere alcuni Nessuno.
+
+  sp: |
+    Gawrsh, no lo sé.{:delay 76 00}{:clear }Acabas de desaparecer.{:delay 6C 00}{:clear }Entonces PₓEX020 y yo tuvimos que
+    luchar contra algunos don nadies.
+
+- id: 16233 #3F69
+  en: |
+    He said...{:delay 64 00}{:clear }he defeated PₓEH000...
+
+  uk: |
+    He said...{:delay 64 00}{:clear }he defeated PₓEH000...
+
+  fr: |
+    Il a dit...{:delay 64 00}{:clear }il a vaincu PₓEH000...
+
+  gr: |
+    Er sagte...{:delay 64 00}{:clear }er besiegte PₓEH000...
+
+  it: |
+    Ha detto...{:delay 64 00}{:clear }ha sconfitto PₓEH000...
+
+  sp: |
+    Dijo...{:delay 64 00}{:clear }él derrotó a PₓEH000...
+
+- id: 16236 #3F6C
+  en: |
+    But nobody could defeat PₓEH000.
+
+  uk: |
+    But nobody could defeat PₓEH000.
+
+  fr: |
+    Mais personne ne pouvait vaincre PₓEH000.
+
+  gr: |
+    Aber niemand konnte PₓEH000 besiegen.
+
+  it: |
+    Ma nessuno è riuscito a sconfiggere PₓEH000.
+
+  sp: |
+    Pero nadie pudo vencer a PₓEH000.
+
+- id: 16241 #3F71
+  en: |
+    You must be tired, PₓEX100.
+
+  uk: |
+    You must be tired, PₓEX100.
+
+  fr: |
+    Vous devez être fatigué, PₓEX100.
+
+  gr: |
+    Du musst müde sein, PₓEX100.
+
+  it: |
+    Devi essere stanco, PₓEX100.
+
+  sp: |
+    Debes estar cansado, PₓEX100.
+
+- id: 16243 #3F73
+  en: |
+    NₓEX550, you were great!
+
+  uk: |
+    NₓEX550, you were great!
+
+  fr: |
+    NₓEX550, tu as été génial !
+
+  gr: |
+    NₓEX550, du warst großartig!
+
+  it: |
+    NₓEX550, sei stato fantastico!
+
+  sp: |
+    NₓEX550, ¡estuviste genial!
+
+- id: 16245 #3F75
+  en: |
+    You are different, NₓEX550,{:delay 5A 00}{:clear }but I´m just glad you´re here!
+
+  uk: |
+    You are different, NₓEX550,{:delay 5A 00}{:clear }but I´m just glad you´re here!
+
+  fr: |
+    Vous êtes différent, NₓEX550,{:delay 5A 00}{:clear }mais je suis juste content que vous soyez là !
+
+  gr: |
+    Du bist anders, NₓEX550,{:delay 5A 00}{:clear }aber ich bin einfach froh, dass du hier bist!
+
+  it: |
+    Sei diverso, NₓEX550,{:delay 5A 00}{:clear }ma sono felice che tu sia qui!
+
+  sp: |
+    Eres diferente, NₓEX550,{:delay 5A 00}{:clear }¡pero me alegra que estés aquí!
+
+- id: 16246 #3F76
+  en: |
+    You and PₓEH000 never came home,
+    so I came looking for you.
+
+  uk: |
+    You and PₓEH000 never came home,
+    so I came looking for you.
+
+  fr: |
+    Toi et PₓEH000 n'êtes jamais rentrés à la maison,
+    alors je suis venu te chercher.
+
+  gr: |
+    Du und PₓEH000 seid nie nach Hause gekommen,
+    Also bin ich gekommen, um dich zu suchen.
+
+  it: |
+    Tu e PₓEH000 non siete mai tornati a casa,
+    così sono venuto a cercarti.
+
+  sp: |
+    Tú y PₓEH000 nunca volvieron a casa.
+    entonces vine a buscarte.
+
+- id: 16251 #3F7B
+  en: |
+    But you saved NₓEX550, right?{:delay 5D 00}{:clear } {:delay 3C 00}{:clear }I have to be grateful for that...{:delay 6B 00}{:clear } {:delay 4A 00}{:clear }Thanks.
+
+  uk: |
+    But you saved NₓEX550, right?{:delay 5D 00}{:clear } {:delay 3C 00}{:clear }I have to be grateful for that...{:delay 6B 00}{:clear } {:delay 4A 00}{:clear }Thanks.
+
+  fr: |
+    Mais vous avez économisé NₓEX550, n'est-ce pas ?{:delay 5D 00}{:clear } {:delay 3C 00}{:clear }Je dois en être reconnaissant...{:delay 6B 00}{:clear } {:delay 4A 00}{:clear }Merci.
+
+  gr: |
+    Aber Sie haben NₓEX550 gespart, oder?{:delay 5D 00}{:clear } {:delay 3C 00}{:clear }Dafür muss ich dankbar sein...{:delay 6B 00}{:clear } {:delay 4A 00}{:clear }Danke.
+
+  it: |
+    Ma hai risparmiato NₓEX550, giusto?{:delay 5D 00}{:clear } {:delay 3C 00}{:clear }Devo esserti grato...{:delay 6B 00}{:clear } {:delay 4A 00}{:clear }Grazie.
+
+  sp: |
+    Pero guardaste NₓEX550, ¿verdad? {:delay 5D 00}{:clear } {:delay 3C 00}{:clear }Tengo que estar agradecido por eso...{:delay 6B 00}{:clear } {:delay 4A 00}{:clear }Gracias.
+
+- id: 16252 #3F7C
+  en: |
+    PₓEH000, don´t go!
+
+  uk: |
+    PₓEH000, don´t go!
+
+  fr: |
+    PₓEH000, n'y va pas !
+
+  gr: |
+    PₓEH000, geh nicht!
+
+  it: |
+    PₓEH000, non andare!
+
+  sp: |
+    PₓEH000, ¡no te vayas!
+
+- id: 16254 #3F7E
+  en: |
+    NₓEX550, what did you just say?
+
+  uk: |
+    NₓEX550, what did you just say?
+
+  fr: |
+    NₓEX550, qu'est-ce que tu viens de dire ?
+
+  gr: |
+    NₓEX550, was hast du gerade gesagt?
+
+  it: |
+    NₓEX550, cosa hai appena detto?
+
+  sp: |
+    NₓEX550, ¿qué acabas de decir?
+
+- id: 16255 #3F7F
+  en: |
+    PₓEH000.
+
+  uk: |
+    PₓEH000.
+
+  fr: |
+    PₓEH000.
+
+  gr: |
+    PₓEH000.
+
+  it: |
+    PₓEH000.
+
+  sp: |
+    PₓEH000.
+
+- id: 16257 #3F81
+  en: |
+    PₓEX100, come here. Say something to him.
+
+  uk: |
+    PₓEX100, come here. Say something to him.
+
+  fr: |
+    PₓEX100, viens ici. Dis-lui quelque chose.
+
+  gr: |
+    PₓEX100, komm her. Sag ihm etwas.
+
+  it: |
+    PₓEX100, vieni qui. Digli qualcosa.
+
+  sp: |
+    PₓEX100, ven aquí. Dile algo.
+
+- id: 16260 #3F84
+  en: |
+    PₓEH000...
+
+  uk: |
+    PₓEH000...
+
+  fr: |
+    PₓEH000...
+
+  gr: |
+    PₓEH000...
+
+  it: |
+    PₓEH000...
+
+  sp: |
+    PₓEH000...
+
+- id: 16261 #3F85
+  en: |
+    It´s PₓEH000. PₓEH000´s here...
+
+  uk: |
+    It´s PₓEH000. PₓEH000´s here...
+
+  fr: |
+    C'est PₓEH000. Les PₓEH000 sont là...
+
+  gr: |
+    Es ist PₓEH000. PₓEH000 sind hier...
+
+  it: |
+    Sono PₓEH000. PₓEH000 è qui...
+
+  sp: |
+    Es PₓEH000. PₓEH000 está aquí...
+
+- id: 16263 #3F87
+  en: |
+    C´mon, PₓEX100. You´ve got to pull it together.
+
+  uk: |
+    C´mon, PₓEX100. You´ve got to pull it together.
+
+  fr: |
+    Allez, PₓEX100. Vous devez le rassembler.
+
+  gr: |
+    Komm schon, PₓEX100. Du musst es zusammenkriegen.
+
+  it: |
+    Avanti, PₓEX100. Devi rimettere insieme le cose.
+
+  sp: |
+    Vamos, PₓEX100. Tienes que recomponerlo.
+
+- id: 16268 #3F8C
+  en: |
+    Those clues we kept finding.
+    That musta been PₓEH000.
+
+  uk: |
+    Those clues we kept finding.
+    That musta been PₓEH000.
+
+  fr: |
+    Ces indices que nous avons continué à trouver.
+    Cela devait être PₓEH000.
+
+  gr: |
+    Diese Hinweise fanden wir immer wieder.
+    Das müssen PₓEH000 gewesen sein.
+
+  it: |
+    Quegli indizi che continuavamo a trovare.
+    Dev'essere stato PₓEH000.
+
+  sp: |
+    Esas pistas las seguimos encontrando.
+    Eso debe ser PₓEH000.
+
+- id: 16269 #3F8D
+  en: |
+    I was starting to worry you guys weren´t
+    ever gonna catch on.{:delay 9C 00}{:clear } {:delay 3C 00}{:clear }PₓEX100 never did pick the brightest friends.
+
+  uk: |
+    I was starting to worry you guys weren´t
+    ever gonna catch on.{:delay 9C 00}{:clear } {:delay 3C 00}{:clear }PₓEX100 never did pick the brightest friends.
+
+  fr: |
+    Je commençais à m'inquiéter que vous ne l'étiez pas
+    je ne vais jamais comprendre.{:delay 9C 00}{:clear } {:delay 3C 00}{:clear }PₓEX100 n'a jamais choisi les amis les plus brillants.
+
+  gr: |
+    Ich begann mir Sorgen zu machen, ihr seid es nicht
+    Ich werde mich jemals durchsetzen.{:delay 9C 00}{:clear } {:delay 3C 00}{:clear }PₓEX100 habe nie die klügsten Freunde ausgewählt.
+
+  it: |
+    Stavo iniziando a temere che voi ragazzi non lo foste
+    riuscirò mai a prendere piede.{:delay 9C 00}{:clear } {:delay 3C 00}{:clear }PₓEX100 non ho mai scelto gli amici più brillanti.
+
+  sp: |
+    Estaba empezando a preocuparme de que ustedes no lo estuvieran
+    alguna vez me daré cuenta.{:delay 9C 00}{:clear } {:delay 3C 00}{:clear }PₓEX100 nunca eligió a los amigos más brillantes.
+
+- id: 16276 #3F94
+  en: |
+    You´re still PₓEH000, no matter what!
+
+  uk: |
+    You´re still PₓEH000, no matter what!
+
+  fr: |
+    Vous êtes toujours PₓEH000, quoi qu’il arrive !
+
+  gr: |
+    Du bist immer noch PₓEH000, egal was passiert!
+
+  it: |
+    Sei ancora PₓEH000, qualunque cosa accada!
+
+  sp: |
+    ¡Sigues siendo PₓEH000, pase lo que pase!
+
+- id: 16291 #3FA3
+  en: |
+    PₓEX100! Where are you?
+
+  uk: |
+    PₓEX100! Where are you?
+
+  fr: |
+    PₓEX100 ! Où es-tu?
+
+  gr: |
+    PₓEX100! Wo bist du?
+
+  it: |
+    PₓEX100! Dove sei?
+
+  sp: |
+    ¡PₓEX100! ¿Dónde estás?
+
+- id: 16292 #3FA4
+  en: |
+    PₓEX100, answer me!
+
+  uk: |
+    PₓEX100, answer me!
+
+  fr: |
+    PₓEX100, réponds-moi !
+
+  gr: |
+    PₓEX100, antworte mir!
+
+  it: |
+    PₓEX100, rispondimi!
+
+  sp: |
+    PₓEX100, respóndeme!
+
+- id: 16294 #3FA6
+  en: |
+    Where´s BₓEX170?
+
+  uk: |
+    Where´s BₓEX170?
+
+  fr: |
+    Où est le BₓEX170 ?
+
+  gr: |
+    Wo ist BₓEX170?
+
+  it: |
+    Dov'è il BₓEX170?
+
+  sp: |
+    ¿Dónde está BₓEX170?
+
+- id: 16297 #3FA9
+  en: |
+    BₓEX170! No!
+
+  uk: |
+    BₓEX170! No!
+
+  fr: |
+    BₓEX170 ! Non!
+
+  gr: |
+    BₓEX170! NEIN!
+
+  it: |
+    BₓEX170! NO!
+
+  sp: |
+    BₓEX170! ¡No!
+
+- id: 16299 #3FAB
+  en: |
+    BₓEX170! Don´t!
+
+  uk: |
+    BₓEX170! Don´t!
+
+  fr: |
+    BₓEX170 ! Ne le faites pas!
+
+  gr: |
+    BₓEX170! Nicht!
+
+  it: |
+    BₓEX170! Non!
+
+  sp: |
+    BₓEX170! ¡No!
+
+- id: 16304 #3FB0
+  en: |
+    BₓEX170! You can´t hide from us!
+
+  uk: |
+    BₓEX170! You can´t hide from us!
+
+  fr: |
+    BₓEX170 ! Vous ne pouvez pas nous cacher !
+
+  gr: |
+    BₓEX170! Du kannst dich nicht vor uns verstecken!
+
+  it: |
+    BₓEX170! Non puoi nasconderti da noi!
+
+  sp: |
+    BₓEX170! ¡No puedes esconderte de nosotros!
+
+- id: 16309 #3FB5
+  en: |
+    Let´s go. BₓEX170 must be inside.
+
+  uk: |
+    Let´s go. BₓEX170 must be inside.
+
+  fr: |
+    Allons-y. Le BₓEX170 doit être à l’intérieur.
+
+  gr: |
+    Lass uns gehen. BₓEX170 muss drin sein.
+
+  it: |
+    Andiamo. BₓEX170 deve essere all'interno.
+
+  sp: |
+    Vamos. BₓEX170 debe estar dentro.
+
+- id: 16312 #3FB8
+  en: |
+    Once we go through, there´s
+    no turning back.{:delay 87 00}{:clear }{:delay 36 00}It´s victory...or oblivion.{:delay 8E 00}{:clear }{:delay 46 00}So, PₓEX100...are you ready?
+
+  uk: |
+    Once we go through, there´s
+    no turning back.{:delay 87 00}{:clear }{:delay 36 00}It´s victory...or oblivion.{:delay 8E 00}{:clear }{:delay 46 00}So, PₓEX100...are you ready?
+
+  fr: |
+    Une fois que nous avons traversé, il y a
+    pas de retour en arrière.{:delay 87 00}{:clear }{:delay 36 00}C'est la victoire... ou l'oubli.{:delay 8E 00}{:clear }{:delay 46 00}Alors, PₓEX100...êtes-vous prêt ?
+
+  gr: |
+    Sobald wir durch sind, gibt es
+    Kein Zurück.{:delay 87 00}{:clear }{:delay 36 00}Es ist Sieg ... oder Vergessenheit.{:delay 8E 00}{:clear }{:delay 46 00}Also, PₓEX100 ... bist du bereit?
+
+  it: |
+    Una volta che avremo attraversato, ci sarà
+    non si torna indietro.{:delay 87 00}{:clear }{:delay 36 00}È la vittoria... o l'oblio.{:delay 8E 00}{:clear }{:delay 46 00}Allora, PₓEX100...sei pronto?
+
+  sp: |
+    Una vez que pasamos, hay
+    no hay vuelta atrás.{:delay 87 00}{:clear }{:delay 36 00}Es la victoria... o el olvido.{:delay 8E 00}{:clear }{:delay 46 00}Entonces, PₓEX100...¿estás listo?
+
+- id: 16313 #3FB9
+  en: |
+    Get ready, BₓEX170!{:delay 60 00}{:clear }It all ends here!
+
+  uk: |
+    Get ready, BₓEX170!{:delay 60 00}{:clear }It all ends here!
+
+  fr: |
+    Préparez-vous, BₓEX170 !{:delay 60 00}{:clear }Tout se termine ici !
+
+  gr: |
+    Machen Sie sich bereit, BₓEX170!{:delay 60 00}{:clear }Hier endet alles!
+
+  it: |
+    Preparati, BₓEX170!{:delay 60 00}{:clear }Finisce tutto qui!
+
+  sp: |
+    ¡Prepárate, BₓEX170!{:delay 60 00}{:clear }¡Todo termina aquí!
+
+- id: 16320 #3FC0
+  en: |
+    BₓEX170.{:delay 5E 00}{:clear }There´s more to a heart
+    than just anger or hate.{:delay B0 00}{:clear }It´s full of all kinds of feelings.{:delay 5E 00}{:clear } {:delay 60 00}{:clear }Don´t you remember?
+
+  uk: |
+    BₓEX170.{:delay 5E 00}{:clear }There´s more to a heart
+    than just anger or hate.{:delay B0 00}{:clear }It´s full of all kinds of feelings.{:delay 5E 00}{:clear } {:delay 60 00}{:clear }Don´t you remember?
+
+  fr: |
+    BₓEX170.{:delay 5E 00}{:clear }Il y a plus dans un cœur
+    que de la colère ou de la haine.{:delay B0 00}{:clear }C'est plein de toutes sortes de sentiments.{:delay 5E 00}{:clear } {:delay 60 00}{:clear }Tu ne te souviens pas ?
+
+  gr: |
+    BₓEX170.{:delay 5E 00}{:clear }In einem Herzen steckt mehr
+    als nur Wut oder Hass.{:delay B0 00}{:clear }Es ist voller Gefühle aller Art.{:delay 5E 00}{:clear } {:delay 60 00}{:clear }Erinnerst du dich nicht?
+
+  it: |
+    BₓEX170.{:delay 5E 00}{:clear }C'è di più in un cuore
+    oltre alla semplice rabbia o odio.{:delay B0 00}{:clear }È pieno di tutti i tipi di sentimenti.{:delay 5E 00}{:clear } {:delay 60 00}{:clear }Non ricordi?
+
+  sp: |
+    BₓEX170.{:delay 5E 00}{:clear }Hay más en un corazón
+    que solo ira u odio.{:delay B0 00}{:clear }Está lleno de todo tipo de sentimientos.{:delay 5E 00}{:clear } {:delay 60 00}{:clear }¿No te acuerdas?
+
+- id: 16325 #3FC5
+  en: |
+    PₓEH000!
+
+  uk: |
+    PₓEH000!
+
+  fr: |
+    PₓEH000 !
+
+  gr: |
+    PₓEH000!
+
+  it: |
+    PₓEH000!
+
+  sp: |
+    PₓEH000!
+
+- id: 16330 #3FCA
+  en: |
+    You don´t belong in the dark
+    realm anymore, PₓEH000.
+
+  uk: |
+    You don´t belong in the dark
+    realm anymore, PₓEH000.
+
+  fr: |
+    Tu n'as pas ta place dans le noir
+    royaume, PₓEH000.
+
+  gr: |
+    Du gehörst nicht in die Dunkelheit
+    Reich mehr, PₓEH000.
+
+  it: |
+    Non appartieni all'oscurità
+    regno più, PₓEH000.
+
+  sp: |
+    No perteneces a la oscuridad
+    reino ya, PₓEH000.
+
+- id: 16337 #3FD1
+  en: |
+    Thank you, NₓEX621.
+
+  uk: |
+    Thank you, NₓEX621.
+
+  fr: |
+    Merci, NₓEX621.
+
+  gr: |
+    Vielen Dank, NₓEX621.
+
+  it: |
+    Grazie, NₓEX621.
+
+  sp: |
+    Gracias, NₓEX621.
+
+- id: 16349 #3FDD
+  en: |
+    Right.{:delay 5C 00}{:clear }Anytime PₓEX100 and NₓEX550 are together.
+
+  uk: |
+    Right.{:delay 5C 00}{:clear }Anytime PₓEX100 and NₓEX550 are together.
+
+  fr: |
+    À droite.{:delay 5C 00}{:clear }À tout moment, PₓEX100 et NₓEX550 sont ensemble.
+
+  gr: |
+    Richtig.{:delay 5C 00}{:clear }Jedes Mal, wenn PₓEX100 und NₓEX550 zusammen sind.
+
+  it: |
+    Giusto.{:delay 5C 00}PROT1__In qualsiasi momento PₓEX100 e NₓEX550 sono insieme.
+
+  sp: |
+    Derecha.{:delay 5C 00}{:clear }Cada vez que PₓEX100 y NₓEX550 estén juntos.
+
+- id: 16350 #3FDE
+  en: |
+    We´ll be together every day.
+    Right, PₓEX100?
+
+  uk: |
+    We´ll be together every day.
+    Right, PₓEX100?
+
+  fr: |
+    Nous serons ensemble tous les jours.
+    C'est vrai, PₓEX100 ?
+
+  gr: |
+    Wir werden jeden Tag zusammen sein.
+    Richtig, PₓEX100?
+
+  it: |
+    Staremo insieme ogni giorno.
+    Giusto, PₓEX100?
+
+  sp: |
+    Estaremos juntos todos los días.
+    ¿Verdad, PₓEX100?
+
+- id: 16355 #3FE3
+  en: |
+    PₓEH000... C´mon.
+
+  uk: |
+    PₓEH000... C´mon.
+
+  fr: |
+    PₓEH000... Allez.
+
+  gr: |
+    PₓEH000... Komm schon.
+
+  it: |
+    PₓEH000... Andiamo.
+
+  sp: |
+    PₓEH000... Vamos.
+
+- id: 16357 #3FE5
+  en: |
+    PₓEX100! PₓEH000!
+
+  uk: |
+    PₓEX100! PₓEH000!
+
+  fr: |
+    PₓEX100 ! PₓEH000 !
+
+  gr: |
+    PₓEX100! PₓEH000!
+
+  it: |
+    PₓEX100! PₓEH000!
+
+  sp: |
+    ¡PₓEX100! PₓEH000!
+
+- id: 16359 #3FE7
+  en: |
+    PₓEH000!
+
+  uk: |
+    PₓEH000!
+
+  fr: |
+    PₓEH000 !
+
+  gr: |
+    PₓEH000!
+
+  it: |
+    PₓEH000!
+
+  sp: |
+    PₓEH000!
+
+- id: 16360 #3FE8
+  en: |
+    PₓEX100!
+
+  uk: |
+    PₓEX100!
+
+  fr: |
+    PₓEX100 !
+
+  gr: |
+    PₓEX100!
+
+  it: |
+    PₓEX100!
+
+  sp: |
+    ¡PₓEX100!
+
+- id: 16362 #3FEA
+  en: |
+    You´re right, light and darkness are eternal.{:delay F6 00}{:clear }Nothing probably goes on forever, too.{:delay 8A 00}{:clear } {:delay 3C 00}{:clear }But guess what, BₓEX170?
+
+  uk: |
+    You´re right, light and darkness are eternal.{:delay F6 00}{:clear }Nothing probably goes on forever, too.{:delay 8A 00}{:clear } {:delay 3C 00}{:clear }But guess what, BₓEX170?
+
+  fr: |
+    Vous avez raison, la lumière et les ténèbres sont éternelles.{:delay F6 00}{:clear }Rien ne dure probablement éternellement non plus.{:delay 8A 00}{:clear } {:delay 3C 00}{:clear }Mais devinez quoi, BₓEX170 ?
+
+  gr: |
+    Du hast recht, Licht und Dunkelheit sind ewig.{:delay F6 00}{:clear }Wahrscheinlich geht auch nichts ewig so.{:delay 8A 00}{:clear } {:delay 3C 00}{:clear }Aber wissen Sie was, BₓEX170?
+
+  it: |
+    Hai ragione, la luce e l'oscurità sono eterne.{:delay F6 00}{:clear }Probabilmente anche niente dura per sempre.{:delay 8A 00}{:clear } {:delay 3C 00}{:clear }Ma indovina un po', BₓEX170?
+
+  sp: |
+    Tienes razón, la luz y la oscuridad son eternas.{:delay F6 00}{:clear }Probablemente nada dura para siempre también.{:delay 8A 00}{:clear } {:delay 3C 00}{:clear }Pero adivina qué, ¿BₓEX170?
+
+- id: 16367 #3FEF
+  en: |
+    {:delay 6D 00}{:clear }PₓEX100...{:delay 77 00}{:clear }I can´t...
+
+  uk: |
+    {:delay 6D 00}{:clear }PₓEX100...{:delay 77 00}{:clear }I can´t...
+
+  fr: |
+    {:delay 6D 00}{:clear }PₓEX100...{:delay 77 00}{:clear }Je ne peux pas...
+
+  gr: |
+    {:delay 6D 00}{:clear }PₓEX100...{:delay 77 00}{:clear }Ich kann nicht...
+
+  it: |
+    {:delay 6D 00}{:clear }PₓEX100...{:delay 77 00}{:clear }Non posso...
+
+  sp: |
+    {:delay 6D 00}{:clear }PₓEX100...{:delay 77 00}{:clear }No puedo...
+
+- id: 16370 #3FF2
+  en: |
+    Aw, c´mon, PₓEH000.{:delay 6C 00}{:clear }You´ve been hanging out
+    in darkness too long.{:delay 72 00}{:clear } {:delay 45 00}{:clear }You gotta try and think positive!
+
+  uk: |
+    Aw, c´mon, PₓEH000.{:delay 6C 00}{:clear }You´ve been hanging out
+    in darkness too long.{:delay 72 00}{:clear } {:delay 45 00}{:clear }You gotta try and think positive!
+
+  fr: |
+    Oh, allez, PₓEH000.{:delay 6C 00}{:clear }Vous traîniez ensemble
+    dans l'obscurité trop longtemps.{:delay 72 00}{:clear } {:delay 45 00}{:clear }Tu dois essayer de penser positif !
+
+  gr: |
+    Ach, komm schon, PₓEH000.{:delay 6C 00}{:clear }Du hast rumgehangen
+    zu lange in der Dunkelheit.{:delay 72 00}{:clear } {:delay 45 00}{:clear }Du musst versuchen, positiv zu denken!
+
+  it: |
+    Oh, andiamo, PₓEH000.{:delay 6C 00}{:clear }Sei stato in giro
+    nell'oscurità troppo a lungo.{:delay 72 00}{:clear } {:delay 45 00}{:clear }Devi provare a pensare positivo!
+
+  sp: |
+    Oh, vamos, PₓEH000.{:delay 6C 00}{:clear }Has estado pasando el rato
+    en la oscuridad demasiado tiempo.{:delay 72 00}{:clear } {:delay 45 00}{:clear }¡Tienes que intentar pensar en positivo!
+
+- id: 16371 #3FF3
+  en: |
+    PₓEX100?
+
+  uk: |
+    PₓEX100?
+
+  fr: |
+    PₓEX100 ?
+
+  gr: |
+    PₓEX100?
+
+  it: |
+    PₓEX100?
+
+  sp: |
+    ¿PₓEX100?
+
+- id: 16379 #3FFB
+  en: |
+    PₓEH000--look.{:delay 72 00}{:clear }What´s that light?
+
+  uk: |
+    PₓEH000--look.{:delay 72 00}{:clear }What´s that light?
+
+  fr: |
+    PₓEH000--regardez.{:delay 72 00}{:clear }Quelle est cette lumière ?
+
+  gr: |
+    PₓEH000--schau.{:delay 72 00}{:clear }Was ist das für ein Licht?
+
+  it: |
+    PₓEH000--guarda.{:delay 72 00}{:clear }Cos'è quella luce?
+
+  sp: |
+    PₓEH000--look.{:delay 72 00}{:clear }¿Qué es esa luz?
+
+- id: 16390 #4006
+  en: |
+    PₓEX100... You´ve done well.
+
+  uk: |
+    PₓEX100... You´ve done well.
+
+  fr: |
+    PₓEX100... Vous avez bien fait.
+
+  gr: |
+    PₓEX100... Das hast du gut gemacht.
+
+  it: |
+    PₓEX100... Hai fatto bene.
+
+  sp: |
+    PₓEX100... Lo has hecho bien.
+
+- id: 16391 #4007
+  en: |
+    Where´s NₓEX550?
+
+  uk: |
+    Where´s NₓEX550?
+
+  fr: |
+    Où est le NₓEX550 ?
+
+  gr: |
+    Wo ist NₓEX550?
+
+  it: |
+    Dov'è NₓEX550?
+
+  sp: |
+    ¿Dónde está NₓEX550?
+
+- id: 16401 #4011
+  en: |
+    PₓEX100!
+
+  uk: |
+    PₓEX100!
+
+  fr: |
+    PₓEX100 !
+
+  gr: |
+    PₓEX100!
+
+  it: |
+    PₓEX100!
+
+  sp: |
+    ¡PₓEX100!
+
+- id: 16402 #4012
+  en: |
+    PₓEX100! It´s really you!
+
+  uk: |
+    PₓEX100! It´s really you!
+
+  fr: |
+    PₓEX100 ! C'est vraiment toi !
+
+  gr: |
+    PₓEX100! Das bist wirklich du!
+
+  it: |
+    PₓEX100! Sei proprio tu!
+
+  sp: |
+    ¡PₓEX100! ¡Eres realmente tú!
+
+- id: 16403 #4013
+  en: |
+    NₓEX550!
+
+  uk: |
+    NₓEX550!
+
+  fr: |
+    NₓEX550 !
+
+  gr: |
+    NₓEX550!
+
+  it: |
+    NₓEX550!
+
+  sp: |
+    ¡NₓEX550!
+
+- id: 16404 #4014
+  en: |
+    You leave PₓEX100 alone!
+
+  uk: |
+    You leave PₓEX100 alone!
+
+  fr: |
+    Vous laissez le PₓEX100 tranquille !
+
+  gr: |
+    Lassen Sie PₓEX100 in Ruhe!
+
+  it: |
+    Lascia stare PₓEX100!
+
+  sp: |
+    ¡Dejas en paz a PₓEX100!
+
+- id: 16405 #4015
+  en: |
+    PₓEX100--!
+
+  uk: |
+    PₓEX100--!
+
+  fr: |
+    PₓEX100--!
+
+  gr: |
+    PₓEX100--!
+
+  it: |
+    PₓEX100--!
+
+  sp: |
+    PₓEX100--!
+
+- id: 16408 #4018
+  en: |
+    You know PₓEX100´s completely
+    hopeless without us!{:delay A0 00}{:clear }{:delay 1E 00}{:clear }C´mon, PₓEH000!
+
+  uk: |
+    You know PₓEX100´s completely
+    hopeless without us!{:delay A0 00}{:clear }{:delay 1E 00}{:clear }C´mon, PₓEH000!
+
+  fr: |
+    Vous connaissez parfaitement les PₓEX100
+    sans espoir sans nous !{:delay A0 00}{:clear }{:delay 1E 00}{:clear }Allez, PₓEH000 !
+
+  gr: |
+    Sie kennen die PₓEX100 vollkommen
+    hoffnungslos ohne uns!{:delay A0 00}{:clear }{:delay 1E 00}{:clear }Komm schon, PₓEH000!
+
+  it: |
+    Conosci completamente il PₓEX100
+    senza speranza senza di noi!{:delay A0 00}{:clear }{:delay 1E 00}{:clear }Dai, PₓEH000!
+
+  sp: |
+    Conoces completamente los PₓEX100
+    ¡Sin esperanza sin nosotros!{:delay A0 00}{:clear }{:delay 1E 00}{:clear }¡Vamos, PₓEH000!
+
+- id: 16410 #401A
+  en: |
+    Why, NₓEX760...{:delay 46 00}{:clear }{:delay 28 00}{:clear }this castle is perfect.{:delay A0 00}{:clear }{:delay 3C 00}{:clear }Perhaps we should...acquire it.
+
+  uk: |
+    Why, NₓEX760...{:delay 46 00}{:clear }{:delay 28 00}{:clear }this castle is perfect.{:delay A0 00}{:clear }{:delay 3C 00}{:clear }Perhaps we should...acquire it.
+
+  fr: |
+    Eh bien, NₓEX760...{:delay 46 00}{:clear }{:delay 28 00}{:clear }ce château est parfait.{:delay A0 00}{:clear }{:delay 3C 00}{:clear }Peut-être devrions-nous... l'acquérir.
+
+  gr: |
+    Naja, NₓEX760...{:delay 46 00}{:clear }{:delay 28 00}{:clear }dieses Schloss ist perfekt.{:delay A0 00}{:clear }{:delay 3C 00}{:clear }Vielleicht sollten wir...es erwerben.
+
+  it: |
+    Perché, NₓEX760...{:delay 46 00}{:clear }{:delay 28 00}{:clear }questo castello è perfetto.{:delay A0 00}{:clear }{:delay 3C 00}{:clear }Forse dovremmo...acquistarlo.
+
+  sp: |
+    Vaya, NₓEX760...{:delay 46 00}{:clear }{:delay 28 00}{:clear }este castillo es perfecto.{:delay A0 00}{:clear }{:delay 3C 00}{:clear }Quizás deberíamos...adquirirlo.
+
+- id: 16418 #4022
+  en: |
+    PₓEX100! PₓEX110!
+
+  uk: |
+    PₓEX100! PₓEX110!
+
+  fr: |
+    PₓEX100 ! PₓEX110!
+
+  gr: |
+    PₓEX100! PₓEX110!
+
+  it: |
+    PₓEX100! PₓEX110!
+
+  sp: |
+    ¡PₓEX100! PₓEX110!
+
+- id: 16419 #4023
+  en: |
+    PₓEX110?
+
+  uk: |
+    PₓEX110?
+
+  fr: |
+    PₓEX110 ?
+
+  gr: |
+    PₓEX110?
+
+  it: |
+    PₓEX110?
+
+  sp: |
+    ¿PₓEX110?
+
+- id: 16420 #4024
+  en: |
+    Hey, did he just call me PₓEX110?
+
+  uk: |
+    Hey, did he just call me PₓEX110?
+
+  fr: |
+    Hé, est-ce qu'il vient de m'appeler PₓEX110 ?
+
+  gr: |
+    Hey, hat er mich gerade PₓEX110 genannt?
+
+  it: |
+    Ehi, mi ha appena chiamato PₓEX110?
+
+  sp: |
+    Oye, ¿me acaba de llamar PₓEX110?
+
+- id: 16425 #4029
+  en: |
+    Why did you call me PₓEX110?
+
+  uk: |
+    Why did you call me PₓEX110?
+
+  fr: |
+    Pourquoi m'as-tu appelé PₓEX110 ?
+
+  gr: |
+    Warum hast du mich PₓEX110 genannt?
+
+  it: |
+    Perché mi hai chiamato PₓEX110?
+
+  sp: |
+    ¿Por qué me llamaste PₓEX110?
+
+- id: 16428 #402C
+  en: |
+    PₓEX100! It´s NₓEX550!
+
+  uk: |
+    PₓEX100! It´s NₓEX550!
+
+  fr: |
+    PₓEX100 ! C'est du NₓEX550 !
+
+  gr: |
+    PₓEX100! Es ist NₓEX550!
+
+  it: |
+    PₓEX100! È NₓEX550!
+
+  sp: |
+    ¡PₓEX100! ¡Es NₓEX550!
+
+- id: 16430 #402E
+  en: |
+    PₓEX100 and PₓEH000 are together.
+    We have no part to play here.
+
+  uk: |
+    PₓEX100 and PₓEH000 are together.
+    We have no part to play here.
+
+  fr: |
+    PₓEX100 et PₓEH000 sont ensemble.
+    Nous n’avons aucun rôle à jouer ici.
+
+  gr: |
+    PₓEX100 und PₓEH000 sind zusammen.
+    Wir spielen hier keine Rolle.
+
+  it: |
+    PₓEX100 e PₓEH000 sono insieme.
+    Non abbiamo alcun ruolo da svolgere qui.
+
+  sp: |
+    PₓEX100 y PₓEH000 están juntos.
+    No tenemos ningún papel que desempeñar aquí.
+
+- id: 16431 #402F
+  en: |
+    Gee, I wonder if PₓEH000 will
+    ever change back...
+
+  uk: |
+    Gee, I wonder if PₓEH000 will
+    ever change back...
+
+  fr: |
+    Eh bien, je me demande si PₓEH000 le fera
+    jamais changer en arrière...
+
+  gr: |
+    Mensch, ich frage mich, ob PₓEH000 das tun wird
+    jemals wieder ändern ...
+
+  it: |
+    Cavolo, mi chiedo se PₓEH000 lo farà
+    mai tornare indietro...
+
+  sp: |
+    Vaya, me pregunto si PₓEH000
+    volver a cambiar...
+
+- id: 16432 #4030
+  en: |
+    PₓEH000 chose that form so he could
+    use the power of darkness. {:delay F0 00}{:clear }{:delay 1E 00}{:clear }It won´t be easy.
+
+  uk: |
+    PₓEH000 chose that form so he could
+    use the power of darkness. {:delay F0 00}{:clear }{:delay 1E 00}{:clear }It won´t be easy.
+
+  fr: |
+    PₓEH000 a choisi cette forme pour pouvoir
+    utilisez le pouvoir des ténèbres. {:delay F0 00}{:clear }{:delay 1E 00}{:clear }Ce ne sera pas facile.
+
+  gr: |
+    PₓEH000 wählte diese Form, damit er es konnte
+    Nutze die Macht der Dunkelheit. {:delay F0 00}{:clear }{:delay 1E 00}{:clear }Es wird nicht einfach sein.
+
+  it: |
+    PₓEH000 ha scelto quella forma così poteva
+    utilizzare il potere dell'oscurità. {:delay F0 00}{:clear }{:delay 1E 00}{:clear }Non sarà facile.
+
+  sp: |
+    PₓEH000 eligió esa forma para poder
+    Usa el poder de las tinieblas. {:delay F0 00}{:clear }{:delay 1E 00}{:clear }No será fácil.
+
+- id: 16433 #4031
+  en: |
+    NₓEX550, we´re on our way!
+
+  uk: |
+    NₓEX550, we´re on our way!
+
+  fr: |
+    NₓEX550, nous sommes en route !
+
+  gr: |
+    NₓEX550, wir sind unterwegs!
+
+  it: |
+    NₓEX550, stiamo arrivando!
+
+  sp: |
+    NₓEX550, ¡estamos en camino!
+
+- id: 16435 #4033
+  en: |
+    BₓEX170. Is Kingdom Hearts ready?
+
+  uk: |
+    BₓEX170. Is Kingdom Hearts ready?
+
+  fr: |
+    BₓEX170. Kingdom Hearts est-il prêt ?
+
+  gr: |
+    BₓEX170. Ist Kingdom Hearts bereit?
+
+  it: |
+    BₓEX170. Kingdom Hearts è pronto?
+
+  sp: |
+    BₓEX170. ¿Está listo Kingdom Hearts?
+
+- id: 16449 #4041
+  en: |
+    It´s the King and NₓEX630--{:delay 47 00}{:clear }{:delay 13 00}{:clear }I mean, NₓEX930.{:delay 96 00}{:clear }{:delay 20 00}{:clear }They must be higher up. We better hurry.
+
+  uk: |
+    It´s the King and NₓEX630--{:delay 47 00}{:clear }{:delay 13 00}{:clear }I mean, NₓEX930.{:delay 96 00}{:clear }{:delay 20 00}{:clear }They must be higher up. We better hurry.
+
+  fr: |
+    C'est le roi et NₓEX630--{:delay 47 00}{:clear }{:delay 13 00}{:clear }Je veux dire, NₓEX930.{:delay 96 00}{:clear }{:delay 20 00}{:clear }Ils doivent être plus haut. Nous ferions mieux de nous dépêcher.
+
+  gr: |
+    Es ist der König und NₓEX630--{:delay 47 00}{:clear }{:delay 13 00}{:clear }Ich meine, NₓEX930.{:delay 96 00}{:clear }{:delay 20 00}{:clear }Sie müssen höher sein. Wir sollten uns besser beeilen.
+
+  it: |
+    Sono il Re e NₓEX630--{:delay 47 00}{:clear }{:delay 13 00}{:clear }Voglio dire, NₓEX930.{:delay 96 00}{:clear }{:delay 20 00}{:clear }Devono essere più in alto. È meglio sbrigarci.
+
+  sp: |
+    Es el Rey y NₓEX630--{:delay 47 00}{:clear }{:delay 13 00}{:clear }O sea, NₓEX930.{:delay 96 00}{:clear }{:delay 20 00}{:clear }Deben estar más arriba. Será mejor que nos demos prisa.
+
+- id: 16452 #4044
+  en: |
+    How could you...PₓEX110...
+
+  uk: |
+    How could you...PₓEX110...
+
+  fr: |
+    Comment as-tu pu...PₓEX110...
+
+  gr: |
+    Wie konntest du...PₓEX110...
+
+  it: |
+    Come hai potuto...PₓEX110...
+
+  sp: |
+    ¿Cómo pudiste...PₓEX110...?
+
+- id: 16456 #4048
+  en: |
+    PₓEX100! PₓEH000!
+
+  uk: |
+    PₓEX100! PₓEH000!
+
+  fr: |
+    PₓEX100 ! PₓEH000 !
+
+  gr: |
+    PₓEX100! PₓEH000!
+
+  it: |
+    PₓEX100! PₓEH000!
+
+  sp: |
+    ¡PₓEX100! PₓEH000!
+
+- id: 16461 #404D
+  en: |
+    I will be sending them after BₓEX170.{:delay AE 00}{:clear }Or, perhaps, you would rather
+    fight them yourself?
+
+  uk: |
+    I will be sending them after BₓEX170.{:delay AE 00}{:clear }Or, perhaps, you would rather
+    fight them yourself?
+
+  fr: |
+    Je les enverrai après BₓEX170.{:delay AE 00}{:clear }Ou peut-être préférez-vous
+    les combattre vous-même ?
+
+  gr: |
+    Ich werde sie nach BₓEX170 senden.{:delay AE 00}{:clear }Oder vielleicht möchten Sie es lieber
+    selbst gegen sie kämpfen?
+
+  it: |
+    Li invierò dopo BₓEX170.{:delay AE 00}{:clear }O forse preferisci
+    combatterli tu stesso?
+
+  sp: |
+    Los enviaré después de BₓEX170.{:delay AE 00}{:clear }O, tal vez, prefieras
+    ¿Luchar contra ellos tú mismo?
+
+- id: 16465 #4051
+  en: |
+    Time to weigh anchor, Captain NₓEX760!
+
+  uk: |
+    Time to weigh anchor, Captain NₓEX760!
+
+  fr: |
+    Il est temps de lever l'ancre, Capitaine NₓEX760 !
+
+  gr: |
+    Zeit, den Anker zu lichten, Kapitän NₓEX760!
+
+  it: |
+    È ora di salpare l'ancora, Capitano NₓEX760!
+
+  sp: |
+    ¡Es hora de zarpar, Capitán NₓEX760!
+
+- id: 16467 #4053
+  en: |
+    PₓEX100! "Your Majesty"! Do not forget--{:delay CC 00}{:clear }when I´ve destroyed them all,
+    this castle shall be mine!
+
+  uk: |
+    PₓEX100! "Your Majesty"! Do not forget--{:delay CC 00}{:clear }when I´ve destroyed them all,
+    this castle shall be mine!
+
+  fr: |
+    PₓEX100 ! "Votre Majesté"! N'oubliez pas--{:delay CC 00}{:clear }quand je les ai tous détruits,
+    ce château sera à moi !
+
+  gr: |
+    PₓEX100! "Eure Majestät"! Vergiss nicht--{:delay CC 00}{:clear }wenn ich sie alle zerstört habe,
+    Dieses Schloss soll mir gehören!
+
+  it: |
+    PₓEX100! "Vostra Maestà"! Non dimenticare--{:delay CC 00}{:clear }quando li avrò distrutti tutti,
+    questo castello sarà mio!
+
+  sp: |
+    ¡PₓEX100! ¡"Su Majestad"! No lo olvides--{:delay CC 00}{:clear }cuando los haya destruido a todos,
+    ¡Este castillo será mío!
+
+- id: 16488 #4068
+  en: |
+    PₓEH000?
+
+  uk: |
+    PₓEH000?
+
+  fr: |
+    PₓEH000?
+
+  gr: |
+    PₓEH000?
+
+  it: |
+    PₓEH000?
+
+  sp: |
+    ¿PₓEH000?
+
+- id: 16491 #406B
+  en: |
+    PₓEH000!
+
+  uk: |
+    PₓEH000!
+
+  fr: |
+    PₓEH000 !
+
+  gr: |
+    PₓEH000!
+
+  it: |
+    PₓEH000!
+
+  sp: |
+    PₓEH000!
+
+- id: 16494 #406E
+  en: |
+    PₓEH000, you gonna take that off?
+
+  uk: |
+    PₓEH000, you gonna take that off?
+
+  fr: |
+    PₓEH000, tu vas l'enlever ?
+
+  gr: |
+    PₓEH000, willst du das ausziehen?
+
+  it: |
+    PₓEH000, te lo togli?
+
+  sp: |
+    PₓEH000, ¿te lo vas a quitar?
+
+- id: 16501 #4075
+  en: |
+    PₓEH000...
+
+  uk: |
+    PₓEH000...
+
+  fr: |
+    PₓEH000...
+
+  gr: |
+    PₓEH000...
+
+  it: |
+    PₓEH000...
+
+  sp: |
+    PₓEH000...
+
+- id: 16506 #407A
+  en: |
+    What should we do, PₓEH000?
+
+  uk: |
+    What should we do, PₓEH000?
+
+  fr: |
+    Que devons-nous faire, PₓEH000 ?
+
+  gr: |
+    Was sollen wir tun, PₓEH000?
+
+  it: |
+    Cosa dovremmo fare, PₓEH000?
+
+  sp: |
+    ¿Qué debemos hacer, PₓEH000?
+
+- id: 16507 #407B
+  en: |
+    We must defeat BₓEX170.{:delay 66 00}{:clear } {:delay 1F 00}{:clear }He´s the Organization´s last survivor.
+
+  uk: |
+    We must defeat BₓEX170.{:delay 66 00}{:clear } {:delay 1F 00}{:clear }He´s the Organization´s last survivor.
+
+  fr: |
+    Nous devons vaincre BₓEX170.{:delay 66 00}{:clear } {:delay 1F 00}{:clear }Il est le dernier survivant de l'Organisation.
+
+  gr: |
+    Wir müssen BₓEX170 besiegen.{:delay 66 00}{:clear } {:delay 1F 00}{:clear }Er ist der letzte Überlebende der Organisation.
+
+  it: |
+    Dobbiamo sconfiggere BₓEX170.{:delay 66 00}{:clear } {:delay 1F 00}{:clear }È l'ultimo sopravvissuto dell'Organizzazione.
+
+  sp: |
+    Debemos derrotar a BₓEX170.{:delay 66 00}{:clear } {:delay 1F 00}{:clear }Es el último superviviente de la Organización.
+
+- id: 16517 #4085
+  en: |
+    NₓEX930.{:delay 54 00}{:clear }{:delay 28 00}{:clear }Why didn't you come to me
+    before things got so bad?
+
+  uk: |
+    NₓEX930.{:delay 54 00}{:clear }{:delay 28 00}{:clear }Why didn't you come to me
+    before things got so bad?
+
+  fr: |
+    NₓEX930.{:delay 54 00}{:clear }{:delay 28 00}{:clear }Pourquoi n'es-tu pas venu vers moi
+    avant que les choses n'aillent si mal ?
+
+  gr: |
+    NₓEX930.{:delay 54 00}{:clear }{:delay 28 00}{:clear }Warum bist du nicht zu mir gekommen?
+    bevor es so schlimm wurde?
+
+  it: |
+    NₓEX930.{:delay 54 00}{:clear }{:delay 28 00}{:clear }Perché non sei venuto da me
+    prima che le cose diventassero così brutte?
+
+  sp: |
+    NₓEX930.{:delay 54 00}{:clear }{:delay 28 00}{:clear }¿Por qué no viniste a mí?
+    antes de que las cosas se pusieran tan mal?
+
+- id: 16518 #4086
+  en: |
+    BₓEX170, the Organization's Superior,{:delay A8 00}{:clear }is the Nobody of Xehanort,
+    my foremost apprentice.{:delay DE 00}{:clear }{:delay 39 00}{:clear }The burden was mine to bear.
+
+  uk: |
+    BₓEX170, the Organization's Superior,{:delay A8 00}{:clear }is the Nobody of Xehanort,
+    my foremost apprentice.{:delay DE 00}{:clear }{:delay 39 00}{:clear }The burden was mine to bear.
+
+  fr: |
+    BₓEX170, le Supérieur de l'Organisation,{:delay A8 00}{:clear }est le Personne de Xehanort,
+    mon principal apprenti.{:delay DE 00}{:clear }{:delay 39 00}{:clear }Le fardeau était à moi de porter.
+
+  gr: |
+    BₓEX170, der Vorgesetzte der Organisation,{:delay A8 00}{:clear }ist der Niemand von Xehanort,
+    mein bester Lehrling.{:delay DE 00}{:clear }{:delay 39 00}{:clear }Die Last lag bei mir.
+
+  it: |
+    BₓEX170, il Superiore dell'Organizzazione,{:delay A8 00}{:clear }è il Nessuno di Xehanort,
+    il mio apprendista più importante.{:delay DE 00}{:clear }{:delay 39 00}{:clear }Il fardello spettava a me sopportarlo.
+
+  sp: |
+    BₓEX170, el Superior de la Organización,{:delay A8 00}{:clear }es el Nadie de Xehanort,
+    mi principal aprendiz.{:delay DE 00}{:clear }{:delay 39 00}{:clear }La carga era mía.
+
+- id: 16522 #408A
+  en: |
+    I know.{:delay 3C 00}{:clear }{:delay 36 00}{:clear }PₓEH000's told me a thousand times.
+
+  uk: |
+    I know.{:delay 3C 00}{:clear }{:delay 36 00}{:clear }PₓEH000's told me a thousand times.
+
+  fr: |
+    Je sais.{:delay 3C 00}{:clear }{:delay 36 00}{:clear }PₓEH000 me l'a dit mille fois.
+
+  gr: |
+    Ich weiß.{:delay 3C 00}{:clear }{:delay 36 00}{:clear }PₓEH000 hat es mir tausendmal gesagt.
+
+  it: |
+    Lo so.{:delay 3C 00}{:clear }{:delay 36 00}{:clear }PₓEH000 me lo ha detto migliaia di volte.
+
+  sp: |
+    Lo sé.{:delay 3C 00}{:clear }{:delay 36 00}{:clear }PₓEH000 me lo han dicho mil veces.
+
+- id: 16524 #408C
+  en: |
+    He must be with his friends by now.{:delay 96 00}{:clear }{:delay 2A 00}{:clear }PₓEH000 was a great help to me.{:delay 8A 00}{:clear }I found him wandering the darkness,
+    after you and he lost track of each other.
+
+  uk: |
+    He must be with his friends by now.{:delay 96 00}{:clear }{:delay 2A 00}{:clear }PₓEH000 was a great help to me.{:delay 8A 00}{:clear }I found him wandering the darkness,
+    after you and he lost track of each other.
+
+  fr: |
+    Il doit être avec ses amis maintenant.{:delay 96 00}{:clear }{:delay 2A 00}{:clear }PₓEH000 m'a été d'une grande aide.{:delay 8A 00}{:clear }Je l'ai trouvé errant dans l'obscurité,
+    après que toi et lui ayez perdu la trace.
+
+  gr: |
+    Er muss inzwischen bei seinen Freunden sein.{:delay 96 00}{:clear }{:delay 2A 00}{:clear }PₓEH000 war eine große Hilfe für mich.{:delay 8A 00}{:clear }Ich fand ihn durch die Dunkelheit wandern,
+    nachdem du und er einander aus den Augen verloren haben.
+
+  it: |
+    A quest'ora deve essere con i suoi amici.{:delay 96 00}{:clear }{:delay 2A 00}{:clear }PₓEH000 mi è stato di grande aiuto.{:delay 8A 00}{:clear }L'ho trovato che vagava nell'oscurità,
+    dopo che tu e lui avete perso le tracce.
+
+  sp: |
+    Ya debe estar con sus amigos.{:delay 96 00}{:clear }{:delay 2A 00}{:clear }PₓEH000 fue de gran ayuda para mí.{:delay 8A 00}{:clear }Lo encontré vagando en la oscuridad,
+    después de que usted y él se perdieran la pista.
+
+- id: 16525 #408D
+  en: |
+    Gosh, we didn't lose each other exactly.
+    PₓEH000 left...{:delay F0 00}{:clear }well, 'cause Xehanort's Heartless was
+    still inside his heart, troubling him.{:delay 08 01}{:clear }{:delay 1B 00}{:clear }And he sure must've been suffering.{:delay 90 00}{:clear }But what I don't understand is why he looks
+    like that now, when he's still PₓEH000 at heart...
+
+  uk: |
+    Gosh, we didn't lose each other exactly.
+    PₓEH000 left...{:delay F0 00}{:clear }well, 'cause Xehanort's Heartless was
+    still inside his heart, troubling him.{:delay 08 01}{:clear }{:delay 1B 00}{:clear }And he sure must've been suffering.{:delay 90 00}{:clear }But what I don't understand is why he looks
+    like that now, when he's still PₓEH000 at heart...
+
+  fr: |
+    Mon Dieu, nous ne nous sommes pas vraiment perdus.
+    PₓEH000 est parti...{:delay F0 00}{:clear }eh bien, parce que le Sans-cœur de NₓEX920était
+    toujours dans son cœur, le troublant.{:delay 08 01}{:clear }{:delay 1B 00}{:clear }Et il a certainement dû souffrir.{:delay 90 00}{:clear }Mais ce que je ne comprends pas, c'est pourquoi il a l'air
+    comme ça maintenant, alors qu'il a encore PₓEH000 dans l'âme...
+
+  gr: |
+    Meine Güte, wir haben uns nicht wirklich verloren.
+    PₓEH000 ist gegangen...{:delay F0 00}{:clear }nun, weil Xehanorts Herzloser es war
+    immer noch in seinem Herzen, beunruhigt ihn.{:delay 08 01}{:clear }{:delay 1B 00}{:clear }Und er muss wirklich gelitten haben.{:delay 90 00}{:clear }Aber was ich nicht verstehe, ist, warum er so aussieht
+    so jetzt, wo er im Herzen immer noch PₓEH000 hat ...
+
+  it: |
+    Cavolo, non ci siamo persi esattamente.
+    PₓEH000 rimasto...{:delay F0 00}{:clear }beh, perché Heartless di NₓEX920era
+    ancora nel suo cuore, preoccupandolo.{:delay 08 01}{:clear }{:delay 1B 00}{:clear }E sicuramente deve aver sofferto.{:delay 90 00}{:clear }Ma quello che non capisco è perché sembra
+    così adesso, che nel suo cuore ha ancora PₓEH000...
+
+  sp: |
+    Dios, no nos perdimos exactamente.
+    PₓEH000 quedó...{:delay F0 00}{:clear }bueno, porque el Heartless de NₓEX920fue
+    todavía dentro de su corazón, preocupándolo.{:delay 08 01}{:clear }{:delay 1B 00}{:clear }Y seguro debe haber estado sufriendo.{:delay 90 00}{:clear }Pero lo que no entiendo es por qué se ve
+    Así ahora, cuando todavía es PₓEH000 en el corazón...
+
+- id: 16526 #408E
+  en: |
+    I am to blame.{:delay 54 00}{:clear }{:delay 78 00}{:clear }When I met PₓEH000 the first time{:delay 72 00}{:clear }{:delay 38 00}{:clear }he still had the appearance of a boy.{:delay 9C 00}{:clear }{:delay 54 00}{:clear }Probably because he had such a strong heart.
+
+  uk: |
+    I am to blame.{:delay 54 00}{:clear }{:delay 78 00}{:clear }When I met PₓEH000 the first time{:delay 72 00}{:clear }{:delay 38 00}{:clear }he still had the appearance of a boy.{:delay 9C 00}{:clear }{:delay 54 00}{:clear }Probably because he had such a strong heart.
+
+  fr: |
+    C'est moi qui suis responsable.{:delay 54 00}{:clear }{:delay 78 00}{:clear }Quand j'ai rencontré PₓEH000 pour la première fois{:delay 72 00}{:clear }{:delay 38 00}{:clear }il avait toujours l'apparence d'un garçon.{:delay 9C 00}{:clear }{:delay 54 00}{:clear }Probablement parce qu'il avait un cœur si fort.
+
+  gr: |
+    Ich bin schuld.{:delay 54 00}{:clear }{:delay 78 00}{:clear }Als ich PₓEH000 das erste Mal traf{:delay 72 00}{:clear }{:delay 38 00}{:clear }er sah immer noch wie ein Junge aus.{:delay 9C 00}{:clear }{:delay 54 00}{:clear }Wahrscheinlich, weil er ein so starkes Herz hatte.
+
+  it: |
+    La colpa è mia.{:delay 54 00}{:clear }{:delay 78 00}{:clear }Quando ho incontrato PₓEH000 la prima volta{:delay 72 00}{:clear }{:delay 38 00}{:clear }aveva ancora l'aspetto di un ragazzo.{:delay 9C 00}{:clear }{:delay 54 00}{:clear }Probabilmente perché aveva un cuore così forte.
+
+  sp: |
+    Yo tengo la culpa.{:delay 54 00}{:clear }{:delay 78 00}{:clear }Cuando conocí a PₓEH000 por primera vez{:delay 72 00}{:clear }{:delay 38 00}{:clear }todavía tenía la apariencia de un niño.{:delay 9C 00}{:clear }{:delay 54 00}{:clear }Probablemente porque tenía un corazón muy fuerte.
+
+- id: 16527 #408F
+  en: |
+    I asked him to find a young man
+    named PₓEX110 from Organization {XIII},{:delay 0E 01}{:clear }and bring him to me.{:delay 48 00}{:clear }{:delay 54 00}{:clear }When I told him it would help PₓEX100 awaken
+    from his slumber, PₓEH000 left without a word.
+
+  uk: |
+    I asked him to find a young man
+    named PₓEX110 from Organization {XIII},{:delay 0E 01}{:clear }and bring him to me.{:delay 48 00}{:clear }{:delay 54 00}{:clear }When I told him it would help PₓEX100 awaken
+    from his slumber, PₓEH000 left without a word.
+
+  fr: |
+    Je lui ai demandé de trouver un jeune homme
+    nommé PₓEX110 de l'organisation {XIII},{:delay 0E 01}{:clear }et amenez-le-moi.{:delay 48 00}{:clear }{:delay 54 00}{:clear }Quand je lui ai dit que cela aiderait PₓEX100 à se réveiller
+    de son sommeil, PₓEH000 est sorti sans un mot.
+
+  gr: |
+    Ich bat ihn, einen jungen Mann zu finden
+    benannte PₓEX110 von der Organisation {XIII},{:delay 0E 01}{:clear }und brachte ihn zu mir.{:delay 48 00}{:clear }{:delay 54 00}{:clear }Als ich ihm sagte, dass es PₓEX100 beim Erwachen helfen würde
+    PₓEH000 erwachten wortlos aus seinem Schlaf.
+
+  it: |
+    Gli ho chiesto di trovare un giovane
+    chiamato PₓEX110 dell'Organizzazione {XIII},{:delay 0E 01}{:clear }e portamelo.{:delay 48 00}{:clear }{:delay 54 00}{:clear }Quando gli ho detto che avrebbe aiutato PₓEX100 a risvegliarsi
+    dal suo sonno, PₓEH000 se ne andò senza dire una parola.
+
+  sp: |
+    Le pedí que buscara un joven.
+    llamado PₓEX110 de la Organización {XIII},{:delay 0E 01}{:clear }y tráemelo.{:delay 48 00}{:clear }{:delay 54 00}{:clear }Cuando le dije que ayudaría a PₓEX100 a despertar
+    De su sueño, PₓEH000 salió sin decir una palabra.
+
+- id: 16528 #4090
+  en: |
+    He fought PₓEX110. And I can only surmise
+    PₓEH000 lost that fight.
+
+  uk: |
+    He fought PₓEX110. And I can only surmise
+    PₓEH000 lost that fight.
+
+  fr: |
+    Il a combattu le PₓEX110. Et je ne peux que supposer
+    PₓEH000 a perdu ce combat.
+
+  gr: |
+    Er kämpfte gegen PₓEX110. Und ich kann nur vermuten
+    PₓEH000 hat diesen Kampf verloren.
+
+  it: |
+    Ha combattuto PₓEX110. E posso solo supporre
+    PₓEH000 ha perso quella battaglia.
+
+  sp: |
+    Luchó contra PₓEX110. Y sólo puedo suponer
+    PₓEH000 perdió esa pelea.
+
+- id: 16529 #4091
+  en: |
+    PₓEH000 must have realized then:
+    to fight in the realm of darkness,{:delay E4 00}{:clear }he would have to immerse himself
+    in that same darkness.{:delay D2 00}{:clear }{:delay 12 00}{:clear }And when he did...{:delay 3C 00}{:clear }{:delay 24 00}{:clear }you saw what became of him.
+
+  uk: |
+    PₓEH000 must have realized then:
+    to fight in the realm of darkness,{:delay E4 00}{:clear }he would have to immerse himself
+    in that same darkness.{:delay D2 00}{:clear }{:delay 12 00}{:clear }And when he did...{:delay 3C 00}{:clear }{:delay 24 00}{:clear }you saw what became of him.
+
+  fr: |
+    PₓEH000 a dû alors se rendre compte :
+    pour combattre dans le royaume des ténèbres,{:delay E4 00}{:clear }il devrait s'immerger
+    dans cette même obscurité.{:delay D2 00}{:clear }{:delay 12 00}{:clear }Et quand il l'a fait...{:delay 3C 00}{:clear }{:delay 24 00}{:clear }vous avez vu ce qu'il est devenu.
+
+  gr: |
+    PₓEH000 muss dann erkannt haben:
+    Um im Reich der Dunkelheit zu kämpfen, müsste er untertauchen
+    in derselben Dunkelheit.{:delay D2 00}{:clear }{:delay 12 00}{:clear }Und als er ...{:delay 3C 00}{:clear }{:delay 24 00}{:clear }tat, sahen Sie, was aus ihm wurde.
+
+  it: |
+    PₓEH000 deve aver realizzato quindi:
+    per combattere nel regno dell'oscurità,{:delay E4 00}{:clear }dovrebbe immergersi
+    in quella stessa oscurità.{:delay D2 00}{:clear }{:delay 12 00}{:clear }E quando ha fatto...{:delay 3C 00}{:clear }{:delay 24 00}{:clear }hai visto cosa ne è stato di lui.
+
+  sp: |
+    PₓEH000 debe haberse dado cuenta entonces:
+    para luchar en el reino de la oscuridad,{:delay E4 00}{:clear }tendría que sumergirse
+    en esa misma oscuridad.{:delay D2 00}{:clear }{:delay 12 00}{:clear }Y cuando lo hizo...{:delay 3C 00}{:clear }{:delay 24 00}{:clear }vieron lo que fue de él.
+
+- id: 16530 #4092
+  en: |
+    When PₓEH000 brought PₓEX110 back to me,
+    he was introducing himself...as NₓZZ160ₓEV.
+
+  uk: |
+    When PₓEH000 brought PₓEX110 back to me,
+    he was introducing himself...as NₓZZ160ₓEV.
+
+  fr: |
+    Quand PₓEH000 m'a ramené PₓEX110,
+    il se présentait... comme NₓZZ160ₓEV.
+
+  gr: |
+    Als PₓEH000 PₓEX110 zu mir zurückbrachte,
+    er stellte sich vor ... als NₓZZ160ₓEV.
+
+  it: |
+    Quando PₓEH000 mi ha riportato PₓEX110,
+    si stava presentando... come NₓZZ160ₓEV.
+
+  sp: |
+    Cuando PₓEH000 me trajo PₓEX110,
+    se estaba presentando... como NₓZZ160ₓEV.
+
+- id: 16532 #4094
+  en: |
+    PₓEH000 was the victim of my revenge.
+
+  uk: |
+    PₓEH000 was the victim of my revenge.
+
+  fr: |
+    PₓEH000 a été victime de ma vengeance.
+
+  gr: |
+    PₓEH000 war das Opfer meiner Rache.
+
+  it: |
+    PₓEH000 è stato vittima della mia vendetta.
+
+  sp: |
+    PₓEH000 fue víctima de mi venganza.
+
+- id: 16534 #4096
+  en: |
+    I guess it musta been after that
+    when I saw PₓEH000 again.{:delay CC 00}{:clear }He said he wanted to help PₓEX100...{:delay 78 00}{:clear }but he made me promise--{:delay 72 00}{:clear }Promise that PₓEX100 wouldn't ever find out
+    about what happened to him{:delay C6 00}{:clear }while he was out in the darkness.
+
+  uk: |
+    I guess it musta been after that
+    when I saw PₓEH000 again.{:delay CC 00}{:clear }He said he wanted to help PₓEX100...{:delay 78 00}{:clear }but he made me promise--{:delay 72 00}{:clear }Promise that PₓEX100 wouldn't ever find out
+    about what happened to him{:delay C6 00}{:clear }while he was out in the darkness.
+
+  fr: |
+    Je suppose que ça a dû être après ça
+    quand j'ai revu PₓEH000.{:delay CC 00}{:clear }Il a dit qu'il voulait aider PₓEX100...{:delay 78 00}{:clear }mais il m'a fait promettre--{:delay 72 00}{:clear }Promesse que PₓEX100 ne le découvrirait jamais
+    à propos de ce qui lui est arrivé{:delay C6 00}{:clear } alors qu'il était dehors dans l'obscurité.
+
+  gr: |
+    Ich schätze, es muss danach gewesen sein
+    als ich PₓEH000 wieder sah.{:delay CC 00}{:clear }Er sagte, er wolle PₓEX100 helfen...{:delay 78 00}{:clear }aber er ließ mich versprechen--{:delay 72 00}{:clear }Versprechen, dass PₓEX100 es nie herausfinden würde
+    darüber, was ihm widerfahren ist{:delay C6 00}{:clear }während er draußen in der Dunkelheit war.
+
+  it: |
+    Immagino che debba essere stato dopo
+    quando ho rivisto PₓEH000.{:delay CC 00}{:clear }Ha detto che voleva aiutare PₓEX100...{:delay 78 00}{:clear }ma mi ha fatto promettere--{:delay 72 00}{:clear }Prometti che PₓEX100 non lo scoprirà mai
+    di quello che gli è successo{:delay C6 00}{:clear }mentre era fuori nell'oscurità.
+
+  sp: |
+    Supongo que debe haber sido después de eso.
+    cuando vi a PₓEH000 otra vez.{:delay CC 00}{:clear }Dijo que quería ayudar a PₓEX100...{:delay 78 00}{:clear }pero me hizo prometer--{:delay 72 00}{:clear }Promesa que PₓEX100 nunca se enteraría
+    sobre lo que le pasó{:delay C6 00}{:clear }mientras estaba en la oscuridad.
+
+- id: 16536 #4098
+  en: |
+    Only you could have made it
+    this far in one piece...PₓEX110.
+
+  uk: |
+    Only you could have made it
+    this far in one piece...PₓEX110.
+
+  fr: |
+    Toi seul aurais pu y arriver
+    jusqu'à présent en un seul morceau... PₓEX110.
+
+  gr: |
+    Nur du hättest es schaffen können
+    bisher in einem Stück...PₓEX110.
+
+  it: |
+    Solo tu potevi farcela
+    fin qui tutto intero...PₓEX110.
+
+  sp: |
+    Sólo tú podrías haberlo logrado
+    hasta ahora en una sola pieza...PₓEX110.
+
+- id: 16538 #409A
+  en: |
+    Yeah! He's PₓEX100!
+
+  uk: |
+    Yeah! He's PₓEX100!
+
+  fr: |
+    Ouais! Il est PₓEX100 !
+
+  gr: |
+    Ja! Er ist PₓEX100!
+
+  it: |
+    Sì! Lui è PₓEX100!
+
+  sp: |
+    ¡Sí! ¡Él es PₓEX100!
+
+- id: 16541 #409D
+  en: |
+    I don't get it.
+    Why's everybody been calling me PₓEX110?
+
+  uk: |
+    I don't get it.
+    Why's everybody been calling me PₓEX110?
+
+  fr: |
+    Je ne comprends pas.
+    Pourquoi tout le monde m'appelle PₓEX110 ?
+
+  gr: |
+    Ich verstehe es nicht.
+    Warum nennen mich alle PₓEX110?
+
+  it: |
+    Non capisco.
+    Perché tutti mi chiamano PₓEX110?
+
+  sp: |
+    No lo entiendo.
+    ¿Por qué todo el mundo me llama PₓEX110?
+
+- id: 16542 #409E
+  en: |
+    Because, PₓEX100.{:delay 3C 00}{:clear }{:delay 60 00}PₓEX110 is your Nobody.
+
+  uk: |
+    Because, PₓEX100.{:delay 3C 00}{:clear }{:delay 60 00}PₓEX110 is your Nobody.
+
+  fr: |
+    Parce que PₓEX100.{:delay 3C 00}{:clear }{:delay 60 00}PₓEX110 est votre Personne.
+
+  gr: |
+    Denn PₓEX100.{:delay 3C 00}{:clear }{:delay 60 00}PₓEX110 ist Ihr Niemand.
+
+  it: |
+    Perché PₓEX100.{:delay 3C 00}{:clear }{:delay 60 00}PₓEX110 è il tuo Nessuno.
+
+  sp: |
+    Porque, PₓEX100.{:delay 3C 00}{:clear }{:delay 60 00}PₓEX110 es tu Nadie.
+
+- id: 16545 #40A1
+  en: |
+    BₓEX170 was the one who found PₓEX110.{:delay 84 00}{:clear }{:delay 3C 00}He could use the Keyblade
+    because he was your Nobody.
+
+  uk: |
+    BₓEX170 was the one who found PₓEX110.{:delay 84 00}{:clear }{:delay 3C 00}He could use the Keyblade
+    because he was your Nobody.
+
+  fr: |
+    BₓEX170 est celui qui a trouvé PₓEX110.{:delay 84 00}{:clear }{:delay 3C 00}Il pouvait utiliser la Keyblade
+    parce qu'il était votre Personne.
+
+  gr: |
+    BₓEX170 war derjenige, der PₓEX110 gefunden hat.{:delay 84 00}{:clear }{:delay 3C 00}Er konnte das Schlüsselschwert benutzen
+    weil er dein Niemand war.
+
+  it: |
+    BₓEX170 è stato colui che ha trovato PₓEX110.{:delay 84 00}{:clear }{:delay 3C 00}Potrebbe usare il Keyblade
+    perché era il tuo Nessuno.
+
+  sp: |
+    BₓEX170 fue quien encontró PₓEX110.{:delay 84 00}{:clear }{:delay 3C 00}Podía usar la llave espada
+    porque él era tu nadie.
+
+- id: 16546 #40A2
+  en: |
+    That's why BₓEX170 brought him
+    into the Organization--{:delay 96 00}{:clear }{:delay 30 00}But PₓEX110 betrayed them. {:delay 5A 00}{:clear }{:delay 36 00}After that I fought him because I thought
+    it would help you wake up.{:delay AD 00}{:clear }{:delay 22 00}{:clear }I lost,{:delay 4E 00}{:clear }but the next time we met
+    I made sure I was the stronger one.
+
+  uk: |
+    That's why BₓEX170 brought him
+    into the Organization--{:delay 96 00}{:clear }{:delay 30 00}But PₓEX110 betrayed them. {:delay 5A 00}{:clear }{:delay 36 00}After that I fought him because I thought
+    it would help you wake up.{:delay AD 00}{:clear }{:delay 22 00}{:clear }I lost,{:delay 4E 00}{:clear }but the next time we met
+    I made sure I was the stronger one.
+
+  fr: |
+    C'est pourquoi BₓEX170 lui a apporté
+    dans l'Organisation--{:delay 96 00}{:clear }{:delay 30 00}Mais PₓEX110 les a trahis. {:delay 5A 00}{:clear }{:delay 36 00}Après ça, je l'ai combattu parce que je pensais
+    ça t'aiderait à te réveiller.{:delay AD 00}{:clear }{:delay 22 00}{:clear }J'ai perdu,{:delay 4E 00}{:clear }mais la prochaine fois que nous nous sommes rencontrés
+    Je me suis assuré que j'étais le plus fort.
+
+  gr: |
+    Deshalb hat ihn BₓEX170 gebracht
+    in die Organisation--{:delay 96 00}{:clear }{:delay 30 00}Aber PₓEX110 hat sie verraten. {:delay 5A 00}{:clear }{:delay 36 00}Danach habe ich gegen ihn gekämpft, weil ich dachte
+    Es würde dir beim Aufwachen helfen.{:delay AD 00}{:clear }{:delay 22 00}{:clear }Ich habe verloren,{:delay 4E 00}{:clear }aber als wir uns das nächste Mal trafen
+    Ich habe dafür gesorgt, dass ich der Stärkere bin.
+
+  it: |
+    Ecco perché BₓEX170 lo ha portato
+    nell'Organizzazione--{:delay 96 00}{:clear }{:delay 30 00}Ma PₓEX110 li ha traditi. {:delay 5A 00}{:clear }{:delay 36 00}Dopodiché ho combattuto contro di lui perché pensavo
+    ti aiuterebbe a svegliarti.{:delay AD 00}{:clear }{:delay 22 00}{:clear }Ho perso,{:delay 4E 00}{:clear }ma la prossima volta che ci incontreremo
+    Mi sono assicurato di essere il più forte.
+
+  sp: |
+    Por eso lo trajo BₓEX170.
+    en la Organización--{:delay 96 00}{:clear }{:delay 30 00}Pero PₓEX110 los traicionó. {:delay 5A 00}{:clear }{:delay 36 00}Después de eso peleé con él porque pensé
+    te ayudaría a despertar.{:delay AD 00}{:clear }{:delay 22 00}{:clear }perdí,{:delay 4E 00}{:clear }pero la próxima vez que nos encontramos
+    Me aseguré de ser el más fuerte.
+
+- id: 16548 #40A4
+  en: |
+    PₓEX110...{:delay 42 00}{:clear }{:delay 3E 00}I wish I could meet him, too.
+
+  uk: |
+    PₓEX110...{:delay 42 00}{:clear }{:delay 3E 00}I wish I could meet him, too.
+
+  fr: |
+    PₓEX110...{:delay 42 00}{:clear }{:delay 3E 00}J'aimerais pouvoir le rencontrer aussi.
+
+  gr: |
+    PₓEX110...{:delay 42 00}{:clear }{:delay 3E 00}Ich wünschte, ich könnte ihn auch treffen.
+
+  it: |
+    PₓEX110...{:delay 42 00}{:clear }{:delay 3E 00}Vorrei poterlo incontrare anch'io.
+
+  sp: |
+    PₓEX110...{:delay 42 00}{:clear }{:delay 3E 00}Me gustaría poder conocerlo también.
+
+- id: 16554 #40AA
+  en: |
+    The inhabitants of my TT were
+    data created from real hearts.
+
+  uk: |
+    The inhabitants of my TT were
+    data created from real hearts.
+
+  fr: |
+    Les habitants de mon TT étaient
+    données créées à partir de vrais cœurs.
+
+  gr: |
+    Die Bewohner meines TT waren
+    Daten, die aus echten Herzen entstehen.
+
+  it: |
+    Gli abitanti del mio TT lo erano
+    dati creati da cuori veri.
+
+  sp: |
+    Los habitantes de mi TT eran
+    datos creados a partir de corazones reales.
+
+- id: 16560 #40B0
+  en: |
+    PₓEX100, the rest is up to you...{:delay 96 00}{:clear }{:delay 3C 00}{:clear }And PₓEX110--
+    I doubt you can hear me--but...{:delay E6 00}{:clear }{:delay 18 00}{:clear }I am sorry.
+
+  uk: |
+    PₓEX100, the rest is up to you...{:delay 96 00}{:clear }{:delay 3C 00}{:clear }And PₓEX110--
+    I doubt you can hear me--but...{:delay E6 00}{:clear }{:delay 18 00}{:clear }I am sorry.
+
+  fr: |
+    PₓEX100, le reste dépend de vous...{:delay 96 00}{:clear }{:delay 3C 00}{:clear }Et PₓEX110--
+    Je doute que vous puissiez m'entendre, mais...{:delay E6 00}{:clear }{:delay 18 00}{:clear }Je suis désolé.
+
+  gr: |
+    PₓEX100, der Rest liegt bei Ihnen...{:delay 96 00}{:clear }{:delay 3C 00}{:clear }Und PₓEX110--
+    Ich bezweifle, dass Sie mich hören können – aber...{:delay E6 00}{:clear }{:delay 18 00}{:clear }Es tut mir leid.
+
+  it: |
+    PₓEX100, il resto dipende da te...{:delay 96 00}{:clear }{:delay 3C 00}{:clear }E PₓEX110--
+    Dubito che tu possa sentirmi, ma...{:delay E6 00}{:clear }{:delay 18 00}{:clear }Mi dispiace.
+
+  sp: |
+    PₓEX100, el resto depende de usted...{:delay 96 00}{:clear }{:delay 3C 00}{:clear }Y PₓEX110--
+    Dudo que puedas oírme, pero...{:delay E6 00}{:clear }{:delay 18 00}{:clear }Lo siento.
+
+- id: 16564 #40B4
+  en: |
+    PₓEH000!
+
+  uk: |
+    PₓEH000!
+
+  fr: |
+    PₓEH000 !
+
+  gr: |
+    PₓEH000!
+
+  it: |
+    PₓEH000!
+
+  sp: |
+    PₓEH000!
+
+- id: 16567 #40B7
+  en: |
+    NₓEX930...
+    You look pathetic.
+
+  uk: |
+    NₓEX930...
+    You look pathetic.
+
+  fr: |
+    NₓEX930...
+    Vous avez l'air pathétique.
+
+  gr: |
+    NₓEX930...
+    Du siehst erbärmlich aus.
+
+  it: |
+    NₓEX930...
+    Sembri patetico.
+
+  sp: |
+    NₓEX930...
+    Te ves patético.
+
+- id: 16573 #40BD
+  en: |
+    We've said enough!{:delay 5A 00}{:clear }{:delay 23 00}{:clear }PₓEH000, you know what to do!{:delay AA 00}{:clear }{:delay 28 00}{:clear }King PₓEX220, my friend, forgive me!{:delay E6 00}{:clear }{:delay 28 00}{:clear }Farewell!
+
+  uk: |
+    We've said enough!{:delay 5A 00}{:clear }{:delay 23 00}{:clear }PₓEH000, you know what to do!{:delay AA 00}{:clear }{:delay 28 00}{:clear }King PₓEX220, my friend, forgive me!{:delay E6 00}{:clear }{:delay 28 00}{:clear }Farewell!
+
+  fr: |
+    Nous en avons assez dit !{:delay 5A 00}{:clear }{:delay 23 00}{:clear }PₓEH000, tu sais quoi faire !{:delay AA 00}{:clear }{:delay 28 00}{:clear }Roi PₓEX220, mon ami, pardonne-moi !{:delay E6 00}{:clear }{:delay 28 00}{:clear }Adieu !
+
+  gr: |
+    Wir haben genug gesagt!{:delay 5A 00}{:clear }{:delay 23 00}{:clear }PₓEH000, du weißt, was zu tun ist!{:delay AA 00}{:clear }{:delay 28 00}{:clear }König PₓEX220, mein Freund, vergib mir!{:delay E6 00}{:clear }{:delay 28 00}{:clear }Lebe wohl!
+
+  it: |
+    Abbiamo detto abbastanza!{:delay 5A 00}{:clear }{:delay 23 00}{:clear }PₓEH000, sai cosa fare!{:delay AA 00}{:clear }{:delay 28 00}{:clear }Re PₓEX220, amico mio, perdonami!{:delay E6 00}{:clear }{:delay 28 00}{:clear }Addio!
+
+  sp: |
+    ¡Hemos dicho basta!{:delay 5A 00}{:clear }{:delay 23 00}{:clear }PₓEH000, ¡ya sabes qué hacer!{:delay AA 00}{:clear }{:delay 28 00}{:clear }Rey PₓEX220, amigo mío, ¡perdóname!{:delay E6 00}{:clear }{:delay 28 00}{:clear }¡Adiós!
+
+- id: 16674 #4122
+  en: |
+    You´re the fire that feeds PₓEX100´s anger.
+
+  uk: |
+    You´re the fire that feeds PₓEX100´s anger.
+
+  fr: |
+    Vous êtes le feu qui alimente la colère du PₓEX100.
+
+  gr: |
+    Du bist das Feuer, das die Wut von PₓEX100 nährt.
+
+  it: |
+    Sei il fuoco che alimenta la rabbia di PₓEX100.
+
+  sp: |
+    Eres el fuego que alimenta la ira de PₓEX100.
+
+- id: 16675 #4123
+  en: |
+    No...{:delay 26 00}{:clear }{:delay 32 00}PₓEX100´s in danger because of me...
+
+  uk: |
+    No...{:delay 26 00}{:clear }{:delay 32 00}PₓEX100´s in danger because of me...
+
+  fr: |
+    Non...{:delay 26 00}{:clear }{:delay 32 00}PₓEX100 est en danger à cause de moi...
+
+  gr: |
+    Nein...{:delay 26 00}{:clear }{:delay 32 00}PₓEX100 ist wegen mir in Gefahr...
+
+  it: |
+    No...{:delay 26 00}PROT1__{:delay 32 00}PₓEX100 è in pericolo a causa mia...
+
+  sp: |
+    No...{:delay 26 00}{:clear }{:delay 32 00}PₓEX100 está en peligro por mi culpa...
+
+- id: 16679 #4127
+  en: |
+    NₓEX550... We´re almost there.
+
+  uk: |
+    NₓEX550... We´re almost there.
+
+  fr: |
+    NₓEX550... Nous y sommes presque.
+
+  gr: |
+    NₓEX550... Wir haben es fast geschafft.
+
+  it: |
+    NₓEX550... Ci siamo quasi.
+
+  sp: |
+    NₓEX550... Ya casi llegamos.
+
+- id: 16680 #4128
+  en: |
+    NₓEX550! Where are you?
+
+  uk: |
+    NₓEX550! Where are you?
+
+  fr: |
+    NₓEX550 ! Où es-tu?
+
+  gr: |
+    NₓEX550! Wo bist du?
+
+  it: |
+    NₓEX550! Dove sei?
+
+  sp: |
+    ¡NₓEX550! ¿Dónde estás?
+
+- id: 16684 #412C
+  en: |
+    NₓEX621... There you are.
+
+  uk: |
+    NₓEX621... There you are.
+
+  fr: |
+    NₓEX621... Et voilà.
+
+  gr: |
+    NₓEX621... Da sind Sie.
+
+  it: |
+    NₓEX621... Ecco qua.
+
+  sp: |
+    NₓEX621... Ahí lo tienes.
+
+- id: 16685 #412D
+  en: |
+    NₓEX621...?
+
+  uk: |
+    NₓEX621...?
+
+  fr: |
+    NₓEX621...?
+
+  gr: |
+    NₓEX621...?
+
+  it: |
+    NₓEX621...?
+
+  sp: |
+    ¿NₓEX621...?
+
+- id: 16686 #412E
+  en: |
+    NₓEX550. I´m afraid leaving is not an option.
+
+  uk: |
+    NₓEX550. I´m afraid leaving is not an option.
+
+  fr: |
+    NₓEX550. J'ai bien peur que partir ne soit pas une option.
+
+  gr: |
+    NₓEX550. Ich fürchte, Weggehen ist keine Option.
+
+  it: |
+    NₓEX550. Temo che andarsene non sia un'opzione.
+
+  sp: |
+    NₓEX550. Me temo que irme no es una opción.
+
+- id: 16687 #412F
+  en: |
+    I´ll take you to see PₓEX100.
+
+  uk: |
+    I´ll take you to see PₓEX100.
+
+  fr: |
+    Je vous emmène voir PₓEX100.
+
+  gr: |
+    Ich bringe Sie zu PₓEX100.
+
+  it: |
+    Ti porto a vedere PₓEX100.
+
+  sp: |
+    Te llevaré a ver PₓEX100.
+
+- id: 16691 #4133
+  en: |
+    You...{:delay 41 00}{:clear } {:delay 32 00}{:clear }Didn´t PₓEX110 take care of you?
+
+  uk: |
+    You...{:delay 41 00}{:clear } {:delay 32 00}{:clear }Didn´t PₓEX110 take care of you?
+
+  fr: |
+    Vous...{:delay 41 00}{:clear } {:delay 32 00}{:clear }PₓEX110 n'a-t-il pas pris soin de vous ?
+
+  gr: |
+    Du...{:delay 41 00}{:clear } {:delay 32 00}{:clear }Hat sich PₓEX110 nicht um dich gekümmert?
+
+  it: |
+    Tu...{:delay 41 00}PROT1__ {:delay 32 00}{:clear }PₓEX110 non si è preso cura di te?
+
+  sp: |
+    Tú...{:delay 41 00}{:clear } {:delay 32 00}{:clear }¿No te cuidó PₓEX110?
+
+- id: 16692 #4134
+  en: |
+    You can take it from here,{:delay 60 00}{:clear }PₓEH000.
+
+  uk: |
+    You can take it from here,{:delay 60 00}{:clear }PₓEH000.
+
+  fr: |
+    Vous pouvez le prendre à partir d'ici,{:delay 60 00}{:clear }PₓEH000.
+
+  gr: |
+    Sie können es hier abrufen: {:delay 60 00}{:clear }PₓEH000.
+
+  it: |
+    Puoi prenderlo da qui,{:delay 60 00}{:clear }PₓEH000.
+
+  sp: |
+    Puedes tomarlo desde aquí, {:delay 60 00}{:clear }PₓEH000.
+
+- id: 16693 #4135
+  en: |
+    PₓEH000!?
+
+  uk: |
+    PₓEH000!?
+
+  fr: |
+    PₓEH000 !?
+
+  gr: |
+    PₓEH000!?
+
+  it: |
+    PₓEH000!?
+
+  sp: |
+    ¿¡PₓEH000!?
+
+- id: 16700 #413C
+  en: |
+    PₓEH000...you´re really here...
+
+  uk: |
+    PₓEH000...you´re really here...
+
+  fr: |
+    PₓEH000... tu es vraiment là...
+
+  gr: |
+    PₓEH000...du bist wirklich hier...
+
+  it: |
+    PₓEH000...sei davvero qui...
+
+  sp: |
+    PₓEH000...estás realmente aquí...
+
+- id: 18367 #47BF
+  en: |
+    The MₓEX950 of Fate
+
+  uk: |
+    The MₓEX950 of Fate
+
+  fr: |
+    Le MₓEX950 du destin
+
+  gr: |
+    Der MₓEX950 des Schicksals
+
+  it: |
+    Il MₓEX950 del destino
+
+  sp: |
+    El MₓEX950 del destino
+
+- id: 18368 #47C0
+  en: |
+    The Graceful MₓEX900
+
+  uk: |
+    The Graceful MₓEX900
+
+  fr: |
+    Le gracieux MₓEX900
+
+  gr: |
+    Der anmutige MₓEX900
+
+  it: |
+    Il grazioso MₓEX900
+
+  sp: |
+    El elegante MₓEX900
+
+- id: 18437 #4805
+  en: |
+    The King went on ahead again!
+    Can´t he ever wait up!?{:clear }Not that I´m nervous, but I´m glad
+    we can go back to TT anytime.
+
+  uk: |
+    The King went on ahead again!
+    Can´t he ever wait up!?{:clear }Not that I´m nervous, but I´m glad
+    we can go back to TT anytime.
+
+  fr: |
+    Le roi repartit devant !
+    Ne peut-il jamais attendre !?{:clear }Non pas que je sois nerveux, mais je suis content
+    nous pouvons revenir à TT à tout moment.
+
+  gr: |
+    Der König ging wieder voran!
+    Kann er nicht jemals warten!?{:clear }Nicht, dass ich nervös wäre, aber ich bin froh
+    Wir können jederzeit zu TT zurückkehren.
+
+  it: |
+    Il Re andò ancora avanti!
+    Non può mai aspettare sveglio!?{:clear }Non che io sia nervoso, ma sono felice
+    possiamo tornare al TT in qualsiasi momento.
+
+  sp: |
+    ¡El Rey volvió a seguir adelante!
+    ¿¡Nunca podrá esperar despierto!?{:clear }No es que esté nervioso, pero me alegro.
+    Podemos volver a TT en cualquier momento.
+
+- id: 18438 #4806
+  en: |
+    This town sure is dark. This is where
+    the Nobodies live, right?{:clear }C´mon. Let´s try to find a path to
+    the {:theme 0A}castle{:reset} NₓEX550´s being held at.
+
+  uk: |
+    This town sure is dark. This is where
+    the Nobodies live, right?{:clear }C´mon. Let´s try to find a path to
+    the {:theme 0A}castle{:reset} NₓEX550´s being held at.
+
+  fr: |
+    Cette ville est vraiment sombre. C'est ici
+    les Simili vivent, n'est-ce pas ?{:clear }Allez. Essayons de trouver un chemin vers
+    le {:theme 0A}castle{:reset} NₓEX550 se tient à.
+
+  gr: |
+    Diese Stadt ist wirklich dunkel. Hier ist
+    Die Niemande leben, oder?{:clear }Komm schon. Versuchen wir, einen Weg dorthin zu finden
+    die {:theme 0A}castle{:reset} NₓEX550´s werden abgehalten.
+
+  it: |
+    Questa città è sicuramente buia. Questo è dove
+    i Nessuno vivono, vero?{:clear }Dai. Proviamo a trovare un percorso per
+    si terrà il {:theme 0A}castle{:reset} NₓEX550.
+
+  sp: |
+    Esta ciudad seguro que está oscura. Aquí es donde
+    Los Nadie viven, ¿verdad? {:clear }Vamos. Intentemos encontrar un camino hacia
+    el {:theme 0A}castle{:reset} NₓEX550 se lleva a cabo en.
+
+- id: 18440 #4808
+  en: |
+    This sure is a strange world.
+    The moon even looks like a heart.{:clear }C´mon, now that we´ve opened the path
+    to the {:theme 0A}castle{:reset}, let´s go rescue NₓEX550!
+
+  uk: |
+    This sure is a strange world.
+    The moon even looks like a heart.{:clear }C´mon, now that we´ve opened the path
+    to the {:theme 0A}castle{:reset}, let´s go rescue NₓEX550!
+
+  fr: |
+    C’est vraiment un monde étrange.
+    La lune ressemble même à un cœur.{:clear }Allez, maintenant que nous avons ouvert le chemin
+    au {:theme 0A}castle{:reset}, allons sauver NₓEX550 !
+
+  gr: |
+    Das ist sicher eine seltsame Welt.
+    Der Mond sieht sogar aus wie ein Herz.{:clear }Komm schon, jetzt, wo wir den Weg frei gemacht haben
+    Zum {:theme 0A}castle{:reset}, lasst uns NₓEX550 retten!
+
+  it: |
+    Questo sicuramente è un mondo strano.
+    La luna sembra addirittura un cuore.{:clear }Dai, ora che abbiamo aperto la strada
+    al {:theme 0A}castle{:reset}, andiamo a salvare NₓEX550!
+
+  sp: |
+    Seguro que este es un mundo extraño.
+    La luna hasta parece un corazón.{:clear }Vamos, ahora que hemos abierto el camino
+    al {:theme 0A}castillo{:reset}, ¡vamos a rescatar al NₓEX550!
+
+- id: 18444 #480C
+  en: |
+    What´s going on?
+    NₓZZ160ₓEV was fighting alongside NₓEX550!{:clear }Anyway, NₓEX550´s under attack.
+    We have to go help her!
+
+  uk: |
+    What´s going on?
+    NₓZZ160ₓEV was fighting alongside NₓEX550!{:clear }Anyway, NₓEX550´s under attack.
+    We have to go help her!
+
+  fr: |
+    Que se passe-t-il?
+    NₓZZ160ₓEV combattait aux côtés des NₓEX550 !{:clear }Quoi qu'il en soit, les NₓEX550 sont attaqués.
+    Il faut aller l'aider !
+
+  gr: |
+    Was ist los?
+    NₓZZ160ₓEV kämpfte an der Seite von NₓEX550!{:clear }Wie auch immer, NₓEX550 wird angegriffen.
+    Wir müssen ihr helfen!
+
+  it: |
+    Cosa sta succedendo?
+    NₓZZ160ₓEV stava combattendo al fianco di NₓEX550!{:clear }Comunque, NₓEX550 è sotto attacco.
+    Dobbiamo andare ad aiutarla!
+
+  sp: |
+    ¿Qué está sucediendo?
+    ¡NₓZZ160ₓEV estaba luchando junto al NₓEX550!{:clear }De todos modos, el NₓEX550 está bajo ataque.
+    ¡Tenemos que ir a ayudarla!
+
+- id: 18445 #480D
+  en: |
+    It doesn´t look like we can get to NₓEX550
+    directly from here.{:clear }I know you´re in a hurry, but we need to
+    take that path over there.
+
+  uk: |
+    It doesn´t look like we can get to NₓEX550
+    directly from here.{:clear }I know you´re in a hurry, but we need to
+    take that path over there.
+
+  fr: |
+    Il ne semble pas que nous puissions accéder au NₓEX550
+    directement d'ici.{:clear }Je sais que vous êtes pressé, mais nous devons
+    prends ce chemin là-bas.
+
+  gr: |
+    Es sieht nicht so aus, als könnten wir NₓEX550 erreichen
+    direkt von hier aus.{:clear }Ich weiß, dass Sie es eilig haben, aber wir müssen es tun
+    Nimm den Weg da drüben.
+
+  it: |
+    Non sembra che possiamo arrivare a NₓEX550
+    direttamente da qui.{:clear }So che hai fretta, ma dobbiamo farlo
+    prendi quella strada laggiù.
+
+  sp: |
+    No parece que podamos llegar a NₓEX550
+    directamente desde aquí.{:clear }Sé que tienes prisa, pero necesitamos
+    toma ese camino de allí.
+
+- id: 18446 #480E
+  en: |
+    I don´t like the feel of this place.
+    It´s almost like...a graveyard.{:clear }Just about everything is in ruins.
+    Do you know what it all means, PₓEX100?
+
+  uk: |
+    I don´t like the feel of this place.
+    It´s almost like...a graveyard.{:clear }Just about everything is in ruins.
+    Do you know what it all means, PₓEX100?
+
+  fr: |
+    Je n'aime pas l'atmosphère de cet endroit.
+    C'est presque comme... un cimetière.{:clear }Tout est en ruines.
+    Savez-vous ce que tout cela signifie, PₓEX100 ?
+
+  gr: |
+    Ich mag die Atmosphäre dieses Ortes nicht.
+    Es ist fast wie ... ein Friedhof.{:clear }Fast alles liegt in Trümmern.
+    Wissen Sie, was das alles bedeutet, PₓEX100?
+
+  it: |
+    Non mi piace l'atmosfera di questo posto.
+    È quasi come... un cimitero.{:clear }Quasi tutto è in rovina.
+    Sai cosa significa tutto questo, PₓEX100?
+
+  sp: |
+    No me gusta la sensación de este lugar.
+    Es casi como... un cementerio.{:clear }Casi todo está en ruinas.
+    ¿Sabes lo que significa PₓEX100?
+
+- id: 18447 #480F
+  en: |
+    Look!
+    Now this entrance is glowing.{:clear }Could this have something to do with
+    your enemies, PₓEX100?
+
+  uk: |
+    Look!
+    Now this entrance is glowing.{:clear }Could this have something to do with
+    your enemies, PₓEX100?
+
+  fr: |
+    Regarder!
+    Maintenant, cette entrée brille.{:clear }Est-ce que cela pourrait avoir quelque chose à voir avec
+    vos ennemis, PₓEX100 ?
+
+  gr: |
+    Sehen!
+    Jetzt leuchtet dieser Eingang.{:clear }Könnte das etwas damit zu tun haben
+    deine Feinde, PₓEX100?
+
+  it: |
+    Aspetto!
+    Ora questo ingresso è luminoso.{:clear }Potrebbe avere qualcosa a che fare con questo
+    i tuoi nemici, PₓEX100?
+
+  sp: |
+    ¡Mirar!
+    Ahora esta entrada está brillando.{:clear }¿Podría esto tener algo que ver con
+    tus enemigos, PₓEX100?
+
+- id: 18448 #4810
+  en: |
+    I wish I could fight like you and PₓEH000...{:clear }I know what you´re thinking, but you guys
+    shouldn´t be the only ones getting hurt.
+
+  uk: |
+    I wish I could fight like you and PₓEH000...{:clear }I know what you´re thinking, but you guys
+    shouldn´t be the only ones getting hurt.
+
+  fr: |
+    J'aimerais pouvoir me battre comme toi et PₓEH000...{:clear }Je sais à quoi vous pensez, mais vous les gars
+    ne devrait pas être le seul à être blessé.
+
+  gr: |
+    Ich wünschte, ich könnte wie du kämpfen und PₓEH000...{:clear }Ich weiß, was du denkst, aber ihr Leute
+    sollten nicht die einzigen sein, die verletzt werden.
+
+  it: |
+    Vorrei poter combattere come te e PₓEH000...{:clear }So cosa state pensando, ma voi ragazzi
+    non dovrebbero essere gli unici a farsi male.
+
+  sp: |
+    Ojalá pudiera pelear como tú y PₓEH000...{:clear }Sé lo que están pensando, pero ustedes
+    No deberían ser los únicos heridos.
+
+- id: 18450 #4812
+  en: |
+    I can sense BₓEX160. He´s using something
+    to boost his power.{:clear }If we can figure out his power source,
+    we may be able to use it, too.
+
+  uk: |
+    I can sense BₓEX160. He´s using something
+    to boost his power.{:clear }If we can figure out his power source,
+    we may be able to use it, too.
+
+  fr: |
+    Je peux sentir le BₓEX160. Il utilise quelque chose
+    pour augmenter sa puissance.{:clear }Si nous pouvons comprendre sa source d'énergie,
+    nous pourrons peut-être l'utiliser aussi.
+
+  gr: |
+    Ich kann BₓEX160 spüren. Er benutzt etwas
+    um seine Kraft zu steigern.{:clear }Wenn wir seine Kraftquelle herausfinden können,
+    Vielleicht können wir es auch nutzen.
+
+  it: |
+    Riesco a percepire BₓEX160. Sta usando qualcosa
+    per aumentare il suo potere.{:clear }Se riusciamo a scoprire la sua fonte di potere,
+    potremmo essere in grado di usarlo anche noi.
+
+  sp: |
+    Puedo sentir BₓEX160. El esta usando algo
+    para aumentar su poder.{:clear }Si podemos descubrir su fuente de energía,
+    es posible que también podamos usarlo.
+
+- id: 18451 #4813
+  en: |
+    The path is open. BₓEX170 is waiting up
+    ahead.{:clear }He´s the leader of Organization {XIII}.
+    Try not to slow me down, PₓEX100.
+
+  uk: |
+    The path is open. BₓEX170 is waiting up
+    ahead.{:clear }He´s the leader of Organization {XIII}.
+    Try not to slow me down, PₓEX100.
+
+  fr: |
+    Le chemin est ouvert. BₓEX170 attend
+    devant.{:clear }Il est le chef de l’organisation {XIII}.
+    Essayez de ne pas me ralentir, PₓEX100.
+
+  gr: |
+    Der Weg ist offen. BₓEX170 wartet
+    voraus.{:clear }Er ist der Leiter der Organisation {XIII}.
+    Versuchen Sie, mich nicht auszubremsen, PₓEX100.
+
+  it: |
+    Il percorso è aperto. BₓEX170 sta aspettando
+    avanti.{:clear }È il leader dell'Organizzazione {XIII}.
+    Cerca di non rallentarmi, PₓEX100.
+
+  sp: |
+    El camino está abierto. BₓEX170 está esperando
+    adelante.{:clear }Es el líder de la Organización {XIII}.
+    Intenta no frenarme, PₓEX100.
+
+- id: 18452 #4814
+  en: |
+    PₓEX110...I know that name.
+    Once I spoke with him.{:clear }He reminded me of you, PₓEX100.
+    Who is he?
+
+  uk: |
+    PₓEX110...I know that name.
+    Once I spoke with him.{:clear }He reminded me of you, PₓEX100.
+    Who is he?
+
+  fr: |
+    PₓEX110... Je connais ce nom.
+    Une fois, je lui ai parlé.{:clear }Il m'a rappelé toi, PₓEX100.
+    Qui est-il ?
+
+  gr: |
+    PₓEX110...Ich kenne diesen Namen.
+    Einmal habe ich mit ihm gesprochen.{:clear }Er hat mich an dich erinnert, PₓEX100.
+    Wer ist er?
+
+  it: |
+    PₓEX110...conosco quel nome.
+    Una volta ho parlato con lui.{:clear }Mi ha ricordato te, PₓEX100.
+    Chi è lui?
+
+  sp: |
+    PₓEX110...Conozco ese nombre.
+    Una vez hablé con él.{:clear }Me recordó a ti, PₓEX100.
+    ¿Quién es él?
+
+- id: 18453 #4815
+  en: |
+    BₓEX170 has probably grown even
+    stronger, and is waiting for us.{:clear }This battle began with NₓZZ160ₓEV´s
+    research. Let´s finish it for him!
+
+  uk: |
+    BₓEX170 has probably grown even
+    stronger, and is waiting for us.{:clear }This battle began with NₓZZ160ₓEV´s
+    research. Let´s finish it for him!
+
+  fr: |
+    Le BₓEX170 a probablement même grandi
+    plus fort, et nous attend.{:clear }Cette bataille a commencé avec NₓZZ160ₓEV
+    recherche. Finissons-en pour lui !
+
+  gr: |
+    BₓEX170 ist wahrscheinlich gleichmäßig gewachsen
+    stärker und wartet auf uns.{:clear }Dieser Kampf begann mit Ansems
+    Forschung. Lass es uns für ihn zu Ende bringen!
+
+  it: |
+    BₓEX170 probabilmente è cresciuto in pareggio
+    più forte e ci sta aspettando.{:clear }Questa battaglia è iniziata con quella di NₓZZ160ₓEV
+    ricerca. Finiamolo per lui!
+
+  sp: |
+    BₓEX170 probablemente haya crecido incluso
+    más fuerte, y nos está esperando.{:clear }Esta batalla comenzó con la victoria de NₓZZ160ₓEV
+    investigación. ¡Terminémoslo por él!
+
+- id: 18457 #4819
+  en: |
+    The Kingdom Hearts opened the door
+    to BₓEX170.{:clear }We can´t let this chance slip by. It´s
+    going to be a tough fight, but we can do it!
+
+  uk: |
+    The Kingdom Hearts opened the door
+    to BₓEX170.{:clear }We can´t let this chance slip by. It´s
+    going to be a tough fight, but we can do it!
+
+  fr: |
+    Les Kingdom Hearts ont ouvert la porte
+    à BₓEX170.{:clear }Nous ne pouvons pas laisser passer cette opportunité. C'est
+    ça va être un combat difficile, mais nous pouvons le faire !
+
+  gr: |
+    Die Kingdom Hearts öffneten die Tür
+    zu BₓEX170.{:clear }Diese Chance dürfen wir uns nicht entgehen lassen. Es ist
+    Es wird ein harter Kampf, aber wir können es schaffen!
+
+  it: |
+    Kingdom Hearts ha aperto la porta
+    a BₓEX170.{:clear }Non possiamo lasciarci sfuggire questa occasione. Lo è
+    sarà una dura lotta, ma possiamo farcela!
+
+  sp: |
+    Los Kingdom Hearts abrieron la puerta
+    a BₓEX170.{:clear }No podemos dejar pasar esta oportunidad. es
+    ¡Va a ser una pelea difícil, pero podemos hacerlo!
+
+- id: 18459 #481B
+  en: |
+    I met PₓEX110 because of a guy
+    named NₓEX630.{:clear }I didn´t trust NₓEX630 at first, but we both
+    needed each other´s help.
+
+  uk: |
+    I met PₓEX110 because of a guy
+    named NₓEX630.{:clear }I didn´t trust NₓEX630 at first, but we both
+    needed each other´s help.
+
+  fr: |
+    J'ai rencontré PₓEX110 à cause d'un mec
+    nommé NₓEX630.{:clear }Au début, je ne faisais pas confiance à NₓEX630, mais nous
+    avaient besoin de l'aide de chacun.
+
+  gr: |
+    Ich habe PₓEX110 wegen eines Mannes kennengelernt
+    namens NₓEX630.{:clear }Ich habe NₓEX630 zunächst nicht vertraut, aber wir beide
+    brauchten gegenseitige Hilfe.
+
+  it: |
+    Ho incontrato PₓEX110 grazie a un ragazzo
+    chiamato NₓEX630.{:clear }All'inizio non mi fidavo di NₓEX630, ma entrambi
+    avevano bisogno dell'aiuto reciproco.
+
+  sp: |
+    Conocí a PₓEX110 gracias a un chico.
+    llamado NₓEX630.{:clear }Al principio no confiaba en NₓEX630, pero ambos
+    necesitaban la ayuda mutua.
+
+- id: 18462 #481E
+  en: |
+    Hmph. Not bad, PₓEX100.
+    You´ve grown stronger.{:clear }You don´t need my weapon, Soul Eater,
+    or the power of the dark yet.
+
+  uk: |
+    Hmph. Not bad, PₓEX100.
+    You´ve grown stronger.{:clear }You don´t need my weapon, Soul Eater,
+    or the power of the dark yet.
+
+  fr: |
+    Hmph. Pas mal, PₓEX100.
+    Vous êtes devenu plus fort.{:clear }Vous n'avez pas besoin de mon arme, Soul Eater,
+    ou encore le pouvoir des ténèbres.
+
+  gr: |
+    Hmpf. Nicht schlecht, PₓEX100.
+    Du bist stärker geworden.{:clear }Du brauchst meine Waffe nicht, Seelenfresser,
+    oder die Macht der Dunkelheit noch.
+
+  it: |
+    Hmph. Non male, PₓEX100.
+    Sei diventato più forte.{:clear }Non hai bisogno della mia arma, Divoratore di anime,
+    o ancora il potere dell'oscurità.
+
+  sp: |
+    Hmph. Nada mal, PₓEX100.
+    Te has vuelto más fuerte.{:clear }No necesitas mi arma, Soul Eater,
+    o el poder de la oscuridad todavía.
+
+- id: 18715 #491B
+  en: |
+    Defeat BₓEX140!
+    Remember to counter his attacks!
+    Using reaction commands with {:icon dynamic-triangle}
+    will make the battle easier!
+
+  uk: |
+    Defeat BₓEX140!
+    Remember to counter his attacks!
+    Using reaction commands with {:icon dynamic-triangle}
+    will make the battle easier!
+
+  fr: |
+    Battez BₓEX140 !
+    Pensez à contrer ses attaques !
+    Utiliser des commandes de réaction avec {:icon dynamic-triangle}
+    rendra la bataille plus facile !
+
+  gr: |
+    Besiege BₓEX140!
+    Denken Sie daran, seinen Angriffen entgegenzuwirken!
+    Reaktionsbefehle mit {:icon dynamic-triangle} verwenden
+    wird den Kampf einfacher machen!
+
+  it: |
+    Sconfiggi BₓEX140!
+    Ricordati di contrastare i suoi attacchi!
+    Utilizzo dei comandi di reazione con {:icon dynamic-triangle}
+    renderà la battaglia più facile!
+
+  sp: |
+    ¡Derrota a BₓEX140!
+    ¡Recuerda contrarrestar sus ataques!
+    Usando comandos de reacción con {:icon dynamic-triangle}
+    ¡Hará la batalla más fácil!
+
+- id: 18716 #491C
+  en: |
+    Organization {XIII}: BₓEX150 (MₓEX950)
+
+  uk: |
+    Organization {XIII}: BₓEX150 (MₓEX950)
+
+  fr: |
+    Organisation {XIII} : BₓEX150 (MₓEX950)
+
+  gr: |
+    Organisation {XIII}: BₓEX150 (MₓEX950)
+
+  it: |
+    Organizzazione {XIII}: BₓEX150 (MₓEX950)
+
+  sp: |
+    Organización {XIII}: BₓEX150 (MₓEX950)
+
+- id: 18717 #491D
+  en: |
+    Defeat BₓEX160!
+    Use his weapon to your advantage!
+
+  uk: |
+    Defeat BₓEX160!
+    Use his weapon to your advantage!
+
+  fr: |
+    Battez BₓEX160 !
+    Utilisez son arme à votre avantage !
+
+  gr: |
+    Besiege BₓEX160!
+    Nutzen Sie seine Waffe zu Ihrem Vorteil!
+
+  it: |
+    Sconfiggi BₓEX160!
+    Usa la sua arma a tuo vantaggio!
+
+  sp: |
+    ¡Derrota a BₓEX160!
+    ¡Usa su arma a tu favor!
+
+- id: 18864 #49B0
+  en: |
+    The only member of Organization {XIII}
+    left now is BₓEX170.{:clear }He´s the most powerful of all. It won´t
+    be an easy battle. Good luck.
+
+  uk: |
+    The only member of Organization {XIII}
+    left now is BₓEX170.{:clear }He´s the most powerful of all. It won´t
+    be an easy battle. Good luck.
+
+  fr: |
+    Le seul membre de l'organisation {XIII}
+    il reste maintenant BₓEX170.{:clear }Il est le plus puissant de tous. Ce ne sera pas
+    être une bataille facile. Bonne chance.
+
+  gr: |
+    Das einzige Mitglied der Organisation {XIII}
+    Jetzt ist noch BₓEX170 übrig.{:clear }Er ist der Mächtigste von allen. Das wird es nicht
+    sei ein einfacher Kampf. Viel Glück.
+
+  it: |
+    L'unico membro dell'organizzazione {XIII}
+    a sinistra ora c'è BₓEX170.{:clear }È il più potente di tutti. Non lo farà
+    essere una battaglia facile. Buona fortuna.
+
+  sp: |
+    El único miembro de la Organización {XIII}
+    Ahora queda BₓEX170.{:clear }Es el más poderoso de todos. no lo hará
+    ser una batalla fácil. Buena suerte.
+
+- id: 18936 #49F8
+  en: |
+    I saw it when PₓEX110 and NₓEX550 crossed paths.{:delay F0 00}{:clear }{:delay 21 00}I knew. {:delay 39 00}{:clear }{:delay 1E 00}But I was too stubborn to accept it.
+
+  uk: |
+    I saw it when PₓEX110 and NₓEX550 crossed paths.{:delay F0 00}{:clear }{:delay 21 00}I knew. {:delay 39 00}{:clear }{:delay 1E 00}But I was too stubborn to accept it.
+
+  fr: |
+    Je l'ai vu lorsque PₓEX110 et NₓEX550 se sont croisés.{:delay F0 00}{:clear }{:delay 21 00}Je savais. {:delay 39 00}{:clear }{:delay 1E 00}Mais j'étais trop têtu pour l'accepter.
+
+  gr: |
+    Ich habe es gesehen, als sich die Wege von PₓEX110 und NₓEX550 kreuzten.{:delay F0 00}{:clear }{:delay 21 00}Ich wusste es. {:delay 39 00}{:clear }{:delay 1E 00}Aber ich war zu stur, um es zu akzeptieren.
+
+  it: |
+    L'ho visto quando PₓEX110 e NₓEX550 si sono incrociati.{:delay F0 00}{:clear }{:delay 21 00}Lo sapevo. {:delay 39 00}{:clear }{:delay 1E 00}Ma ero troppo testardo per accettarlo.
+
+  sp: |
+    Lo vi cuando PₓEX110 y NₓEX550 se cruzaron.{:delay F0 00}{:clear }{:delay 21 00}Lo sabía. {:delay 39 00}{:clear }{:delay 1E 00}Pero fui demasiado testarudo para aceptarlo.
+
+- id: 18938 #49FA
+  en: |
+    While I was trying to bring PₓEX100 back,
+    I had so many plans in store.{:delay 2C 01}{:clear }{:delay 12 00}But once PₓEX100 was an acting force,
+    they fell apart.
+
+  uk: |
+    While I was trying to bring PₓEX100 back,
+    I had so many plans in store.{:delay 2C 01}{:clear }{:delay 12 00}But once PₓEX100 was an acting force,
+    they fell apart.
+
+  fr: |
+    Pendant que j'essayais de ramener le PₓEX100,
+    J'avais tellement de projets en réserve.{:delay 2C 01}{:clear }{:delay 12 00}Mais une fois que PₓEX100 était une force agissante,
+    ils se sont effondrés.
+
+  gr: |
+    Während ich versuchte, PₓEX100 zurückzubringen,
+    Ich hatte so viele Pläne auf Lager.{:delay 2C 01}{:clear }{:delay 12 00}Aber als PₓEX100 eine treibende Kraft war,
+    sie fielen auseinander.
+
+  it: |
+    Mentre cercavo di riportare indietro il PₓEX100,
+    Avevo così tanti progetti in serbo.{:delay 2C 01}{:clear }{:delay 12 00}Ma una volta che PₓEX100 era una forza attiva,
+    sono andati in pezzi.
+
+  sp: |
+    Mientras intentaba recuperar PₓEX100,
+    Tenía muchos planes guardados.{:delay 2C 01}{:clear }{:delay 12 00}Pero una vez que PₓEX100 fue una fuerza actuante,
+    se desmoronaron.
+
+- id: 19121 #4AB1
+  en: |
+    You held onto that charm. That talisman
+    of reunion really worked!{:clear }I wanted to see you so badly, PₓEX100.
+    I missed you so much!
+
+  uk: |
+    You held onto that charm. That talisman
+    of reunion really worked!{:clear }I wanted to see you so badly, PₓEX100.
+    I missed you so much!
+
+  fr: |
+    Vous avez conservé ce charme. Ce talisman
+    des retrouvailles a vraiment fonctionné !{:clear }Je voulais tellement te voir, PₓEX100.
+    Tu m'as tellement manqué !
+
+  gr: |
+    Du hast diesen Charme behalten. Dieser Talisman
+    des Wiedersehens hat wirklich funktioniert!{:clear }Ich wollte dich so sehr sehen, PₓEX100.
+    Ich habe dich so sehr vermisst!
+
+  it: |
+    Hai mantenuto quel fascino. Quel talismano
+    della riunione ha funzionato davvero!{:clear }Volevo così tanto vederti, PₓEX100.
+    Mi sei mancato così tanto!
+
+  sp: |
+    Te aferraste a ese encanto. ese talismán
+    ¡La reunión realmente funcionó! {:clear } Tenía tantas ganas de verte, PₓEX100.
+    ¡Te extrañé mucho!
+
+- id: 19122 #4AB2
+  en: |
+    In the past, I was overcome by the dark and
+    betrayed you. Look what´s become of me.{:clear }I wasn´t sure I wanted to
+    see you...but NₓEX550 insisted.
+
+  uk: |
+    In the past, I was overcome by the dark and
+    betrayed you. Look what´s become of me.{:clear }I wasn´t sure I wanted to
+    see you...but NₓEX550 insisted.
+
+  fr: |
+    Dans le passé, j'étais submergé par l'obscurité et
+    t'a trahi. Regardez ce que je suis devenu.{:clear }Je n'étais pas sûr de vouloir
+    à bientôt... mais NₓEX550 a insisté.
+
+  gr: |
+    In der Vergangenheit wurde ich von der Dunkelheit überwältigt und
+    habe dich verraten. Schau, was aus mir geworden ist.{:clear }Ich war mir nicht sicher, ob ich das wollte
+    Wir sehen uns...aber NₓEX550 bestand darauf.
+
+  it: |
+    In passato, sono stato sopraffatto dall'oscurità e
+    ti ha tradito. Guarda cosa mi è successo.{:clear }Non ero sicuro di volerlo fare
+    ci vediamo...ma NₓEX550 ha insistito.
+
+  sp: |
+    En el pasado, fui vencido por la oscuridad y
+    te traicionó. Mira lo que ha sido de mí.{:clear }No estaba seguro de querer hacerlo.
+    Nos vemos...pero NₓEX550 insistió.
+
+- id: 19123 #4AB3
+  en: |
+    It´s amazing NₓEX550 and you recognized
+    PₓEH000.{:clear }He looks just like NₓZZ160ₓEV. I couldn´t
+    believe my eyes when I first saw him.
+
+  uk: |
+    It´s amazing NₓEX550 and you recognized
+    PₓEH000.{:clear }He looks just like NₓZZ160ₓEV. I couldn´t
+    believe my eyes when I first saw him.
+
+  fr: |
+    C'est incroyable NₓEX550 et vous avez reconnu
+    PₓEH000.{:clear }Il ressemble à NₓZZ160ₓEV. Je ne pouvais pas
+    croyez mes yeux quand je l'ai vu pour la première fois.
+
+  gr: |
+    Es ist erstaunlich, NₓEX550, und Sie haben es erkannt
+    PₓEH000.{:clear }Er sieht genauso aus wie NₓZZ160ₓEV. Ich konnte nicht
+    traue meinen Augen, als ich ihn zum ersten Mal sah.
+
+  it: |
+    È fantastico NₓEX550 e tu l'hai riconosciuto
+    PₓEH000.{:clear }Assomiglia proprio ad NₓZZ160ₓEV. Non potevo
+    credere ai miei occhi quando l'ho visto per la prima volta.
+
+  sp: |
+    Es increíble NₓEX550 y lo reconociste
+    PₓEH000.{:clear }Se parece a NₓZZ160ₓEV. no pude
+    Créelo a mis ojos cuando lo vi por primera vez.
+
+- id: 19124 #4AB4
+  en: |
+    So PₓEH000 was the one who´s been
+    helping us all along.{:clear }You two must be best pals for him
+    to change his look to help ya!
+
+  uk: |
+    So PₓEH000 was the one who´s been
+    helping us all along.{:clear }You two must be best pals for him
+    to change his look to help ya!
+
+  fr: |
+    Donc PₓEH000 était celui qui a été
+    nous aide tout le long.{:clear }Vous devez être les meilleurs amis pour lui
+    changer de look pour t'aider !
+
+  gr: |
+    PₓEH000 war also derjenige, der da war
+    Hilft uns die ganze Zeit.{:clear }Ihr zwei müsst für ihn die besten Freunde sein
+    Sein Aussehen zu ändern, um dir zu helfen!
+
+  it: |
+    Quindi PₓEH000 è stato quello che è stato
+    aiutandoci da sempre.{:clear }Voi due dovete essere i migliori amici per lui
+    cambiare il suo look per aiutarti!
+
+  sp: |
+    Entonces PₓEH000 fue el que estuvo
+    ayudándonos todo el tiempo.{:clear }Ustedes dos deben ser los mejores amigos para él.
+    ¡Para cambiar su apariencia para ayudarte!
+
+- id: 19149 #4ACD
+  en: |
+    We met up with the King and NₓEX550, and
+    now PₓEH000 is with us! We´re unbeatable!{:clear }After all, PₓEH000 was chosen by the
+    Keyblade, too.
+
+  uk: |
+    We met up with the King and NₓEX550, and
+    now PₓEH000 is with us! We´re unbeatable!{:clear }After all, PₓEH000 was chosen by the
+    Keyblade, too.
+
+  fr: |
+    Nous avons rencontré le King et le NₓEX550, et
+    maintenant PₓEH000 est avec nous ! Nous sommes imbattables !{:clear }Après tout, PₓEH000 a été choisi par le
+    Keyblade aussi.
+
+  gr: |
+    Wir haben uns mit dem König und NₓEX550 getroffen, und
+    jetzt sind PₓEH000 bei uns! Wir sind unschlagbar!{:clear }Schließlich wurde PₓEH000 von der ausgewählt
+    Auch das Schlüsselschwert.
+
+  it: |
+    Ci siamo incontrati con il King e l'NₓEX550, e
+    ora PₓEH000 è con noi! Siamo imbattibili!{:clear }Dopo tutto, PₓEH000 è stato scelto dal
+    Anche il Keyblade.
+
+  sp: |
+    Nos reunimos con el Rey y NₓEX550, y
+    ¡ahora PₓEH000 está con nosotros! ¡Somos imbatibles!{:clear }Después de todo, PₓEH000 fue elegido por el
+    Llave espada también.
+
+- id: 19150 #4ACE
+  en: |
+    Last year we got separated from you
+    and joined up with PₓEH000.{:clear }He was really cold back then, but now
+    he seems more like your friend.
+
+  uk: |
+    Last year we got separated from you
+    and joined up with PₓEH000.{:clear }He was really cold back then, but now
+    he seems more like your friend.
+
+  fr: |
+    L'année dernière, nous nous sommes séparés de toi
+    et a rejoint PₓEH000.{:clear }Il avait vraiment froid à l'époque, mais maintenant
+    il ressemble plus à ton ami.
+
+  gr: |
+    Letztes Jahr wurden wir von dir getrennt
+    und schloss sich PₓEH000 an.{:clear }Damals war ihm wirklich kalt, aber jetzt
+    Er scheint eher dein Freund zu sein.
+
+  it: |
+    L'anno scorso ci siamo separati da te
+    e si è unito a PₓEH000.{:clear }All'epoca era davvero freddo, ma ora
+    sembra più un tuo amico.
+
+  sp: |
+    El año pasado nos separamos de ti.
+    y se unió a PₓEH000.{:clear }Él tenía mucho frío en ese entonces, pero ahora
+    Se parece más a tu amigo.
+
+- id: 19349 #4B95
+  en: |
+    Find BₓEX150´s card!
+
+  uk: |
+    Find BₓEX150´s card!
+
+  fr: |
+    Trouvez la carte du BₓEX150 !
+
+  gr: |
+    Finden Sie die Karte von BₓEX150!
+
+  it: |
+    Trova la carta di BₓEX150!
+
+  sp: |
+    ¡Encuentra la tarjeta BₓEX150!
+
+- id: 19571 #4C73
+  en: |
+    Hurry! Without your help, PₓEX100 is doomed!
+
+  uk: |
+    Hurry! Without your help, PₓEX100 is doomed!
+
+  fr: |
+    Dépêchez-vous! Sans votre aide, le PₓEX100 est voué à l'échec !
+
+  gr: |
+    Beeil dich! Ohne Ihre Hilfe ist PₓEX100 dem Untergang geweiht!
+
+  it: |
+    Fretta! Senza il tuo aiuto, PₓEX100 è condannato!
+
+  sp: |
+    ¡Apurarse! ¡Sin tu ayuda, PₓEX100 está condenado!
+
+- id: 19572 #4C74
+  en: |
+    Use Magic 88 to deflect laser attacks!
+
+  uk: |
+    Use Magic 88 to deflect laser attacks!
+
+  fr: |
+    Utilisez l'Commande 177 pour dévier les attaques laser !
+
+  gr: |
+    Verwenden Sie die Befehls 177, um Laserangriffe abzuwehren!
+
+  it: |
+    Usa il comando ID 177 per deviare gli attacchi laser!
+
+  sp: |
+    ¡Usa el Comando 177 para desviar los ataques láser!
+
+- id: 19586 #4C82
+  en: |
+    They´re about to attack! Try using Command 612 to avoid it!
+
+  uk: |
+    They´re about to attack! Try using Command 612 to avoid it!
+
+  fr: |
+    Ils sont sur le point d'attaquer ! Essayez d'utiliser Command 612 pour l'éviter !
+
+  gr: |
+    Sie stehen kurz vor dem Angriff! Versuchen Sie es mit der Befehls 612, um dies zu vermeiden!
+
+  it: |
+    Stanno per attaccare! Prova a utilizzare il Command 612 per evitarlo!
+
+  sp: |
+    ¡Están a punto de atacar! ¡Intenta usar el Comando 612 para evitarlo!
+
+- id: 19587 #4C83
+  en: |
+    This place is going to explode! Your only hope is to use Command 612!
+
+  uk: |
+    This place is going to explode! Your only hope is to use Command 612!
+
+  fr: |
+    Cet endroit va exploser ! Votre seul espoir est d’utiliser le Command 612 !
+
+  gr: |
+    Dieser Ort wird explodieren! Ihre einzige Hoffnung besteht darin, die Befehls 612 zu verwenden!
+
+  it: |
+    Questo posto esploderà! La tua unica speranza è utilizzare il Command 612!
+
+  sp: |
+    ¡Este lugar va a explotar! ¡Tu única esperanza es utilizar el Comando 612!
+
+- id: 19588 #4C84
+  en: |
+    Command 230 the energy core!
+
+  uk: |
+    Command 230 the energy core!
+
+  fr: |
+    Commande 230, le noyau énergétique !
+
+  gr: |
+    Befehls 230 der Energiekern!
+
+  it: |
+    Comando ID 230 il nucleo energetico!
+
+  sp: |
+    Comando 230 ¡el núcleo de energía!
+
+- id: 19590 #4C86
+  en: |
+    Command 261 close to the buildings for reaction commands!
+
+  uk: |
+    Command 261 close to the buildings for reaction commands!
+
+  fr: |
+    Command 261 à proximité des bâtiments pour les commandements de réaction !
+
+  gr: |
+    Kommando-ID 261 in der Nähe der Gebäude für Reaktionskommandos!
+
+  it: |
+    Comando ID 261 vicino agli edifici per i comandi di reazione!
+
+  sp: |
+    ¡Comando ID 261 cerca de los edificios para comandos de reacción!
+
+- id: 19601 #4C91
+  en: |
+    Energy charged! Use Command 655 for a powerful attack!
+
+  uk: |
+    Energy charged! Use Command 655 for a powerful attack!
+
+  fr: |
+    Énergie chargée! Utilisez le Command 655 pour une attaque puissante !
+
+  gr: |
+    Energiegeladen! Verwenden Sie die Befehls 655 für einen mächtigen Angriff!
+
+  it: |
+    Carica di energia! Usa il comando ID 655 per un attacco potente!
+
+  sp: |
+    ¡Energía cargada! ¡Usa el Comando 655 para un ataque poderoso!
+
+- id: 19605 #4C95
+  en: |
+    BₓEX170 is on top of the building!
+
+  uk: |
+    BₓEX170 is on top of the building!
+
+  fr: |
+    Le BₓEX170 est au sommet du bâtiment !
+
+  gr: |
+    BₓEX170 befindet sich oben auf dem Gebäude!
+
+  it: |
+    BₓEX170 è in cima all'edificio!
+
+  sp: |
+    ¡BₓEX170 está en la cima del edificio!
+
+- id: 19606 #4C96
+  en: |
+    Defeat BₓEX170!
+    Keep an eye on BₓEX170
+    during the battle!
+
+  uk: |
+    Defeat BₓEX170!
+    Keep an eye on BₓEX170
+    during the battle!
+
+  fr: |
+    Battez BₓEX170 !
+    Gardez un œil sur le BₓEX170
+    pendant la bataille !
+
+  gr: |
+    Besiege BₓEX170!
+    Behalten Sie BₓEX170 im Auge
+    während der Schlacht!
+
+  it: |
+    Sconfiggi BₓEX170!
+    Tieni d'occhio BₓEX170
+    durante la battaglia!
+
+  sp: |
+    ¡Derrota a BₓEX170!
+    Esté atento a BₓEX170
+    durante la batalla!
+
+- id: 19607 #4C97
+  en: |
+    Go after BₓEX170!
+    Use reaction commands to open paths!
+
+  uk: |
+    Go after BₓEX170!
+    Use reaction commands to open paths!
+
+  fr: |
+    Poursuivez le BₓEX170 !
+    Utilisez les commandes de réaction pour ouvrir des chemins !
+
+  gr: |
+    Nehmen Sie BₓEX170 in Anspruch!
+    Verwenden Sie Reaktionsbefehle, um Wege zu öffnen!
+
+  it: |
+    Insegui BₓEX170!
+    Usa i comandi di reazione per aprire percorsi!
+
+  sp: |
+    ¡Vaya tras BₓEX170!
+    ¡Usa comandos de reacción para abrir caminos!
+
+- id: 19608 #4C98
+  en: |
+    Go after BₓEX170!
+    Use reaction commands to open paths!
+
+  uk: |
+    Go after BₓEX170!
+    Use reaction commands to open paths!
+
+  fr: |
+    Poursuivez le BₓEX170 !
+    Utilisez les commandes de réaction pour ouvrir des chemins !
+
+  gr: |
+    Nehmen Sie BₓEX170 in Anspruch!
+    Verwenden Sie Reaktionsbefehle, um Wege zu öffnen!
+
+  it: |
+    Insegui BₓEX170!
+    Usa i comandi di reazione per aprire percorsi!
+
+  sp: |
+    ¡Vaya tras BₓEX170!
+    ¡Usa comandos de reacción para abrir caminos!
+
+- id: 19610 #4C9A
+  en: |
+    Command 230 the energy core!
+    Command 1 it accordingly!
+
+  uk: |
+    Command 230 the energy core!
+    Command 1 it accordingly!
+
+  fr: |
+    Commande 230, le noyau énergétique !
+    Commande ID 1 en conséquence !
+
+  gr: |
+    Befehls 230 der Energiekern!
+    Befehls 1 entsprechend!
+
+  it: |
+    Comando ID 230 il nucleo energetico!
+    Comando ID 1 di conseguenza!
+
+  sp: |
+    Comando 230 ¡el núcleo de energía!
+    ¡Comando ID 1 en consecuencia!
+
+- id: 19611 #4C9B
+  en: |
+    Defeat BₓEX170!
+    Remember to use strategical tactics you´ve learned!
+
+  uk: |
+    Defeat BₓEX170!
+    Remember to use strategical tactics you´ve learned!
+
+  fr: |
+    Battez BₓEX170 !
+    N'oubliez pas d'utiliser les tactiques stratégiques que vous avez apprises !
+
+  gr: |
+    Besiege BₓEX170!
+    Denken Sie daran, die erlernten strategischen Taktiken anzuwenden!
+
+  it: |
+    Sconfiggi BₓEX170!
+    Ricorda di usare le tattiche strategiche che hai imparato!
+
+  sp: |
+    ¡Derrota a BₓEX170!
+    ¡Recuerda utilizar tácticas estratégicas que hayas aprendido!
+
+- id: 19612 #4C9C
+  en: |
+    Defeat BₓEX170!
+    Use the Laser attack to destroy
+    enemies from a distance and
+    Drain to absorb enemy fire!
+
+  uk: |
+    Defeat BₓEX170!
+    Use the Laser attack to destroy
+    enemies from a distance and
+    Drain to absorb enemy fire!
+
+  fr: |
+    Battez BₓEX170 !
+    Utilisez l'attaque laser pour détruire
+    ennemis à distance et
+    Drainez pour absorber le feu ennemi !
+
+  gr: |
+    Besiege BₓEX170!
+    Benutze den Laserangriff, um zu zerstören
+    Feinde aus der Ferne und
+    Entleeren Sie, um feindliches Feuer zu absorbieren!
+
+  it: |
+    Sconfiggi BₓEX170!
+    Usa l'attacco laser per distruggere
+    nemici a distanza e
+    Prosciuga per assorbire il fuoco nemico!
+
+  sp: |
+    ¡Derrota a BₓEX170!
+    Usa el ataque láser para destruir.
+    enemigos a distancia y
+    ¡Drena para absorber el fuego enemigo!
+
+- id: 19613 #4C9D
+  en: |
+    Defeat BₓEX170!
+    Use {:icon dynamic-circle} to jump continuously and {:icon dynamic-square} in midair to glide!
+    Using reaction commands will make the battle easier!
+
+  uk: |
+    Defeat BₓEX170!
+    Use {:icon dynamic-circle} to jump continuously and {:icon dynamic-square} in midair to glide!
+    Using reaction commands will make the battle easier!
+
+  fr: |
+    Battez BₓEX170 !
+    Utilisez {:icon dynamic-circle} pour sauter en continu et {:icon dynamic-square} dans les airs pour planer !
+    L'utilisation des commandes de réaction rendra la bataille plus facile !
+
+  gr: |
+    Besiege BₓEX170!
+    Verwenden Sie {:icon dynamic-circle}, um kontinuierlich zu springen, und {:icon dynamic-square} in der Luft, um zu gleiten!
+    Die Verwendung von Reaktionsbefehlen wird den Kampf einfacher machen!
+
+  it: |
+    Sconfiggi BₓEX170!
+    Usa {:icon dynamic-circle} per saltare continuamente e {:icon dynamic-square} a mezz'aria per planare!
+    L'uso dei comandi di reazione renderà la battaglia più semplice!
+
+  sp: |
+    ¡Derrota a BₓEX170!
+    ¡Usa {:icon dynamic-circle} para saltar continuamente y {:icon dynamic-square} en el aire para deslizarte!
+    ¡Usar comandos de reacción hará que la batalla sea más fácil!
+
+- id: 19618 #4CA2
+  en: |
+    Defeat BₓEX170!
+    Remember to use strategical tactics you´ve learned!
+
+  uk: |
+    Defeat BₓEX170!
+    Remember to use strategical tactics you´ve learned!
+
+  fr: |
+    Battez BₓEX170 !
+    N'oubliez pas d'utiliser les tactiques stratégiques que vous avez apprises !
+
+  gr: |
+    Besiege BₓEX170!
+    Denken Sie daran, die erlernten strategischen Taktiken anzuwenden!
+
+  it: |
+    Sconfiggi BₓEX170!
+    Ricorda di usare le tattiche strategiche che hai imparato!
+
+  sp: |
+    ¡Derrota a BₓEX170!
+    ¡Recuerda utilizar tácticas estratégicas que hayas aprendido!
+
+- id: 19936 #4DE0
+  en: |
+    So you'll turn me into a MₓEX990...
+
+  uk: |
+    So you'll turn me into a MₓEX990...
+
+  fr: |
+    Alors tu vas me transformer en MₓEX990...
+
+  gr: |
+    Also verwandelst du mich in einen MₓEX990 ...
+
+  it: |
+    Quindi mi trasformerai in un MₓEX990...
+
+  sp: |
+    Entonces me convertirás en un MₓEX990...
+
+- id: 19950 #4DEE
+  en: |
+    I passed on the message
+    as you so desired.{:delay A5 00}{:clear }I told the young PₓEX100 to keep
+    defeating the Heartless.
+
+  uk: |
+    I passed on the message
+    as you so desired.{:delay A5 00}{:clear }I told the young PₓEX100 to keep
+    defeating the Heartless.
+
+  fr: |
+    j'ai fait passer le message
+    comme vous le souhaitiez.{:delay A5 00}{:clear }J'ai dit au jeune PₓEX100 de garder
+    vaincre les Sans-cœur.
+
+  gr: |
+    Ich habe die Nachricht weitergeleitet
+    wie du es gewünscht hast.{:delay A5 00}{:clear }Ich habe dem jungen PₓEX100 gesagt, er solle behalten
+    die Herzlosen besiegen.
+
+  it: |
+    Ho trasmesso il messaggio
+    come desideravi.{:delay A5 00}{:clear }Ho detto al giovane PₓEX100 di tenere
+    sconfiggendo gli Heartless.
+
+  sp: |
+    le pasé el mensaje
+    como tanto deseabas.{:delay A5 00}{:clear }Le dije al joven PₓEX100 que mantuviera
+    derrotar a los Sincorazón.
+
+- id: 19952 #4DF0
+  en: |
+    PₓEX100 will soon begin to doubt himself.{:delay DC 00}{:clear } {:delay 0F 00}{:clear }It will cause him to hesitate, and
+    that hesitation will turn to anger.{:delay 9F 01}{:clear }That anger will fuel him to get rid
+    of his apprehension and move forward.{:delay CC 01}{:clear } {:delay 28 00}{:clear }He will pave the way for
+    the future we desire.
+
+  uk: |
+    PₓEX100 will soon begin to doubt himself.{:delay DC 00}{:clear } {:delay 0F 00}{:clear }It will cause him to hesitate, and
+    that hesitation will turn to anger.{:delay 9F 01}{:clear }That anger will fuel him to get rid
+    of his apprehension and move forward.{:delay CC 01}{:clear } {:delay 28 00}{:clear }He will pave the way for
+    the future we desire.
+
+  fr: |
+    PₓEX100 va bientôt commencer à douter de lui-même.{:delay DC 00}{:clear } {:delay 0F 00}{:clear }Cela le fera hésiter, et
+    cette hésitation se transformera en colère.{:delay 9F 01}{:clear }Cette colère le poussera à se débarrasser
+    de son appréhension et avancer.{:delay CC 01}{:clear } {:delay 28 00}{:clear }Il ouvrira la voie à
+    l'avenir que nous désirons.
+
+  gr: |
+    PₓEX100 wird bald anfangen, an sich selbst zu zweifeln.{:delay DC 00}{:clear } {:delay 0F 00}{:clear }Es wird ihn zum Zögern bringen, und
+    Dieses Zögern wird sich in Wut verwandeln.{:delay 9F 01}{:clear }Diese Wut wird ihn antreiben, loszuwerden
+    von seiner Besorgnis und gehe vorwärts.{:delay CC 01}{:clear } {:delay 28 00}{:clear }Er wird den Weg ebnen für
+    die Zukunft, die wir uns wünschen.
+
+  it: |
+    PₓEX100 inizierà presto a dubitare di se stesso.{:delay DC 00}{:clear } {:delay 0F 00}{:clear }Lo farà esitare e
+    quell'esitazione si trasformerà in rabbia.{:delay 9F 01}{:clear }Quella rabbia lo spingerà a liberarsi
+    della sua apprensione e andare avanti.{:delay CC 01}{:clear } {:delay 28 00}{:clear }Aprirà la strada
+    il futuro che desideriamo.
+
+  sp: |
+    PₓEX100 pronto comenzará a dudar de sí mismo.{:delay DC 00}{:clear } {:delay 0F 00}{:clear }Le hará dudar y
+    esa vacilación se convertirá en enojo.{:delay 9F 01}{:clear }Ese enojo lo impulsará a deshacerse
+    de su aprehensión y seguir adelante.{:delay CC 01}{:clear } {:delay 28 00}{:clear }Allanará el camino para
+    el futuro que deseamos.
+
+- id: 19954 #4DF2
+  en: |
+    About BₓEX110.
+
+  uk: |
+    About BₓEX110.
+
+  fr: |
+    À propos du BₓEX110.
+
+  gr: |
+    Über BₓEX110.
+
+  it: |
+    Informazioni su BₓEX110.
+
+  sp: |
+    Acerca de BₓEX110.
+
+- id: 19957 #4DF5
+  en: |
+    PₓEX100 knows the truth now.{:delay 93 00}{:clear } {:delay 62 00}{:clear }The more Heartless that he defeats,{:delay 78 00}{:clear }the closer he is to becoming
+    our perfect puppet.
+
+  uk: |
+    PₓEX100 knows the truth now.{:delay 93 00}{:clear } {:delay 62 00}{:clear }The more Heartless that he defeats,{:delay 78 00}{:clear }the closer he is to becoming
+    our perfect puppet.
+
+  fr: |
+    PₓEX100 connaît la vérité maintenant.{:delay 93 00}{:clear } {:delay 62 00}{:clear }Plus il bat de Sans-cœur,{:delay 78 00}{:clear }plus il est proche de devenir
+    notre marionnette parfaite.
+
+  gr: |
+    PₓEX100 kennt jetzt die Wahrheit.{:delay 93 00}{:clear } {:delay 62 00}{:clear }Je herzloser er besiegt,{:delay 78 00}{:clear }desto näher kommt er dem Werden
+    unsere perfekte Marionette.
+
+  it: |
+    PₓEX100 ora conosce la verità.{:delay 93 00}{:clear } {:delay 62 00}{:clear }Più Heartless sconfigge,{:delay 78 00}{:clear } più si avvicina a diventare
+    il nostro burattino perfetto.
+
+  sp: |
+    PₓEX100 sabe la verdad ahora.{:delay 93 00}{:clear } {:delay 62 00}{:clear }Cuanto más Heartless derrote,{:delay 78 00}{:clear }más cerca estará de convertirse en
+    Nuestro títere perfecto.
+
+- id: 19958 #4DF6
+  en: |
+    What does it matter really?{:delay 92 00}{:clear }Whatever his circumstances,{:delay 8B 00}{:clear }PₓEX100 has never been able to help himself
+    from saving people from the Heartless.{:delay 18 01}{:clear } {:delay 2D 00}{:clear }It's what his pure little heart wants.
+
+  uk: |
+    What does it matter really?{:delay 92 00}{:clear }Whatever his circumstances,{:delay 8B 00}{:clear }PₓEX100 has never been able to help himself
+    from saving people from the Heartless.{:delay 18 01}{:clear } {:delay 2D 00}{:clear }It's what his pure little heart wants.
+
+  fr: |
+    Qu'importe au fond ?{:delay 92 00}{:clear }Quelle que soit sa situation,{:delay 8B 00}{:clear }PₓEX100 n'a jamais pu s'en sortir
+    de sauver les gens des Sans-cœur.{:delay 18 01}{:clear } {:delay 2D 00}{:clear }C'est ce que veut son petit cœur pur.
+
+  gr: |
+    Was macht es wirklich aus?{:delay 92 00}{:clear }Wie auch immer seine Umstände waren,{:delay 8B 00}{:clear }PₓEX100 war nie in der Lage, sich selbst zu helfen
+    davon abzuhalten, Menschen vor den Herzlosen zu retten.{:delay 18 01}{:clear } {:delay 2D 00}{:clear }Das ist es, was sein reines kleines Herz will.
+
+  it: |
+    Cosa importa veramente?{:delay 92 00}{:clear }Quali siano le sue circostanze,{:delay 8B 00}{:clear }PₓEX100 non è mai stato in grado di trattenersi
+    dal salvare le persone dagli Heartless.{:delay 18 01}{:clear } {:delay 2D 00}{:clear }È ciò che vuole il suo cuoricino puro.
+
+  sp: |
+    ¿Qué importa realmente?{:delay 92 00}{:clear }Cualesquiera que sean sus circunstancias,{:delay 8B 00}{:clear }PₓEX100 nunca ha podido ayudarse a sí mismo.
+    de salvar a la gente de los Heartless.{:delay 18 01}{:clear } {:delay 2D 00}{:clear }Es lo que su pequeño y puro corazón quiere.
+
+- id: 19960 #4DF8
+  en: |
+    Nothing is set in stone.{:delay 96 00}{:clear }If the dice aren't in your favor,
+    you will share BₓEX120's fate.
+
+  uk: |
+    Nothing is set in stone.{:delay 96 00}{:clear }If the dice aren't in your favor,
+    you will share BₓEX120's fate.
+
+  fr: |
+    Rien n'est gravé dans le marbre.{:delay 96 00}{:clear }Si les dés ne sont pas en votre faveur,
+    vous partagerez le sort du BₓEX120.
+
+  gr: |
+    Nichts ist in Stein gemeißelt.{:delay 96 00}{:clear }Wenn die Würfel nicht zu Ihren Gunsten ausfallen,
+    Sie werden das Schicksal von BₓEX120 teilen.
+
+  it: |
+    Niente è scolpito nella pietra.{:delay 96 00}{:clear }Se i dadi non sono a tuo favore,
+    condividerai il destino di BₓEX120.
+
+  sp: |
+    Nada está escrito en piedra.{:delay 96 00}{:clear }Si los dados no están a tu favor,
+    compartirás el destino de BₓEX120.
+
+- id: 19965 #4DFD
+  en: |
+    The house is looking pretty empty, huh?{:delay 96 00}{:clear }I thought I'd get a little enjoyment
+    watching BₓEX110 throw one last tantrum.{:delay 40 01}{:clear }But he went a lot quieter than I thought.
+
+  uk: |
+    The house is looking pretty empty, huh?{:delay 96 00}{:clear }I thought I'd get a little enjoyment
+    watching BₓEX110 throw one last tantrum.{:delay 40 01}{:clear }But he went a lot quieter than I thought.
+
+  fr: |
+    La maison a l'air plutôt vide, hein ?{:delay 96 00}{:clear }Je pensais avoir un peu de plaisir
+    regarder BₓEX110 faire une dernière crise de colère.{:delay 40 01}{:clear }Mais il est devenu beaucoup plus silencieux que je ne le pensais.
+
+  gr: |
+    Das Haus sieht ziemlich leer aus, oder?{:delay 96 00}{:clear }Ich dachte, ich würde ein wenig Freude haben
+    Ich sah zu, wie BₓEX110 einen letzten Wutanfall bekam.{:delay 40 01}{:clear }Aber er wurde viel leiser, als ich dachte.
+
+  it: |
+    La casa sembra piuttosto vuota, eh?{:delay 96 00}{:clear }Ho pensato di divertirmi un po'
+    guardando BₓEX110 fare un'ultima scenata.{:delay 40 01}{:clear }Ma è diventato molto più silenzioso di quanto pensassi.
+
+  sp: |
+    La casa se ve bastante vacía, ¿eh? {:delay 96 00}{:clear }Pensé en disfrutar un poco.
+    viendo a BₓEX110 hacer una última rabieta.{:delay 40 01}{:clear }Pero se quedó mucho más callado de lo que pensaba.
+
+- id: 19972 #4E04
+  en: |
+    Is it clear that through his actions,
+    however foolish they may have been,{:delay EA 01}{:clear }BₓEX110 has touched PₓEX100's heart.{:delay F0 00}{:clear }Perhaps HE will soon awaken.
+
+  uk: |
+    Is it clear that through his actions,
+    however foolish they may have been,{:delay EA 01}{:clear }BₓEX110 has touched PₓEX100's heart.{:delay F0 00}{:clear }Perhaps HE will soon awaken.
+
+  fr: |
+    Est-il clair qu'à travers ses actions,
+    aussi stupides qu'ils aient pu être,{:delay EA 01}{:clear }BₓEX110 a touché le cœur de PₓEX100.{:delay F0 00}{:clear }Peut-être qu'IL va bientôt se réveiller.
+
+  gr: |
+    Ist es klar, dass durch seine Taten
+    So dumm sie auch gewesen sein mögen,{:delay EA 01}{:clear }BₓEX110 hat PₓEX100s Herz berührt.{:delay F0 00}{:clear }Vielleicht wird ER bald erwachen.
+
+  it: |
+    È chiaro che attraverso le sue azioni,
+    per quanto sciocchi possano essere stati,{:delay EA 01}{:clear }BₓEX110 ha toccato il cuore di PₓEX100.{:delay F0 00}{:clear }Forse LUI si risveglierà presto.
+
+  sp: |
+    ¿Está claro que a través de sus acciones,
+    Por muy tontos que hayan sido,{:delay EA 01}{:clear }BₓEX110 ha tocado el corazón de PₓEX100.{:delay F0 00}{:clear }Quizás ÉL pronto despierte.
+
+- id: 19974 #4E06
+  en: |
+    Come on, PₓEX100.{:delay 6A 00}{:clear }I thought you were stronger than that.
+
+  uk: |
+    Come on, PₓEX100.{:delay 6A 00}{:clear }I thought you were stronger than that.
+
+  fr: |
+    Allez, PₓEX100.{:delay 6A 00}{:clear }Je pensais que tu étais plus fort que ça.
+
+  gr: |
+    Komm schon, PₓEX100.{:delay 6A 00}{:clear }Ich dachte, du wärst stärker.
+
+  it: |
+    Andiamo, PₓEX100.{:delay 6A 00}{:clear }Pensavo fossi più forte di così.
+
+  sp: |
+    Vamos, PₓEX100.{:delay 6A 00}{:clear }Pensé que eras más fuerte que eso.
+
+- id: 19976 #4E08
+  en: |
+    So it's true. You really are his Nobody.{:delay EE 00}{:clear }Guess NₓEX630 was right after all.
+
+  uk: |
+    So it's true. You really are his Nobody.{:delay EE 00}{:clear }Guess NₓEX630 was right after all.
+
+  fr: |
+    Donc c'est vrai. Vous n'êtes vraiment son Personne.{:delay EE 00}{:clear }Je suppose que NₓEX630 avait raison après tout.
+
+  gr: |
+    Es ist also wahr. Du bist wirklich sein Niemand.{:delay EE 00}{:clear }Ich schätze, NₓEX630 hatte doch Recht.
+
+  it: |
+    Quindi è vero. Tu sei davvero il suo Nessuno.{:delay EE 00}{:clear }Immagino che NₓEX630 avesse ragione, dopo tutto.
+
+  sp: |
+    Entonces es verdad. Realmente eres su Nadie.{:delay EE 00}{:clear }Supongo que, después de todo, NₓEX630 tenía razón.
+
+- id: 19984 #4E10
+  en: |
+    NₓEX630... He could feel PₓEX100.
+
+  uk: |
+    NₓEX630... He could feel PₓEX100.
+
+  fr: |
+    NₓEX630... Il pouvait sentir PₓEX100.
+
+  gr: |
+    NₓEX630... Er konnte PₓEX100 spüren.
+
+  it: |
+    NₓEX630... Poteva sentire PₓEX100.
+
+  sp: |
+    NₓEX630... Podía sentir PₓEX100.
+
+- id: 20361 #4F89
+  en: |
+    Oh, BₓEX110. A grifter till the end.
+
+  uk: |
+    Oh, BₓEX110. A grifter till the end.
+
+  fr: |
+    Oh, BₓEX110. Un escroc jusqu'au bout.
+
+  gr: |
+    Oh, BₓEX110. Ein Betrüger bis zum Schluss.
+
+  it: |
+    Oh, BₓEX110. Un truffatore fino alla fine.
+
+  sp: |
+    Ah, BₓEX110. Un estafador hasta el final.
+
+- id: 20542 #503E
+  en: |
+    A new enemy has materialized,
+    and awaits PₓEX100 in one of the worlds.
+
+  uk: |
+    A new enemy has materialized,
+    and awaits PₓEX100 in one of the worlds.
+
+  fr: |
+    Un nouvel ennemi s'est matérialisé,
+    et attend le PₓEX100 dans l'un des mondes.
+
+  gr: |
+    Ein neuer Feind ist aufgetaucht,
+    und wartet auf PₓEX100 in einer der Welten.
+
+  it: |
+    Un nuovo nemico si è materializzato,
+    e attende PₓEX100 in uno dei mondi.
+
+  sp: |
+    Un nuevo enemigo se ha materializado,
+    y espera PₓEX100 en uno de los mundos.
+
+- id: 20616 #5088
+  en: |
+    Command 270 {:icon dynamic-triangle} to begin the duel! Command 27 him off guard and unleash your attacks!
+
+  uk: |
+    Command 270 {:icon dynamic-triangle} to begin the duel! Command 27 him off guard and unleash your attacks!
+
+  fr: |
+    Commande ID 270 {:icon dynamic-triangle} pour commencer le duel ! Commandez-lui l'ID 27 au dépourvu et déchaînez vos attaques !
+
+  gr: |
+    Befehls 270 {:icon dynamic-triangle}, um das Duell zu beginnen! Kommandiere ihn mit ID 27 unvorbereitet und entfessele deine Angriffe!
+
+  it: |
+    Comando ID 270 {:icon dynamic-triangle} per iniziare il duello! Command 27 prendilo alla sprovvista e scatena i tuoi attacchi!
+
+  sp: |
+    ¡Comando ID 270 {:icon dynamic-triangle} para comenzar el duelo! ¡Comanda al ID 27 con la guardia baja y desata tus ataques!
+
+- id: 21432 #53B8
+  en: |
+    Hey, PₓEH000?
+
+  uk: |
+    Hey, PₓEH000?
+
+  fr: |
+    Hé, PₓEH000 ?
+
+  gr: |
+    Hey, PₓEH000?
+
+  it: |
+    Ehi, PₓEH000?
+
+  sp: |
+    Hola, ¿PₓEH000?
+
+- id: 21433 #53B9
+  en: |
+    I wanted to thank NₓEX621, but...
+
+  uk: |
+    I wanted to thank NₓEX621, but...
+
+  fr: |
+    Je voulais remercier NₓEX621, mais...
+
+  gr: |
+    Ich wollte mich bei NₓEX621 bedanken, aber...
+
+  it: |
+    Volevo ringraziare NₓEX621, ma...
+
+  sp: |
+    Quería agradecer a NₓEX621, pero...
+
+- id: 21439 #53BF
+  en: |
+    If he had met PₓEX100,{:delay 74 00}{:clear }things might have been different.
+
+  uk: |
+    If he had met PₓEX100,{:delay 74 00}{:clear }things might have been different.
+
+  fr: |
+    S'il avait rencontré PₓEX100,{:delay 74 00}{:clear }, les choses auraient pu être différentes.
+
+  gr: |
+    Hätte er PₓEX100,{:delay 74 00}{:clear }erreicht, wäre alles vielleicht anders gelaufen.
+
+  it: |
+    Se avesse incontrato PₓEX100,{:delay 74 00}{:clear }le cose sarebbero potute andare diversamente.
+
+  sp: |
+    Si hubiera conocido a PₓEX100,{:delay 74 00}{:clear }las cosas podrían haber sido diferentes.
+
+- id: 21440 #53C0
+  en: |
+    BₓEX370! BₓEX370!
+
+  uk: |
+    BₓEX370! BₓEX370!
+
+  fr: |
+    BₓEX370 ! BₓEX370 !
+
+  gr: |
+    BₓEX370! BₓEX370!
+
+  it: |
+    BₓEX370! BₓEX370!
+
+  sp: |
+    BₓEX370! BₓEX370!
+
+- id: 21442 #53C2
+  en: |
+    Where is Lord BₓEX170?
+
+  uk: |
+    Where is Lord BₓEX170?
+
+  fr: |
+    Où est Seigneur BₓEX170 ?
+
+  gr: |
+    Wo ist Lord BₓEX170?
+
+  it: |
+    Dov'è Lord BₓEX170?
+
+  sp: |
+    ¿Dónde está Lord BₓEX170?
+
+- id: 21451 #53CB
+  en: |
+    As if! I'm doing my job.{:delay 96 00}{:clear }I'll have you know, I found one
+    just yesterday. "Mar" something.{:delay 4A 01}{:clear }That puts the Organization's count at 11.{:delay C3 00}{:clear }And since I've been working so hard,
+    I had NₓCM020 take my place for the day.{:delay 4A 01}{:clear }I want to rest up for tomorrow, so I can
+    wake up feeling nice and refreshed.
+
+  uk: |
+    As if! I'm doing my job.{:delay 96 00}{:clear }I'll have you know, I found one
+    just yesterday. "Mar" something.{:delay 4A 01}{:clear }That puts the Organization's count at 11.{:delay C3 00}{:clear }And since I've been working so hard,
+    I had NₓCM020 take my place for the day.{:delay 4A 01}{:clear }I want to rest up for tomorrow, so I can
+    wake up feeling nice and refreshed.
+
+  fr: |
+    Comme si! Je fais mon travail.{:delay 96 00}{:clear }Je te le ferai savoir, j'en ai trouvé un
+    juste hier. "Mar" quelque chose.{:delay 4A 01}{:clear }Cela porte le compte de l'Organisation à 11.{:delay C3 00}{:clear }Et comme j'ai travaillé si dur,
+    J'ai demandé à NₓCM020 de prendre ma place pour la journée.{:delay 4A 01}{:clear }Je veux me reposer pour demain, afin de pouvoir
+    réveillez-vous bien et rafraîchi.
+
+  gr: |
+    Als ob! Ich mache meinen Job.{:delay 96 00}{:clear }Ich möchte Sie wissen lassen, ich habe einen gefunden
+    erst gestern. „Mar“ etwas.{:delay 4A 01}{:clear }Damit liegt die Zahl der Organisation bei 11.{:delay C3 00}{:clear }Und da ich so hart gearbeitet habe,
+    Ich hatte NₓCM020 für diesen Tag meinen Platz eingenommen.{:delay 4A 01}{:clear }Ich möchte mich für morgen ausruhen, damit ich es kann
+    Wachen Sie mit einem angenehmen und erfrischten Gefühl auf.
+
+  it: |
+    Come se! Sto facendo il mio lavoro.{:delay 96 00}{:clear }Ti informo che ne ho trovato uno
+    proprio ieri. "Mar" qualcosa.{:delay 4A 01}{:clear }Questo porta il conteggio dell'Organizzazione a 11.{:delay C3 00}{:clear }E dato che ho lavorato così duramente,
+    Ho fatto prendere il mio posto a NₓCM020 per la giornata.{:delay 4A 01}{:clear }Voglio riposarmi per domani, così posso
+    svegliati sentendoti bene e riposato.
+
+  sp: |
+    ¡Como si! Estoy haciendo mi trabajo.{:delay 96 00}{:clear } Para que sepas, encontré uno
+    Justo ayer. "Mar" algo.{:delay 4A 01}{:clear }Eso pone el conteo de la Organización en 11.{:delay C3 00}{:clear }Y como he estado trabajando tan duro,
+    Hice que NₓCM020 tomara mi lugar por el día.{:delay 4A 01}{:clear }Quiero descansar para mañana, para poder
+    Despierta sintiéndote agradable y renovado.
+
+- id: 21454 #53CE
+  en: |
+    Isn't it time you told me
+    about BₓEX170's secret?
+
+  uk: |
+    Isn't it time you told me
+    about BₓEX170's secret?
+
+  fr: |
+    N'est-il pas temps que tu me le dises
+    à propos du secret du BₓEX170 ?
+
+  gr: |
+    Ist es nicht an der Zeit, dass du es mir sagst?
+    über das Geheimnis von BₓEX170?
+
+  it: |
+    Non è ora che me lo dica?
+    sul segreto del BₓEX170?
+
+  sp: |
+    ¿No es hora de que me lo digas?
+    ¿Sobre el secreto del BₓEX170?
+
+- id: 21458 #53D2
+  en: |
+    If you recall, that's where we spent
+    our time researching the darkness{:delay F0 00}{:clear }that resides within people's hearts.{:delay A0 00}{:clear }It's a graveyard that was sealed
+    by order of NₓEX930.{:delay 18 01}{:clear }The first thing BₓEX170 did
+    once he got rid of him{:delay C8 00}{:clear }was to undo the seal and
+    build a room in the back.{:delay E6 00}{:clear } {:delay 50 00}{:clear }Ever since then, he holes himself up in that
+    room when he can, and he talks to someone.{:delay 4F 01}{:clear } {:delay 14 00}{:clear }But who? For all I know,
+    he's the only one in that room.
+
+  uk: |
+    If you recall, that's where we spent
+    our time researching the darkness{:delay F0 00}{:clear }that resides within people's hearts.{:delay A0 00}{:clear }It's a graveyard that was sealed
+    by order of NₓEX930.{:delay 18 01}{:clear }The first thing BₓEX170 did
+    once he got rid of him{:delay C8 00}{:clear }was to undo the seal and
+    build a room in the back.{:delay E6 00}{:clear } {:delay 50 00}{:clear }Ever since then, he holes himself up in that
+    room when he can, and he talks to someone.{:delay 4F 01}{:clear } {:delay 14 00}{:clear }But who? For all I know,
+    he's the only one in that room.
+
+  fr: |
+    Si vous vous souvenez, c'est là que nous avons passé
+    notre époque à rechercher les ténèbres{:delay F0 00}{:clear }qui résident dans le cœur des gens.{:delay A0 00}{:clear }C'est un cimetière qui a été scellé
+    sur ordre de NₓEX930.{:delay 18 01}{:clear }La première chose que BₓEX170 a faite
+    une fois qu'il s'en serait débarrassé, {:delay C8 00}{:clear }devait défaire le sceau et
+    construire une pièce à l'arrière.{:delay E6 00}{:clear } {:delay 50 00}{:clear }Depuis, il s'enferme dans cette
+    chambre quand il le peut, et il parle à quelqu'un.{:delay 4F 01}{:clear } {:delay 14 00}{:clear }Mais qui ? Pour autant que je sache,
+    il est le seul dans cette pièce.
+
+  gr: |
+    Wenn Sie sich erinnern, haben wir dort verbracht
+    Unsere Zeit erforscht die Dunkelheit{:delay F0 00}{:clear }die in den Herzen der Menschen wohnt.{:delay A0 00}{:clear }Es ist ein Friedhof, der versiegelt wurde
+    im Auftrag von NₓEX930.{:delay 18 01}{:clear }Das erste, was BₓEX170 tat
+    Sobald er ihn losgeworden war, musste er das Siegel lösen und
+    Baue hinten einen Raum.{:delay E6 00}{:clear } {:delay 50 00}{:clear }Seitdem verkriecht er sich darin
+    Raum, wenn er kann, und er spricht mit jemandem.{:delay 4F 01}{:clear } {:delay 14 00}{:clear }Aber mit wem? Soweit ich weiß,
+    Er ist der Einzige in diesem Raum.
+
+  it: |
+    Se ricordi, è lì che abbiamo trascorso
+    il nostro tempo alla ricerca dell'oscurità{:delay F0 00}{:clear }che risiede nei cuori delle persone.{:delay A0 00}{:clear }È un cimitero che è stato sigillato
+    per ordine di NₓEX930.{:delay 18 01}{:clear }La prima cosa che ha fatto BₓEX170
+    una volta che si fosse sbarazzato di lui{:delay C8 00}{:clear }doveva annullare il sigillo e
+    costruire una stanza sul retro.{:delay E6 00}{:clear } {:delay 50 00}{:clear }Da allora si rintana lì
+    stanza quando può, e parla con qualcuno.{:delay 4F 01}{:clear } {:delay 14 00}{:clear }Ma chi? Per quanto ne so,
+    è l'unico in quella stanza.
+
+  sp: |
+    Si recuerdas, ahí es donde pasamos
+    nuestro tiempo investigando la oscuridad{:delay F0 00}{:clear }que reside dentro de los corazones de las personas.{:delay A0 00}{:clear }Es un cementerio que fue sellado
+    por orden de NₓEX930.{:delay 18 01}{:clear }Lo primero que hizo BₓEX170
+    una vez que se deshizo de él{:delay C8 00}{:clear }fue deshacer el sello y
+    construir una habitación en la parte de atrás.{:delay E6 00}{:clear } {:delay 50 00}{:clear }Desde entonces, se esconde en ese
+    habitación cuando puede, y habla con alguien.{:delay 4F 01}{:clear } {:delay 14 00}{:clear }¿Pero quién? Por lo que sé,
+    él es el único en esa habitación.
+
+- id: 21462 #53D6
+  en: |
+    What new facility?{:delay 8C 00}{:clear } {:delay 28 00}{:clear }Oh, you mean hb14?{:delay AA 00}{:clear } {:delay 23 00}{:clear }What does BₓEX170 plan on doing
+    with that place, anyway?
+
+  uk: |
+    What new facility?{:delay 8C 00}{:clear } {:delay 28 00}{:clear }Oh, you mean hb14?{:delay AA 00}{:clear } {:delay 23 00}{:clear }What does BₓEX170 plan on doing
+    with that place, anyway?
+
+  fr: |
+    Quelle nouvelle installation ?{:delay 8C 00}{:clear } {:delay 28 00}{:clear }Oh, tu veux dire hb14 ?{:delay AA 00}{:clear } {:delay 23 00}{:clear }Qu'est-ce que BₓEX170 prévoit de faire
+    avec cet endroit, de toute façon ?
+
+  gr: |
+    Welche neue Einrichtung?{:delay 8C 00}{:clear } {:delay 28 00}{:clear }Oh, du meinst hb14?{:delay AA 00}{:clear } {:delay 23 00}{:clear }Was hat BₓEX170 vor?
+    überhaupt mit diesem Ort?
+
+  it: |
+    Quale nuova struttura?{:delay 8C 00}{:clear } {:delay 28 00}{:clear }Oh, intendi hb14?{:delay AA 00}{:clear } {:delay 23 00}{:clear }Cosa intende fare BₓEX170
+    con quel posto, comunque?
+
+  sp: |
+    ¿Qué nueva instalación?{:delay 8C 00}{:clear } {:delay 28 00}{:clear }Oh, ¿te refieres a hb14?{:delay AA 00}{:clear } {:delay 23 00}{:clear }¿Qué planea hacer BₓEX170?
+    con ese lugar, de todos modos?
+
+- id: 21465 #53D9
+  en: |
+    The Chamber of Repose is part of a pair.
+    The Chamber of Waking is the other.{:delay 5E 01}{:clear } {:delay 14 00}{:clear }Another graveyard, if you
+    want to call it that.{:delay C8 00}{:clear }It was constructed by someone
+    other than BₓEX170 himself.{:delay 04 01}{:clear }And that's where he'll find it.
+
+  uk: |
+    The Chamber of Repose is part of a pair.
+    The Chamber of Waking is the other.{:delay 5E 01}{:clear } {:delay 14 00}{:clear }Another graveyard, if you
+    want to call it that.{:delay C8 00}{:clear }It was constructed by someone
+    other than BₓEX170 himself.{:delay 04 01}{:clear }And that's where he'll find it.
+
+  fr: |
+    La Chambre de Repos fait partie d'un duo.
+    La Chambre de l'Éveil est l'autre.{:delay 5E 01}{:clear } {:delay 14 00}{:clear }Un autre cimetière, si vous
+    je veux l'appeler ainsi.{:delay C8 00}{:clear }Il a été construit par quelqu'un
+    autre que BₓEX170 lui-même.{:delay 04 01}{:clear }Et c'est là qu'il le trouvera.
+
+  gr: |
+    Die Ruhekammer ist Teil eines Paares.
+    Die Kammer des Erwachens ist das andere.{:delay 5E 01}{:clear } {:delay 14 00}{:clear }Ein weiterer Friedhof, wenn Sie
+    Ich möchte es so nennen.{:delay C8 00}{:clear }Es wurde von jemandem konstruiert
+    außer BₓEX170 selbst.{:delay 04 01}{:clear }Und dort wird er es finden.
+
+  it: |
+    La Camera di Riposo fa parte di una coppia.
+    La Camera del Risveglio è l'altra.{:delay 5E 01}{:clear } {:delay 14 00}{:clear }Un altro cimitero, se vuoi
+    voglio chiamarlo così.{:delay C8 00}{:clear }È stato costruito da qualcuno
+    oltre allo stesso BₓEX170.{:delay 04 01}{:clear }Ed è lì che lo troverà.
+
+  sp: |
+    La Cámara de Reposo es parte de un par.
+    La Cámara del Despertar es la otra.{:delay 5E 01}{:clear } {:delay 14 00}{:clear }Otro cementerio, si lo deseas.
+    quiero llamarlo así.{:delay C8 00}{:clear }Fue construido por alguien
+    aparte del propio BₓEX170.{:delay 04 01}{:clear }Y ahí es donde lo encontrará.
+
+- id: 21633 #5481
+  en: |
+    What about you, BₓEX370?
+    What do you think?
+
+  uk: |
+    What about you, BₓEX370?
+    What do you think?
+
+  fr: |
+    Et vous, BₓEX370 ?
+    Qu'en penses-tu?
+
+  gr: |
+    Was ist mit dir, BₓEX370?
+    Was denken Sie?
+
+  it: |
+    E tu, BₓEX370?
+    Cosa ne pensi?
+
+  sp: |
+    ¿Y tú, BₓEX370?
+    ¿Qué opinas?
+
+- id: 21634 #5482
+  en: |
+    I think eavesdropping is intrusive.{:delay 78 00}{:clear }Why are you even here? You and BₓEX130
+    were tasked to recruit new members.
+
+  uk: |
+    I think eavesdropping is intrusive.{:delay 78 00}{:clear }Why are you even here? You and BₓEX130
+    were tasked to recruit new members.
+
+  fr: |
+    Je pense que les écoutes clandestines sont intrusives.{:delay 78 00}{:clear }Pourquoi es-tu ici ? Vous et BₓEX130
+    ont été chargés de recruter de nouveaux membres.
+
+  gr: |
+    Ich halte Abhören für aufdringlich.{:delay 78 00}{:clear }Warum sind Sie überhaupt hier? Du und BₓEX130
+    wurden mit der Rekrutierung neuer Mitglieder beauftragt.
+
+  it: |
+    Penso che origliare sia invadente.{:delay 78 00}{:clear }Perché sei qui? Tu e BₓEX130
+    avevano il compito di reclutare nuovi membri.
+
+  sp: |
+    Creo que escuchar a escondidas es intrusivo.{:delay 78 00}{:clear }¿Por qué estás aquí? Tú y BₓEX130
+    se les encomendó la tarea de reclutar nuevos miembros.
+
+- id: 21637 #5485
+  en: |
+    BₓEX170...er,{:delay A0 00}{:clear }I mean NₓEX920was found by NₓZZ160ₓEV
+    right around then, wasn't he?
+
+  uk: |
+    BₓEX170...er,{:delay A0 00}{:clear }I mean NₓEX920was found by NₓZZ160ₓEV
+    right around then, wasn't he?
+
+  fr: |
+    BₓEX170...euh,{:delay A0 00}{:clear }Je veux dire que NₓEX920a été trouvé par NₓZZ160ₓEV
+    à ce moment-là, n'est-ce pas ?
+
+  gr: |
+    BₓEX170...er,{:delay A0 00}{:clear }Ich meine, NₓEX920wurde von NₓZZ160ₓEV gefunden
+    ungefähr damals, nicht wahr?
+
+  it: |
+    BₓEX170...er,{:delay A0 00}{:clear }Voglio dire, NₓEX920è stato trovato da NₓZZ160ₓEV
+    proprio in quel momento, vero?
+
+  sp: |
+    BₓEX170...er,{:delay A0 00}{:clear }Quiero decir que NₓEX920fue encontrado por NₓZZ160ₓEV
+    Por entonces, ¿no?
+

@@ -1,0 +1,201 @@
+- id: 16795 #419B
+  en: |
+    Hey, do you feel like going out to the
+    island?{:delay AA 00}{:clear } {:delay 32 00}{:clear }NₓCM100 and NₓCM120 are all wrapped up in
+    their ball game and they won´t go with me.
+
+  uk: |
+    Hey, do you feel like going out to the
+    island?{:delay AA 00}{:clear } {:delay 32 00}{:clear }NₓCM100 and NₓCM120 are all wrapped up in
+    their ball game and they won´t go with me.
+
+  fr: |
+    Hé, tu as envie d'aller au
+    island?{:delay AA 00}{:clear } {:delay 32 00}{:clear }NₓCM100 et NₓCM120 sont tous enveloppés dans
+    leur jeu de balle et ils ne m'accompagneront pas.
+
+  gr: |
+    Hey, hast du Lust, rauszugehen?
+    Insel?{:delay AA 00}{:clear } {:delay 32 00}{:clear }NₓCM100 und NₓCM120 sind alle eingepackt
+    ihr Ballspiel und sie werden nicht mit mir gehen.
+
+  it: |
+    Ehi, hai voglia di uscire al?
+    isola?{:delay AA 00}PROT1__ {:delay 32 00}{:clear }NₓCM100 e NₓCM120 sono tutti racchiusi in
+    il loro gioco e non verranno con me.
+
+  sp: |
+    Oye, ¿tienes ganas de salir al
+    isla?{:delay AA 00}{:clear } {:delay 32 00}{:clear }NₓCM100 y NₓCM120 están todos envueltos en
+    su juego de pelota y no quieren ir conmigo.
+
+- id: 16799 #419F
+  en: |
+    PₓEH000?
+
+  uk: |
+    PₓEH000?
+
+  fr: |
+    PₓEH000?
+
+  gr: |
+    PₓEH000?
+
+  it: |
+    PₓEH000?
+
+  sp: |
+    ¿PₓEH000?
+
+- id: 16806 #41A6
+  en: |
+    The one who was with PₓEH000
+    and me all the time--{:delay 97 00}{:clear }we played together on that island.{:delay 89 00}{:clear } {:delay 4B 00}{:clear }His voice always used to be there...
+    but now it´s gone.{:delay 13 01}{:clear }I can´t think of his face, or his name.{:delay A2 00}{:clear } {:delay 32 00}{:clear }I feel awful about it.{:delay 64 00}{:clear } {:delay 28 00}{:clear }So I told myself--{:delay 6E 00}{:clear } {:delay 22 00}{:clear }I´m not going to the island until
+    I remember everything about him.
+
+  uk: |
+    The one who was with PₓEH000
+    and me all the time--{:delay 97 00}{:clear }we played together on that island.{:delay 89 00}{:clear } {:delay 4B 00}{:clear }His voice always used to be there...
+    but now it´s gone.{:delay 13 01}{:clear }I can´t think of his face, or his name.{:delay A2 00}{:clear } {:delay 32 00}{:clear }I feel awful about it.{:delay 64 00}{:clear } {:delay 28 00}{:clear }So I told myself--{:delay 6E 00}{:clear } {:delay 22 00}{:clear }I´m not going to the island until
+    I remember everything about him.
+
+  fr: |
+    Celui qui était avec PₓEH000
+    et moi tout le temps--{:delay 97 00}{:clear }nous jouions ensemble sur cette île.{:delay 89 00}{:clear } {:delay 4B 00}{:clear }Sa voix était toujours là...
+    mais maintenant c'est parti.{:delay 13 01}{:clear }Je ne peux pas penser à son visage, ou à son nom.{:delay A2 00}{:clear } {:delay 32 00}{:clear }Je me sens horrible à ce sujet.{:delay 64 00}{:clear } {:delay 28 00}{:clear }Alors je me suis dit--{:delay 6E 00}{:clear } {:delay 22 00}{:clear }Je ne vais pas sur l'île avant
+    Je me souviens de tout de lui.
+
+  gr: |
+    Derjenige, der bei PₓEH000 war
+    und ich die ganze Zeit--{:delay 97 00}{:clear }wir spielten zusammen auf dieser Insel.{:delay 89 00}{:clear } {:delay 4B 00}{:clear }Seine Stimme war immer da...
+    aber jetzt ist es weg.{:delay 13 01}{:clear }Mir fällt weder sein Gesicht noch sein Name ein.{:delay A2 00}{:clear } {:delay 32 00}{:clear }Ich fühle mich schrecklich deswegen.{:delay 64 00}{:clear } {:delay 28 00}{:clear }Also sagte ich mir--{:delay 6E 00}{:clear } {:delay 22 00}{:clear }Ich gehe erst auf die Insel
+    Ich erinnere mich an alles über ihn.
+
+  it: |
+    Quello che era con PₓEH000
+    e io tutto il tempo--{:delay 97 00}{:clear }suonavamo insieme su quell'isola.{:delay 89 00}{:clear } {:delay 4B 00}{:clear }La sua voce era sempre lì...
+    ma ora non c'è più.{:delay 13 01}{:clear }Non riesco a pensare alla sua faccia, o al suo nome.{:delay A2 00}{:clear } {:delay 32 00}{:clear }Mi dispiace malissimo.{:delay 64 00}{:clear } {:delay 28 00}{:clear }Così mi sono detto--{:delay 6E 00}{:clear } {:delay 22 00}{:clear }Non andrò sull'isola fino a quando
+    Ricordo tutto di lui.
+
+  sp: |
+    El que estaba con PₓEH000
+    y yo todo el tiempo--{:delay 97 00}{:clear }jugamos juntos en esa isla.{:delay 89 00}{:clear } {:delay 4B 00}{:clear }Su voz siempre solía estar ahí...
+    pero ahora ya no está.{:delay 13 01}{:clear }No puedo pensar en su cara, ni en su nombre.{:delay A2 00}{:clear } {:delay 32 00}{:clear }Me siento fatal por eso.{:delay 64 00}{:clear } {:delay 28 00}{:clear }Así que me dije a mí mismo--{:delay 6E 00}{:clear } {:delay 22 00}{:clear }No voy a la isla hasta
+    Recuerdo todo sobre él.
+
+- id: 16808 #41A8
+  en: |
+    NₓEX621?
+
+  uk: |
+    NₓEX621?
+
+  fr: |
+    NₓEX621 ?
+
+  gr: |
+    NₓEX621?
+
+  it: |
+    NₓEX621?
+
+  sp: |
+    ¿NₓEX621?
+
+- id: 16810 #41AA
+  en: |
+    NₓEX550...?
+
+  uk: |
+    NₓEX550...?
+
+  fr: |
+    NₓEX550...?
+
+  gr: |
+    NₓEX550...?
+
+  it: |
+    NₓEX550...?
+
+  sp: |
+    ¿NₓEX550...?
+
+- id: 16816 #41B0
+  en: |
+    Right, PₓEX100?
+
+  uk: |
+    Right, PₓEX100?
+
+  fr: |
+    C'est vrai, PₓEX100 ?
+
+  gr: |
+    Richtig, PₓEX100?
+
+  it: |
+    Giusto, PₓEX100?
+
+  sp: |
+    ¿Verdad, PₓEX100?
+
+- id: 16821 #41B5
+  en: |
+    BₓEX110.{:delay 5A 00}{:clear }I happen to be an acquaintance of PₓEX100´s.
+
+  uk: |
+    BₓEX110.{:delay 5A 00}{:clear }I happen to be an acquaintance of PₓEX100´s.
+
+  fr: |
+    BₓEX110.{:delay 5A 00}{:clear }Il se trouve que je connais les PₓEX100.
+
+  gr: |
+    BₓEX110.{:delay 5A 00}{:clear }Ich bin zufällig ein Bekannter von PₓEX100.
+
+  it: |
+    BₓEX110.{:delay 5A 00}{:clear }Conosco PₓEX100.
+
+  sp: |
+    BₓEX110.{:delay 5A 00}{:clear }Resulta que soy un conocido de PₓEX100.
+
+- id: 16823 #41B7
+  en: |
+    ...PₓEX100?
+
+  uk: |
+    ...PₓEX100?
+
+  fr: |
+    ...PₓEX100 ?
+
+  gr: |
+    ...PₓEX100?
+
+  it: |
+    ...PₓEX100?
+
+  sp: |
+    ...PₓEX100?
+
+- id: 16824 #41B8
+  en: |
+    We´ve got something in common, NₓEX550.{:delay AF 00}{:clear }You and I both miss someone we care about.{:delay ED 00}{:clear }Hey...I feel like we´re friends already.
+
+  uk: |
+    We´ve got something in common, NₓEX550.{:delay AF 00}{:clear }You and I both miss someone we care about.{:delay ED 00}{:clear }Hey...I feel like we´re friends already.
+
+  fr: |
+    Nous avons quelque chose en commun, NₓEX550.{:delay AF 00}{:clear }Vous et moi manquons tous les deux quelqu'un qui nous tient à cœur.{:delay ED 00}{:clear }Hé... J'ai l'impression que nous sommes déjà amis.
+
+  gr: |
+    Wir haben etwas gemeinsam, NₓEX550.{:delay AF 00}{:clear }Du und ich vermissen beide jemanden, der uns am Herzen liegt.{:delay ED 00}{:clear }Hey ... ich habe das Gefühl, wir sind bereits Freunde.
+
+  it: |
+    Abbiamo qualcosa in comune, NₓEX550.{:delay AF 00}{:clear }A me e a te manca una persona a cui teniamo.{:delay ED 00}{:clear }Ehi... mi sento come se fossimo già amici.
+
+  sp: |
+    Tenemos algo en común, NₓEX550.{:delay AF 00}{:clear }Tú y yo extrañamos a alguien que nos importa.{:delay ED 00}{:clear }Oye... siento que ya somos amigos.
+

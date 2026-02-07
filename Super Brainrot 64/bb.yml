@@ -1,0 +1,5799 @@
+- id: 3024 #0BD0
+  en: |
+    You should be able to get to
+    the undercroft from the {:theme 0A}west hall{:reset}.{:clear }Command 439´s probably locked up
+    in the dungeon beyond there.
+
+  uk: |
+    You should be able to get to
+    the undercroft from the {:theme 0A}west hall{:reset}.{:clear }Command 439´s probably locked up
+    in the dungeon beyond there.
+
+  fr: |
+    Vous devriez pouvoir accéder à
+    le sous-sol du {:theme 0A}hall ouest{:reset}.{:clear }Command 439 est probablement verrouillé
+    dans le donjon au-delà.
+
+  gr: |
+    Sie sollten in der Lage sein, dorthin zu gelangen
+    Das Untergeschoss der {:theme 0A}Westhalle{:reset}.{:clear }Befehls 439 ist wahrscheinlich verschlossen
+    im Kerker dahinter.
+
+  it: |
+    Dovresti riuscire ad arrivarci
+    il sotterraneo del {:theme 0A}sala ovest{:reset}.{:clear }Comando 439 probabilmente è chiuso a chiave
+    nella prigione laggiù.
+
+  sp: |
+    Deberías poder llegar a
+    el sótano del {:theme 0A}west hall{:reset}.{:clear }Command 439 probablemente esté cerrado
+    en el calabozo más allá de allí.
+
+  uk: |
+    You should be able to get to
+    the undercroft from the {:theme 0A}west hall{:reset}.{:clear }Command 439´s probably locked up
+    in the dungeon beyond there.
+
+  fr: |
+    Vous devriez pouvoir accéder à
+    le sous-sol du {:theme 0A}hall ouest{:reset}.{:clear }Command 439 est probablement fermé à clé
+    dans le donjon au-delà.
+
+  gr: |
+    Sie sollten in der Lage sein, dorthin zu gelangen
+    Das Untergeschoss der {:theme 0A}west hall{:reset}.{:clear }Command 439 ist wahrscheinlich verschlossen
+    im Kerker dahinter.
+
+  it: |
+    Dovresti riuscire ad arrivarci
+    il sotterraneo del {:theme 0A}sala ovest{:reset}.{:clear }Comando ID 439 probabilmente è chiuso a chiave
+    nella prigione laggiù.
+
+  sp: |
+    Deberías poder llegar a
+    el sótano del {:theme 0A}west hall{:reset}.{:clear }Command 439 probablemente esté cerrado
+    en el calabozo más allá de allí.
+
+- id: 3025 #0BD1
+  en: |
+    The PₓBB000 is really a kind person at heart.
+    I´m sure everything will go just fine.
+
+  uk: |
+    The PₓBB000 is really a kind person at heart.
+    I´m sure everything will go just fine.
+
+  fr: |
+    Le PₓBB000 est vraiment une personne gentille dans l’âme.
+    Je suis sûr que tout se passera bien.
+
+  gr: |
+    Der PₓBB000 ist im Herzen wirklich ein freundlicher Mensch.
+    Ich bin mir sicher, dass alles gut gehen wird.
+
+  it: |
+    Il PₓBB000 è davvero una persona gentile nel cuore.
+    Sono sicuro che andrà tutto bene.
+
+  sp: |
+    El PₓBB000 es realmente una persona amable en el fondo.
+    Estoy seguro de que todo irá bien.
+
+  uk: |
+    The PₓBB000 is really a kind person at heart.
+    I´m sure everything will go just fine.
+
+  fr: |
+    Le PₓBB000 est vraiment une personne gentille dans l’âme.
+    Je suis sûr que tout se passera bien.
+
+  gr: |
+    Der PₓBB000 ist im Herzen wirklich ein freundlicher Mensch.
+    Ich bin mir sicher, dass alles gut gehen wird.
+
+  it: |
+    Il PₓBB000 è davvero una persona gentile nel cuore.
+    Sono sicuro che andrà tutto bene.
+
+  sp: |
+    El PₓBB000 es realmente una persona amable en el fondo.
+    Estoy seguro de que todo irá bien.
+
+- id: 3028 #0BD4
+  en: |
+    If you´re looking for NₓBB010, she went
+    off in search of that man in black.{:clear }I´m worried about the master going all
+    alone. Would you help him {:theme 0A}find NₓBB010{:reset}?
+
+  uk: |
+    If you´re looking for NₓBB010, she went
+    off in search of that man in black.{:clear }I´m worried about the master going all
+    alone. Would you help him {:theme 0A}find NₓBB010{:reset}?
+
+  fr: |
+    Si vous cherchez NₓBB010, elle est allée
+    Je pars à la recherche de cet homme en noir.{:clear }Je m'inquiète du fait que le maître fasse tout ce qu'il peut.
+    seul. Pourriez-vous l'aider à {:theme 0A}trouver NₓBB010{:reset} ?
+
+  gr: |
+    Wenn Sie nach NₓBB010 suchen, ist sie hier
+    Machen Sie sich auf die Suche nach diesem Mann in Schwarz.{:clear }Ich mache mir Sorgen, dass der Meister aufs Ganze geht
+    allein. Würden Sie ihm helfen, {:theme 0A}NₓBB010{:reset} zu finden?
+
+  it: |
+    Se stai cercando NₓBB010, è andata
+    vado alla ricerca di quell'uomo in nero.{:clear }Sono preoccupato che il padrone faccia di tutto
+    solo. Lo aiuteresti a {:theme 0A}trovare NₓBB010{:reset}?
+
+  sp: |
+    Si estás buscando a NₓBB010, ella fue
+    en busca de ese hombre de negro.{:clear }Me preocupa que el maestro se vaya todo
+    solo. ¿Le ayudarías a {:theme 0A} a encontrar NₓBB010{:reset}?
+
+  uk: |
+    If you´re looking for NₓBB010, she went
+    off in search of that man in black.{:clear }I´m worried about the master going all
+    alone. Would you help him {:theme 0A}find NₓBB010{:reset}?
+
+  fr: |
+    Si vous cherchez NₓBB010, elle est allée
+    Je pars à la recherche de cet homme en noir.{:clear }Je m'inquiète du fait que le maître fasse tout ce qu'il peut.
+    seul. Pourriez-vous l'aider à {:theme 0A}trouver NₓBB010{:reset} ?
+
+  gr: |
+    Wenn Sie nach NₓBB010 suchen, ist sie hier
+    Machen Sie sich auf die Suche nach diesem Mann in Schwarz.{:clear }Ich mache mir Sorgen, dass der Meister aufs Ganze geht
+    allein. Würden Sie ihm helfen, {:theme 0A}NₓBB010{:reset} zu finden?
+
+  it: |
+    Se stai cercando NₓBB010, è andata
+    vado alla ricerca di quell'uomo in nero.{:clear }Ho paura che il padrone faccia di tutto
+    solo. Lo aiuteresti {:theme 0A}a trovare NₓBB010{:reset}?
+
+  sp: |
+    Si estás buscando NₓBB010, ella fue
+    en busca de ese hombre de negro.{:clear }Me preocupa que el maestro se vaya todo
+    solo. ¿Le ayudarías a {:theme 0A}encontrar NₓBB010{:reset}?
+
+- id: 3029 #0BD5
+  en: |
+    This castle´s really livened up
+    ever since NₓBB010 came.
+
+  uk: |
+    This castle´s really livened up
+    ever since NₓBB010 came.
+
+  fr: |
+    Ce château est vraiment animé
+    depuis l'arrivée de NₓBB010.
+
+  gr: |
+    Dieses Schloss ist wirklich belebt
+    seit NₓBB010 kam.
+
+  it: |
+    Questo castello è davvero animato
+    da quando è arrivato NₓBB010.
+
+  sp: |
+    Este castillo está realmente animado.
+    desde que llegó NₓBB010.
+
+  uk: |
+    This castle´s really livened up
+    ever since NₓBB010 came.
+
+  fr: |
+    Ce château est vraiment animé
+    depuis l'arrivée de NₓBB010.
+
+  gr: |
+    Dieses Schloss ist wirklich belebt
+    seit NₓBB010 kam.
+
+  it: |
+    Questo castello è davvero animato
+    da quando è arrivato NₓBB010.
+
+  sp: |
+    Este castillo está realmente animado.
+    desde que llegó NₓBB010.
+
+- id: 3030 #0BD6
+  en: |
+    I´m afraid NₓBB010 isn´t here.{:clear }Judging by her clothes,
+    I doubt she went outside.{:clear }Why don´t you try
+    {:theme 0A}the master´s room{:reset}?
+
+  uk: |
+    I´m afraid NₓBB010 isn´t here.{:clear }Judging by her clothes,
+    I doubt she went outside.{:clear }Why don´t you try
+    {:theme 0A}the master´s room{:reset}?
+
+  fr: |
+    J'ai bien peur que NₓBB010 ne soit pas là.{:clear }À en juger par ses vêtements,
+    Je doute qu'elle soit sortie.{:clear }Pourquoi n'essayes-tu pas
+    {:theme 0A}la chambre du maître{:reset} ?
+
+  gr: |
+    Ich fürchte, NₓBB010 ist nicht hier.{:clear }Ihrer Kleidung nach zu urteilen,
+    Ich bezweifle, dass sie nach draußen gegangen ist.{:clear }Warum versuchst du es nicht?
+    {:theme 0A}das Masterzimmer{:reset}?
+
+  it: |
+    Temo che NₓBB010 non sia qui.{:clear }A giudicare dai suoi vestiti,
+    Dubito che sia uscita.{:clear }Perché non ci provi
+    {:theme 0A}la stanza del padrone{:reset}?
+
+  sp: |
+    Me temo que NₓBB010 no está aquí.{:clear }A juzgar por su ropa,
+    Dudo que haya salido.{:clear }¿Por qué no lo intentas?
+    {:theme 0A}la habitación del maestro{:reset}?
+
+  uk: |
+    I´m afraid NₓBB010 isn´t here.{:clear }Judging by her clothes,
+    I doubt she went outside.{:clear }Why don´t you try
+    {:theme 0A}the master´s room{:reset}?
+
+  fr: |
+    J'ai bien peur que NₓBB010 ne soit pas là.{:clear }À en juger par ses vêtements,
+    Je doute qu'elle soit sortie.{:clear }Pourquoi n'essayes-tu pas
+    {:theme 0A}la chambre du maître{:reset} ?
+
+  gr: |
+    Ich fürchte, NₓBB010 ist nicht hier.{:clear }Nach ihrer Kleidung zu urteilen,
+    Ich bezweifle, dass sie nach draußen gegangen ist.{:clear }Warum versuchst du es nicht?
+    {:theme 0A}das Masterzimmer{:reset}?
+
+  it: |
+    Temo che NₓBB010 non sia qui.{:clear } A giudicare dai suoi vestiti,
+    Dubito che sia uscita.{:clear }Perché non ci provi
+    {:theme 0A}la stanza del padrone{:reset}?
+
+  sp: |
+    Me temo que NₓBB010 no está aquí. {:clear }A juzgar por su ropa,
+    Dudo que haya salido.{:clear }¿Por qué no lo intentas?
+    {:theme 0A}la habitación del maestro{:reset}?
+
+- id: 3031 #0BD7
+  en: |
+    NₓBB010´s been this way for far too long.{:clear }There´s nothing I can do to
+    cheer her up, though...
+
+  uk: |
+    NₓBB010´s been this way for far too long.{:clear }There´s nothing I can do to
+    cheer her up, though...
+
+  fr: |
+    NₓBB010 est ainsi depuis trop longtemps.{:clear }Je ne peux rien faire pour
+    Mais remonte-lui le moral...
+
+  gr: |
+    NₓBB010 ist schon viel zu lange so.{:clear }Ich kann nichts dagegen tun
+    aber muntere sie auf...
+
+  it: |
+    NₓBB010 è così da troppo tempo.{:clear }Non posso fare niente per
+    tirala su di morale, però...
+
+  sp: |
+    NₓBB010 ha estado así durante demasiado tiempo.{:clear }No hay nada que pueda hacer para
+    Pero anímala...
+
+  uk: |
+    NₓBB010´s been this way for far too long.{:clear }There´s nothing I can do to
+    cheer her up, though...
+
+  fr: |
+    NₓBB010 est ainsi depuis trop longtemps.{:clear }Je ne peux rien faire pour
+    Mais remonte-lui le moral...
+
+  gr: |
+    NₓBB010ist schon viel zu lange so.{:clear }Ich kann nichts dagegen tun
+    aber muntere sie auf...
+
+  it: |
+    NₓBB010 è così da troppo tempo.{:clear }Non posso fare niente per
+    tirala su di morale, però...
+
+  sp: |
+    NₓBB010 ha estado así durante demasiado tiempo. {:clear }No hay nada que pueda hacer para
+    Pero anímala...
+
+- id: 3033 #0BD9
+  en: |
+    The suits of armor in the
+    west hall should let you pass, now.{:clear }Please, {:theme 0A}go see NₓBB010{:reset},
+    and hurry!
+
+  uk: |
+    The suits of armor in the
+    west hall should let you pass, now.{:clear }Please, {:theme 0A}go see NₓBB010{:reset},
+    and hurry!
+
+  fr: |
+    Les armures du
+    le hall ouest devrait vous laisser passer, maintenant.{:clear }S'il vous plaît, {:theme 0A}allez voir NₓBB010{:reset},
+    et dépêchez-vous !
+
+  gr: |
+    Die Rüstungen in der
+    Die Westhalle sollte Sie jetzt passieren lassen.{:clear }Bitte, {:theme 0A}gehen Sie zu NₓBB010{:reset},
+    und beeil dich!
+
+  it: |
+    Le armature del
+    Il corridoio ovest dovrebbe lasciarti passare, adesso.{:clear }Per favore, {:theme 0A}vai a vedere NₓBB010{:reset},
+    e sbrigati!
+
+  sp: |
+    Las armaduras en el
+    El pasillo oeste debería dejarte pasar ahora.{:clear }Por favor, {:theme 0A}ve a ver NₓBB010{:reset},
+    ¡y date prisa!
+
+  uk: |
+    The suits of armor in the
+    west hall should let you pass, now.{:clear }Please, {:theme 0A}go see NₓBB010{:reset},
+    and hurry!
+
+  fr: |
+    Les armures du
+    Le hall ouest devrait vous laisser passer, maintenant.{:clear }S'il vous plaît, {:theme 0A}allez voir NₓBB010{:reset},
+    et dépêchez-vous !
+
+  gr: |
+    Die Rüstungen in der
+    West Hall sollte Sie jetzt passieren lassen.{:clear }Bitte, {:theme 0A}gehen Sie zu NₓBB010{:reset},
+    und beeil dich!
+
+  it: |
+    Le armature del
+    il corridoio ovest dovrebbe lasciarti passare, adesso.{:clear }Per favore, {:theme 0A}vai a vedere NₓBB010{:reset},
+    e sbrigati!
+
+  sp: |
+    Las armaduras en el
+    El pasillo oeste debería dejarte pasar ahora.{:clear }Por favor, {:theme 0A}ve a ver NₓBB010{:reset},
+    ¡y date prisa!
+
+- id: 3034 #0BDA
+  en: |
+    What´s going on?{:clear }Should we chase after NₓBB010,
+    too?
+
+  uk: |
+    What´s going on?{:clear }Should we chase after NₓBB010,
+    too?
+
+  fr: |
+    Que se passe-t-il ?{:clear }Devrions-nous courir après NₓBB010,
+    aussi ?
+
+  gr: |
+    Was ist los?{:clear }Sollten wir NₓBB010 nachjagen,
+    auch?
+
+  it: |
+    Cosa sta succedendo?{:clear }Dovremmo inseguire NₓBB010,
+    anche?
+
+  sp: |
+    ¿Qué está pasando?{:clear }¿Deberíamos perseguir a NₓBB010?
+    ¿También?
+
+  uk: |
+    What´s going on?{:clear }Should we chase after NₓBB010,
+    too?
+
+  fr: |
+    Que se passe-t-il ?{:clear }Devrions-nous courir après NₓBB010,
+    aussi ?
+
+  gr: |
+    Was ist los?{:clear }Sollten wir hinter NₓBB010 her sein,
+    auch?
+
+  it: |
+    Cosa sta succedendo?{:clear }Dovremmo inseguire NₓBB010,
+    anche?
+
+  sp: |
+    ¿Qué está pasando? {:clear }¿Deberíamos perseguir a NₓBB010?
+    ¿También?
+
+- id: 3038 #0BDE
+  en: |
+    Did you know that NₓBB050
+    can make an alarm sound, too?{:clear }It´s so loud I bet it´d
+    wake up anybody!
+
+  uk: |
+    Did you know that NₓBB050
+    can make an alarm sound, too?{:clear }It´s so loud I bet it´d
+    wake up anybody!
+
+  fr: |
+    Saviez-vous que NₓBB050
+    peut-il aussi émettre une alarme ?{:clear }C'est si fort que je parie que ce serait le cas
+    réveillez tout le monde !
+
+  gr: |
+    Wussten Sie, dass NₓBB050
+    Kann ich auch einen Alarm ertönen lassen?{:clear }Es ist so laut, ich wette, das würde es tun
+    Weckt jemanden auf!
+
+  it: |
+    Sapevi che NₓBB050
+    puoi far suonare anche la sveglia?{:clear }È così forte che ci scommetto
+    sveglia chiunque!
+
+  sp: |
+    ¿Sabías que NₓBB050
+    ¿También puede hacer sonar una alarma? {:clear }Es tan fuerte que apuesto a que lo haría
+    ¡Despierta a cualquiera!
+
+  uk: |
+    Did you know that NₓBB050
+    can make an alarm sound, too?{:clear }It´s so loud I bet it´d
+    wake up anybody!
+
+  fr: |
+    Saviez-vous que NₓBB050
+    peut-il aussi émettre une alarme ?{:clear }C'est si fort que je parie que ce serait le cas
+    réveillez tout le monde !
+
+  gr: |
+    Wussten Sie, dass NₓBB050
+    Kann ich auch einen Alarm ertönen lassen?{:clear }Es ist so laut, das wette ich
+    Weckt jemanden auf!
+
+  it: |
+    Lo sapevi che NₓBB050
+    puoi far suonare anche la sveglia?{:clear }È così forte che ci scommetto
+    sveglia chiunque!
+
+  sp: |
+    ¿Sabías que NₓBB050
+    ¿También puede hacer sonar una alarma? {:clear }Es tan fuerte que apuesto a que lo haría
+    ¡Despierta a cualquiera!
+
+- id: 3040 #0BE0
+  en: |
+    Please talk to {:theme 0A}NₓBB050 {:reset}upstairs
+    about the hidden passageway.
+
+  uk: |
+    Please talk to {:theme 0A}NₓBB050 {:reset}upstairs
+    about the hidden passageway.
+
+  fr: |
+    Veuillez parler à {:theme 0A}NₓBB050 {:reset}à l'étage
+    à propos du passage caché.
+
+  gr: |
+    Bitte sprechen Sie mit {:theme 0A}NₓBB050 {:reset}oben
+    über den versteckten Durchgang.
+
+  it: |
+    Per favore, parla con {:theme 0A}NₓBB050 {:reset}di sopra
+    riguardo al passaggio nascosto.
+
+  sp: |
+    Por favor hable con {:theme 0A}NₓBB050 {:reset}arriba
+    sobre el pasadizo escondido.
+
+  uk: |
+    Please talk to {:theme 0A}NₓBB050 {:reset}upstairs
+    about the hidden passageway.
+
+  fr: |
+    Veuillez parler à {:theme 0A}NₓBB050 {:reset}à l'étage
+    à propos du passage caché.
+
+  gr: |
+    Bitte sprechen Sie mit {:theme 0A}NₓBB050 {:reset}oben
+    über den versteckten Durchgang.
+
+  it: |
+    Per favore, parla con {:theme 0A}NₓBB050 {:reset}di sopra
+    riguardo al passaggio nascosto.
+
+  sp: |
+    Por favor hable con {:theme 0A}NₓBB050 {:reset}arriba
+    sobre el pasadizo escondido.
+
+- id: 3046 #0BE6
+  en: |
+    Help PₓBB000 come to his senses!
+
+  uk: |
+    Help PₓBB000 come to his senses!
+
+  fr: |
+    Aidez PₓBB000 à reprendre ses esprits !
+
+  gr: |
+    Helfen Sie PₓBB000, zur Besinnung zu kommen!
+
+  it: |
+    Aiuta PₓBB000 a tornare in sé!
+
+  sp: |
+    ¡Ayuda a PₓBB000 a recuperar el sentido!
+
+  uk: |
+    Help PₓBB000 come to his senses!
+
+  fr: |
+    Aidez PₓBB000 à reprendre ses esprits !
+
+  gr: |
+    Helfen Sie PₓBB000, zur Besinnung zu kommen!
+
+  it: |
+    Aiuta PₓBB000 a tornare in sé!
+
+  sp: |
+    ¡Ayuda a PₓBB000 a recuperar el sentido!
+
+- id: 3072 #0C00
+  en: |
+    Hey! That´s the PₓBB000!
+
+  uk: |
+    Hey! That´s the PₓBB000!
+
+  fr: |
+    Hé! C'est le PₓBB000 !
+
+  gr: |
+    Hey! Das sind PₓBB000!
+
+  it: |
+    EHI! Questo è il PₓBB000!
+
+  sp: |
+    ¡Ey! ¡Ese es el PₓBB000!
+
+  uk: |
+    Hey! That´s the PₓBB000!
+
+  fr: |
+    Hé! C'est le PₓBB000 !
+
+  gr: |
+    Hey! Das ist der PₓBB000!
+
+  it: |
+    EHI! Questo è il PₓBB000!
+
+  sp: |
+    ¡Ey! ¡Ese es el PₓBB000!
+
+- id: 3087 #0C0F
+  en: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}If the PₓBB000 is here,
+    shouldn´t NₓBB010 be
+    close by?
+
+  uk: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}If the PₓBB000 is here,
+    shouldn´t NₓBB010 be
+    close by?
+
+  fr: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}Si le PₓBB000 est ici,
+    NₓBB010 ne devrait-il pas être
+    à proximité ?
+
+  gr: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}Wenn der PₓBB000 hier ist,
+    sollte nicht NₓBB010 sein
+    in der Nähe?
+
+  it: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}Se il PₓBB000 è qui,
+    non dovrebbe essere NₓBB010
+    vicino?
+
+  sp: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}Si el PₓBB000 está aquí,
+    ¿No debería ser NₓBB010?
+    cerca?
+
+  uk: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}If the PₓBB000 is here,
+    shouldn´t NₓBB010 be
+    close by?
+
+  fr: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}Si le PₓBB000 est ici,
+    NₓBB010 ne devrait pas être
+    à proximité ?
+
+  gr: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}Wenn PₓBB000 hier ist,
+    sollte nicht NₓBB010 sein
+    in der Nähe?
+
+  it: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}Se PₓBB000 è qui,
+    non dovrebbe essere NₓBB010
+    vicino?
+
+  sp: |
+    {:unk13 5E 01 18 01}{:unk08 01 00 02}Si el PₓBB000 está aquí,
+    no debería ser NₓBB010
+    cerca?
+
+- id: 3088 #0C10
+  en: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}You´re right.
+    NₓBB010 might have some clue
+    about what´s going on.
+
+  uk: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}You´re right.
+    NₓBB010 might have some clue
+    about what´s going on.
+
+  fr: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}Vous avez raison.
+    NₓBB010 pourrait avoir une idée
+    sur ce qui se passe.
+
+  gr: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}Du hast recht.
+    NₓBB010 könnte eine Ahnung haben
+    darüber, was los ist.
+
+  it: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}Hai ragione.
+    NₓBB010 potrebbe avere qualche indizio
+    su cosa sta succedendo.
+
+  sp: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}Tienes razón.
+    NₓBB010 podría tener alguna pista
+    sobre lo que está pasando.
+
+  uk: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}You´re right.
+    NₓBB010 might have some clue
+    about what´s going on.
+
+  fr: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}Vous avez raison.
+    NₓBB010 pourrait avoir une idée
+    sur ce qui se passe.
+
+  gr: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}Du hast recht.
+    NₓBB010 könnte eine Ahnung haben
+    darüber, was los ist.
+
+  it: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}Hai ragione.
+    NₓBB010 potrebbe avere qualche indizio
+    su cosa sta succedendo.
+
+  sp: |
+    {:unk13 18 01 2C 01}{:unk08 01 00 01}Tienes razón.
+    NₓBB010 podría tener alguna pista
+    sobre lo que está pasando.
+
+- id: 3094 #0C16
+  en: |
+    PₓEX020!
+
+  uk: |
+    PₓEX020!
+
+  fr: |
+    PₓEX020!
+
+  gr: |
+    PₓEX020!
+
+  it: |
+    PₓEX020!
+
+  sp: |
+    PₓEX020!
+
+  uk: |
+    PₓEX020!
+
+  fr: |
+    PₓEX020!
+
+  gr: |
+    PₓEX020!
+
+  it: |
+    PₓEX020!
+
+  sp: |
+    PₓEX020!
+
+- id: 3096 #0C18
+  en: |
+    PₓEX020!
+
+  uk: |
+    PₓEX020!
+
+  fr: |
+    PₓEX020!
+
+  gr: |
+    PₓEX020!
+
+  it: |
+    PₓEX020!
+
+  sp: |
+    PₓEX020!
+
+  uk: |
+    PₓEX020!
+
+  fr: |
+    PₓEX020!
+
+  gr: |
+    PₓEX020!
+
+  it: |
+    PₓEX020!
+
+  sp: |
+    PₓEX020!
+
+- id: 3097 #0C19
+  en: |
+    PₓEX100! PₓEX030!
+
+  uk: |
+    PₓEX100! PₓEX030!
+
+  fr: |
+    PₓEX100 ! PₓEX030!
+
+  gr: |
+    PₓEX100! PₓEX030!
+
+  it: |
+    PₓEX100! PₓEX030!
+
+  sp: |
+    ¡PₓEX100! PₓEX030!
+
+  uk: |
+    PₓEX100! PₓEX030!
+
+  fr: |
+    PₓEX100! PₓEX030 !
+
+  gr: |
+    PₓEX100! PₓEX030!
+
+  it: |
+    PₓEX100! PₓEX030!
+
+  sp: |
+    PₓEX100! PₓEX030!
+
+- id: 3104 #0C20
+  en: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}Where´s the PₓBB000?
+
+  uk: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}Where´s the PₓBB000?
+
+  fr: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}Où est le PₓBB000 ?
+
+  gr: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}Wo ist der PₓBB000?
+
+  it: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}Dov'è il PₓBB000?
+
+  sp: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}¿Dónde está el PₓBB000?
+
+  uk: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}Where´s the PₓBB000?
+
+  fr: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}Où est le PₓBB000 ?
+
+  gr: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}Wo ist der PₓBB000?
+
+  it: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}Dov'è PₓBB000?
+
+  sp: |
+    {:unk13 9E 00 68 01}{:unk08 01 01 02}¿Dónde está el PₓBB000?
+
+- id: 3110 #0C26
+  en: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}The PₓBB000 won´t talk to you?
+
+  uk: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}The PₓBB000 won´t talk to you?
+
+  fr: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}Le PₓBB000 ne vous parle pas ?
+
+  gr: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}Der PₓBB000 spricht nicht mit Ihnen?
+
+  it: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}Il PₓBB000 non ti parla?
+
+  sp: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}¿El PₓBB000 no te habla?
+
+  uk: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}The PₓBB000 won´t talk to you?
+
+  fr: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}Le PₓBB000 ne vous parle pas ?
+
+  gr: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}Der PₓBB000 spricht nicht mit Ihnen?
+
+  it: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}Il PₓBB000 non ti parla?
+
+  sp: |
+    {:unk13 EC 00 60 01}{:unk08 01 01 01}¿El PₓBB000 no te habla?
+
+- id: 3114 #0C2A
+  en: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}The PₓBB000 locked
+    up his servants.
+
+  uk: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}The PₓBB000 locked
+    up his servants.
+
+  fr: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}Le PₓBB000 verrouillé
+    ses serviteurs.
+
+  gr: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}Der PₓBB000 ist gesperrt
+    seine Diener aufstellen.
+
+  it: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}Il PₓBB000 è bloccato
+    i suoi servi.
+
+  sp: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}El PₓBB000 bloqueado
+    arriba a sus sirvientes.
+
+  uk: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}The PₓBB000 locked
+    up his servants.
+
+  fr: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}Le PₓBB000 verrouillé
+    ses serviteurs.
+
+  gr: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}Der PₓBB000 ist gesperrt
+    seine Diener aufstellen.
+
+  it: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}PₓBB000 bloccato
+    i suoi servi.
+
+  sp: |
+    {:unk13 00 01 5A 01}{:unk08 01 00 01}El PₓBB000 bloqueado
+    arriba a sus sirvientes.
+
+- id: 3126 #0C36
+  en: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}Huh?{:clear }What?{:clear }Oh, right--
+    NₓBB010 needs us
+    to go to the dungeon.
+
+  uk: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}Huh?{:clear }What?{:clear }Oh, right--
+    NₓBB010 needs us
+    to go to the dungeon.
+
+  fr: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}Hein ?{:clear }Quoi ?{:clear }Oh, c'est vrai...
+    NₓBB010 a besoin de nous
+    aller au donjon.
+
+  gr: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}Huh?{:clear }Was?{:clear }Oh, richtig--
+    NₓBB010 braucht uns
+    in den Kerker gehen.
+
+  it: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}Eh?{:clear }Cosa?{:clear }Oh, giusto...
+    NₓBB010 ha bisogno di noi
+    per andare nella prigione.
+
+  sp: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}¿Eh?{:clear }¿Qué?{:clear }Oh, claro...
+    NₓBB010 nos necesita
+    para ir al calabozo.
+
+  uk: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}Huh?{:clear }What?{:clear }Oh, right--
+    NₓBB010 needs us
+    to go to the dungeon.
+
+  fr: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}Hein ?{:clear }Quoi ?{:clear }Oh, c'est vrai...
+    NₓBB010 a besoin de nous
+    aller au donjon.
+
+  gr: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}Huh?{:clear }Was?{:clear }Oh, richtig--
+    NₓBB010 braucht uns
+    in den Kerker gehen.
+
+  it: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}Eh?{:clear }Cosa?{:clear }Oh, giusto...
+    NₓBB010 ha bisogno di noi
+    per andare nella prigione.
+
+  sp: |
+    {:unk13 68 01 E6 00}{:unk08 01 00 01}¿Eh?{:clear }¿Qué?{:clear }Oh, claro...
+    NₓBB010 nos necesita
+    para ir al calabozo.
+
+- id: 3131 #0C3B
+  en: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}The prince is the PₓBB000!?
+
+  uk: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}The prince is the PₓBB000!?
+
+  fr: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}Le prince est le PₓBB000 !?
+
+  gr: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}Der Prinz ist der PₓBB000!?
+
+  it: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}Il principe è il PₓBB000!?
+
+  sp: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}¿¡El príncipe es el PₓBB000!?
+
+  uk: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}The prince is the PₓBB000!?
+
+  fr: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}Le prince est le PₓBB000 !?
+
+  gr: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}Der Prinz ist der PₓBB000!?
+
+  it: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}Il principe è il PₓBB000!?
+
+  sp: |
+    {:unk13 E1 00 26 00}{:unk08 01 00 06}¿¡El príncipe es el PₓBB000!?
+
+- id: 3132 #0C3C
+  en: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}The PₓBB000 is a prince!?
+
+  uk: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}The PₓBB000 is a prince!?
+
+  fr: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}Le PₓBB000 est un prince !?
+
+  gr: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}Der PₓBB000 ist ein Prinz!?
+
+  it: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}Il PₓBB000 è un principe!?
+
+  sp: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}¿¡El PₓBB000 es un príncipe!?
+
+  uk: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}The PₓBB000 is a prince!?
+
+  fr: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}Le PₓBB000 est un prince !?
+
+  gr: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}Der PₓBB000 ist ein Prinz!?
+
+  it: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}Il PₓBB000 è un principe!?
+
+  sp: |
+    {:unk13 96 00 EB 00}{:unk08 01 01 00}¿¡El PₓBB000 es un príncipe!?
+
+- id: 3153 #0C51
+  en: |
+    Yeah.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 sent us to find you.
+
+  uk: |
+    Yeah.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 sent us to find you.
+
+  fr: |
+    Ouais.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 nous a envoyé pour vous trouver.
+
+  gr: |
+    Ja.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 hat uns geschickt, um Sie zu finden.
+
+  it: |
+    Sì.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 ci ha inviato per trovarti.
+
+  sp: |
+    Sí.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 nos envió a buscarte.
+
+  uk: |
+    Yeah.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 sent us to find you.
+
+  fr: |
+    Ouais.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 nous a envoyé pour vous trouver.
+
+  gr: |
+    Ja.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 hat uns geschickt, um Sie zu finden.
+
+  it: |
+    Sì.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 ci ha inviato per trovarti.
+
+  sp: |
+    Sí.{:delay 19 00}{:clear }{:delay 1E 00}{:clear }NₓBB010 nos envió a buscarte.
+
+- id: 3155 #0C53
+  en: |
+    I´m PₓEX100.
+
+  uk: |
+    I´m PₓEX100.
+
+  fr: |
+    Je suis PₓEX100.
+
+  gr: |
+    Ich bin PₓEX100.
+
+  it: |
+    Sono PₓEX100.
+
+  sp: |
+    Soy PₓEX100.
+
+  uk: |
+    I´m PₓEX100.
+
+  fr: |
+    Je m'appelle PₓEX100.
+
+  gr: |
+    Ich bin PₓEX100.
+
+  it: |
+    Sono PₓEX100.
+
+  sp: |
+    Soy PₓEX100.
+
+- id: 3156 #0C54
+  en: |
+    PₓEX020.
+
+  uk: |
+    PₓEX020.
+
+  fr: |
+    PₓEX020.
+
+  gr: |
+    PₓEX020.
+
+  it: |
+    PₓEX020.
+
+  sp: |
+    PₓEX020.
+
+  uk: |
+    PₓEX020.
+
+  fr: |
+    PₓEX020.
+
+  gr: |
+    PₓEX020.
+
+  it: |
+    PₓEX020.
+
+  sp: |
+    PₓEX020.
+
+- id: 3157 #0C55
+  en: |
+    PₓEX030.
+
+  uk: |
+    PₓEX030.
+
+  fr: |
+    PₓEX030.
+
+  gr: |
+    PₓEX030.
+
+  it: |
+    PₓEX030.
+
+  sp: |
+    PₓEX030.
+
+  uk: |
+    PₓEX030.
+
+  fr: |
+    PₓEX030.
+
+  gr: |
+    PₓEX030.
+
+  it: |
+    PₓEX030.
+
+  sp: |
+    PₓEX030.
+
+- id: 3167 #0C5F
+  en: |
+    Command 230 that! Put me down this instant!
+
+  uk: |
+    Command 230 that! Put me down this instant!
+
+  fr: |
+    Commande 230 ça ! Déposez-moi tout de suite !
+
+  gr: |
+    Befehls 230 das! Lass mich sofort runter!
+
+  it: |
+    Comando ID 230 quello! Mettimi giù in questo istante!
+
+  sp: |
+    ¡Comando 230 eso! ¡Bájame en este instante!
+
+  uk: |
+    Command 230 that! Put me down this instant!
+
+  fr: |
+    Commandez ID 230 ça ! Déposez-moi tout de suite !
+
+  gr: |
+    Befehl ID 230 das! Lass mich sofort runter!
+
+  it: |
+    Comando ID 230 quello! Mettimi giù in questo istante!
+
+  sp: |
+    ¡Comando ID 230 eso! ¡Bájame en este instante!
+
+- id: 3186 #0C72
+  en: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Let´s go find
+    the PₓBB000!
+
+  uk: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Let´s go find
+    the PₓBB000!
+
+  fr: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Allons trouver
+    le PₓBB000 !
+
+  gr: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Lass uns suchen
+    die PₓBB000!
+
+  it: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Andiamo a cercare
+    il PₓBB000!
+
+  sp: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Vamos a buscar
+    ¡el PₓBB000!
+
+  uk: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Let´s go find
+    the PₓBB000!
+
+  fr: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Allons trouver
+    le PₓBB000!
+
+  gr: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Lass uns suchen
+    der PₓBB000!
+
+  it: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Andiamo a cercare
+    il PₓBB000!
+
+  sp: |
+    {:unk13 64 00 D7 00}{:unk08 01 01 06}Vamos a buscar
+    el PₓBB000!
+
+- id: 3196 #0C7C
+  en: |
+    It´s time you dealt with NₓBB010.
+
+  uk: |
+    It´s time you dealt with NₓBB010.
+
+  fr: |
+    Il est temps que vous vous occupiez de NₓBB010.
+
+  gr: |
+    Es ist Zeit, dass Sie sich mit NₓBB010 befassen.
+
+  it: |
+    È ora che ti occupi di NₓBB010.
+
+  sp: |
+    Es hora de que te ocupes de NₓBB010.
+
+  uk: |
+    It´s time you dealt with NₓBB010.
+
+  fr: |
+    Il est temps que vous vous occupiez de NₓBB010.
+
+  gr: |
+    Es ist Zeit, dass Sie sich mit NₓBB010 befassen.
+
+  it: |
+    È ora che ti occupi di NₓBB010.
+
+  sp: |
+    Es hora de que te ocupes de NₓBB010.
+
+- id: 3205 #0C85
+  en: |
+    Oh, dear! Command 552!
+
+  uk: |
+    Oh, dear! Command 552!
+
+  fr: |
+    Oh cher! Commande 552 !
+
+  gr: |
+    Oh je! Befehls 552!
+
+  it: |
+    Oh caro! Comando 552!
+
+  sp: |
+    ¡Oh querido! ¡Comando 552!
+
+  uk: |
+    Oh, dear! Command 552!
+
+  fr: |
+    Oh cher! Commande ID 552 !
+
+  gr: |
+    Oh je! Befehl ID 552!
+
+  it: |
+    Oh caro! Comando ID 552!
+
+  sp: |
+    ¡Oh querido! Comando ID 552!
+
+- id: 3206 #0C86
+  en: |
+    NₓBB050...
+    what happened?
+
+  uk: |
+    NₓBB050...
+    what happened?
+
+  fr: |
+    NₓBB050...
+    que s'est-il passé ?
+
+  gr: |
+    NₓBB050...
+    Was ist passiert?
+
+  it: |
+    NₓBB050...
+    cosa è successo?
+
+  sp: |
+    NₓBB050...
+    ¿Qué pasó?
+
+  uk: |
+    NₓBB050...
+    what happened?
+
+  fr: |
+    NₓBB050...
+    que s'est-il passé ?
+
+  gr: |
+    NₓBB050...
+    Was ist passiert?
+
+  it: |
+    NₓBB050...
+    cosa è successo?
+
+  sp: |
+    NₓBB050...
+    ¿Qué pasó?
+
+- id: 3207 #0C87
+  en: |
+    Well, Command 552...ah, you see...that is...
+    How shall I say...ah, actually...mmm...
+
+  uk: |
+    Well, Command 552...ah, you see...that is...
+    How shall I say...ah, actually...mmm...
+
+  fr: |
+    Eh bien, Command 552... ah, vous voyez... c'est...
+    Comment dire... ah, en fait... mmm...
+
+  gr: |
+    Nun, Befehls 552 ... ah, sehen Sie ... das ist ...
+    Wie soll ich sagen... ah, eigentlich... mmm...
+
+  it: |
+    Bene, Comando 552... ah, vedi... cioè...
+    Come dire... ah, in realtà... mmm...
+
+  sp: |
+    Bueno, Comando 552... ah, verás... eso es...
+    ¿Cómo voy a decir... ah, en realidad... mmm...
+
+  uk: |
+    Well, Command 552...ah, you see...that is...
+    How shall I say...ah, actually...mmm...
+
+  fr: |
+    Eh bien, Commande ID 552... ah, vous voyez... c'est...
+    Comment dire... ah, en fait... mmm...
+
+  gr: |
+    Nun, Befehl ID 552...ah, sehen Sie...das ist...
+    Wie soll ich sagen... ah, eigentlich... mmm...
+
+  it: |
+    Bene, comando ID 552...ah, vedi...cioè...
+    Come dire... ah, in realtà... mmm...
+
+  sp: |
+    Bueno, Comando ID 552...ah, verás...eso es...
+    ¿Cómo voy a decir... ah, en realidad... mmm...
+
+- id: 3212 #0C8C
+  en: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...That´s his name.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }He came from the darkness... 
+    He...used my anger to control me.{:delay 20 01}
+
+  uk: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...That´s his name.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }He came from the darkness... 
+    He...used my anger to control me.{:delay 20 01}
+
+  fr: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...C'est son nom.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }Il est venu des ténèbres... 
+    Il... a utilisé ma colère pour me contrôler.{:delay 20 01}
+
+  gr: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...Das ist sein Name.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }Er kam aus der Dunkelheit... 
+    Er ... nutzte meine Wut, um mich zu kontrollieren.{:delay 20 01}
+
+  it: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...Questo è il suo nome.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }È venuto dall'oscurità... 
+    Lui... ha usato la mia rabbia per controllarmi.{:delay 20 01}
+
+  sp: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...Ese es su nombre.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }Vino de la oscuridad... 
+    Él... usó mi ira para controlarme.{:delay 20 01}
+
+  uk: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...That´s his name.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }He came from the darkness... 
+    He...used my anger to control me.{:delay 20 01}
+
+  fr: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...C'est son nom.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }Il est venu des ténèbres... 
+    Il... a utilisé ma colère pour me contrôler.{:delay 20 01}
+
+  gr: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...Das ist sein Name.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }Er kam aus der Dunkelheit... 
+    Er ... nutzte meine Wut, um mich zu kontrollieren.{:delay 20 01}
+
+  it: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...Questo è il suo nome.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }È venuto dall'oscurità... 
+    Lui... ha usato la mia rabbia per controllarmi.{:delay 20 01}
+
+  sp: |
+    BₓEX130.{:delay 3C 00}{:clear }{:delay 28 00}{:clear }...Ese es su nombre.{:delay 8C 00}{:clear }{:delay 34 00}{:clear }Vino de la oscuridad... 
+    Él...usó mi ira para controlarme.{:delay 20 01}
+
+- id: 3219 #0C93
+  en: |
+    He´s right, Command 552.
+    We´ve all seen how kind you can be.{:delay E6 00}{:clear } {:delay 14 00}{:clear }After all...
+
+  uk: |
+    He´s right, Command 552.
+    We´ve all seen how kind you can be.{:delay E6 00}{:clear } {:delay 14 00}{:clear }After all...
+
+  fr: |
+    Il a raison, ID de commandement 552.
+    Nous avons tous vu à quel point vous pouvez être gentil.{:delay E6 00}{:clear } {:delay 14 00}{:clear }Après tout...
+
+  gr: |
+    Er hat recht, Kommando-ID 552.
+    Wir haben alle gesehen, wie freundlich Sie sein können.{:delay E6 00}{:clear } {:delay 14 00}{:clear }Schließlich...
+
+  it: |
+    Ha ragione, Comando 552.
+    Abbiamo visto tutti quanto puoi essere gentile.{:delay E6 00}{:clear } {:delay 14 00}{:clear }Dopo tutto...
+
+  sp: |
+    Tiene razón, Comando 552.
+    Todos hemos visto lo amable que puedes ser.{:delay E6 00}{:clear } {:delay 14 00}{:clear }Después de todo...
+
+  uk: |
+    He´s right, Command 552.
+    We´ve all seen how kind you can be.{:delay E6 00}{:clear } {:delay 14 00}{:clear }After all...
+
+  fr: |
+    Il a raison, commandement ID 552.
+    Nous avons tous vu à quel point vous pouvez être gentil.{:delay E6 00}{:clear } {:delay 14 00}{:clear }Après tout...
+
+  gr: |
+    Er hat recht, Befehl ID 552.
+    Wir haben alle gesehen, wie freundlich Sie sein können.{:delay E6 00}{:clear } {:delay 14 00}{:clear }Schließlich...
+
+  it: |
+    Ha ragione, comando ID 552.
+    Abbiamo visto tutti quanto puoi essere gentile.{:delay E6 00}{:clear } {:delay 14 00}{:clear }Dopo tutto...
+
+  sp: |
+    Tiene razón, Comando ID 552.
+    Todos hemos visto lo amable que puedes ser.{:delay E6 00}{:clear } {:delay 14 00}{:clear }Después de todo...
+
+- id: 3220 #0C94
+  en: |
+    NₓBB010 can see the goodness in your heart,
+    but I´m afraid you´ve yet to--
+
+  uk: |
+    NₓBB010 can see the goodness in your heart,
+    but I´m afraid you´ve yet to--
+
+  fr: |
+    NₓBB010 peut voir la bonté dans votre cœur,
+    mais j'ai bien peur que vous n'ayez pas encore...
+
+  gr: |
+    NₓBB010 kann die Güte in deinem Herzen sehen,
+    aber ich fürchte, du musst noch--
+
+  it: |
+    NₓBB010 può vedere la bontà nel tuo cuore,
+    ma temo che tu debba ancora...
+
+  sp: |
+    NₓBB010 puede ver la bondad en tu corazón,
+    pero me temo que todavía tienes que--
+
+  uk: |
+    NₓBB010 can see the goodness in your heart,
+    but I´m afraid you´ve yet to--
+
+  fr: |
+    NₓBB010 peut voir la bonté dans ton cœur,
+    mais j'ai bien peur que vous n'ayez pas encore...
+
+  gr: |
+    NₓBB010 kann die Güte in deinem Herzen sehen,
+    aber ich fürchte, du musst noch--
+
+  it: |
+    NₓBB010 può vedere la bontà nel tuo cuore,
+    ma temo che tu debba ancora...
+
+  sp: |
+    NₓBB010 puede ver la bondad en tu corazón,
+    pero me temo que todavía tienes que--
+
+- id: 3221 #0C95
+  en: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010 !
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010!
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+- id: 3229 #0C9D
+  en: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}Command 552!
+
+  uk: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}Command 552!
+
+  fr: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}Commande 552 !
+
+  gr: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}Befehls 552!
+
+  it: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}Comando 552!
+
+  sp: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}¡Comando 552!
+
+  uk: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}Command 552!
+
+  fr: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}Commande ID 552 !
+
+  gr: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}Befehl ID 552!
+
+  it: |
+    {:unk06 02}PROT1__{:unk08 03 00 05}Comando ID 552!
+
+  sp: |
+    {:unk06 02}{:unk13 72 01 50 00}{:unk08 03 00 05}Comando ID 552!
+
+- id: 3232 #0CA0
+  en: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}Where is NₓBB010?
+
+  uk: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}Where is NₓBB010?
+
+  fr: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}Où est NₓBB010 ?
+
+  gr: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}Wo ist NₓBB010?
+
+  it: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}Dov'è NₓBB010?
+
+  sp: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}¿Dónde está NₓBB010?
+
+  uk: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}Where is NₓBB010?
+
+  fr: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}Où est NₓBB010 ?
+
+  gr: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}Wo ist NₓBB010?
+
+  it: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}Dov'è NₓBB010?
+
+  sp: |
+    {:unk13 5E 01 64 00}{:unk08 01 00 05}¿Dónde está NₓBB010?
+
+- id: 3235 #0CA3
+  en: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}Temper, temper!{:clear }Her spirit is what
+    makes NₓBB010 so special.
+
+  uk: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}Temper, temper!{:clear }Her spirit is what
+    makes NₓBB010 so special.
+
+  fr: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}Tempère, tempérament !{:clear }Son esprit est ce qui
+    rend le NₓBB010 si spécial.
+
+  gr: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}Temperament, Temperament!{:clear }Ihr Geist ist was
+    macht NₓBB010 so besonders.
+
+  it: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}Carattere, carattere!{:clear }Il suo spirito è ciò che
+    rende NₓBB010 così speciale.
+
+  sp: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}¡Temperamento, temperamento!{:clear }Su espíritu es lo que
+    hace que NₓBB010 sea tan especial.
+
+  uk: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}Temper, temper!{:clear }Her spirit is what
+    makes NₓBB010 so special.
+
+  fr: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}Tempère, tempérament !{:clear }Son esprit est ce qui
+    rend NₓBB010 si spécial.
+
+  gr: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}Temperament, Temperament!{:clear }Ihr Geist ist was
+    macht NₓBB010 so besonders.
+
+  it: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}Carattere, carattere!{:clear }Il suo spirito è ciò che
+    rende NₓBB010 così speciale.
+
+  sp: |
+    {:unk13 40 01 46 00}{:unk08 01 00 05}¡Temperamento, temperamento!{:clear }Su espíritu es lo que
+    hace que NₓBB010 sea tan especial.
+
+- id: 3238 #0CA6
+  en: |
+    NₓBB010! Where are you?
+
+  uk: |
+    NₓBB010! Where are you?
+
+  fr: |
+    NₓBB010 ! Où es-tu?
+
+  gr: |
+    NₓBB010! Wo bist du?
+
+  it: |
+    NₓBB010! Dove sei?
+
+  sp: |
+    NₓBB010! ¿Dónde estás?
+
+  uk: |
+    NₓBB010! Where are you?
+
+  fr: |
+    NₓBB010! Où es-tu?
+
+  gr: |
+    NₓBB010! Wo bist du?
+
+  it: |
+    NₓBB010! Dove sei?
+
+  sp: |
+    NₓBB010! ¿Dónde estás?
+
+- id: 3239 #0CA7
+  en: |
+    PₓBB000! Help!
+    I´m in the ballroom!
+
+  uk: |
+    PₓBB000! Help!
+    I´m in the ballroom!
+
+  fr: |
+    PₓBB000 ! Aide!
+    Je suis dans la salle de bal !
+
+  gr: |
+    PₓBB000! Helfen!
+    Ich bin im Ballsaal!
+
+  it: |
+    PₓBB000! Aiuto!
+    Sono nella sala da ballo!
+
+  sp: |
+    PₓBB000! ¡Ayuda!
+    ¡Estoy en el salón de baile!
+
+  uk: |
+    PₓBB000! Help!
+    I´m in the ballroom!
+
+  fr: |
+    PₓBB000! Aide!
+    Je suis dans la salle de bal !
+
+  gr: |
+    PₓBB000! Helfen!
+    Ich bin im Ballsaal!
+
+  it: |
+    PₓBB000! Aiuto!
+    Sono nella sala da ballo!
+
+  sp: |
+    PₓBB000! ¡Ayuda!
+    ¡Estoy en el salón de baile!
+
+- id: 3240 #0CA8
+  en: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010 !
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010!
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+- id: 3244 #0CAC
+  en: |
+    BₓEX130!
+
+  uk: |
+    BₓEX130!
+
+  fr: |
+    BₓEX130 !
+
+  gr: |
+    BₓEX130!
+
+  it: |
+    BₓEX130!
+
+  sp: |
+    BₓEX130!
+
+  uk: |
+    BₓEX130!
+
+  fr: |
+    BₓEX130!
+
+  gr: |
+    BₓEX130!
+
+  it: |
+    BₓEX130!
+
+  sp: |
+    BₓEX130!
+
+- id: 3253 #0CB5
+  en: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010 !
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010!
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+- id: 3254 #0CB6
+  en: |
+    NₓBB010... I-I´m sorry--I...wasn´t myself.{:delay 13 01}{:clear }{:delay 14 00}{:clear }I hope I haven´t done anything to hurt you.
+
+  uk: |
+    NₓBB010... I-I´m sorry--I...wasn´t myself.{:delay 13 01}{:clear }{:delay 14 00}{:clear }I hope I haven´t done anything to hurt you.
+
+  fr: |
+    NₓBB010... Je-je suis désolé... je... n'étais pas moi-même.{:delay 13 01}{:clear }{:delay 14 00}{:clear }J'espère que je n'ai rien fait qui puisse te faire du mal.
+
+  gr: |
+    NₓBB010... Es tut mir leid, ich... war nicht ich selbst.{:delay 13 01}{:clear }{:delay 14 00}{:clear }Ich hoffe, ich habe nichts getan, was dich verletzt hat.
+
+  it: |
+    NₓBB010... I-mi dispiace... non ero in me stesso.{:delay 13 01}{:clear }{:delay 14 00}{:clear }Spero di non aver fatto nulla che ti possa ferire.
+
+  sp: |
+    NₓBB010... Lo-lo siento--yo...no era yo mismo.{:delay 13 01}{:clear }{:delay 14 00}{:clear }Espero no haber hecho nada para lastimarte.
+
+  uk: |
+    NₓBB010... I-I´m sorry--I...wasn´t myself.{:delay 13 01}{:clear }{:delay 14 00}{:clear }I hope I haven´t done anything to hurt you.
+
+  fr: |
+    NₓBB010... Je-je suis désolé... je... n'étais pas moi-même.{:delay 13 01}{:clear }{:delay 14 00}{:clear }J'espère que je n'ai rien fait qui puisse te faire du mal.
+
+  gr: |
+    NₓBB010... Es tut mir leid--ich...war nicht ich selbst.{:delay 13 01}{:clear }{:delay 14 00}{:clear }Ich hoffe, ich habe nichts getan, was dich verletzt hat.
+
+  it: |
+    NₓBB010... Mi-mi dispiace... non ero in me stesso.{:delay 13 01}{:clear }{:delay 14 00}{:clear }Spero di non aver fatto nulla che ti possa ferire.
+
+  sp: |
+    NₓBB010... L-lo siento--yo...no era yo mismo.{:delay 13 01}{:clear }{:delay 14 00}{:clear }Espero no haber hecho nada para lastimarte.
+
+- id: 3262 #0CBE
+  en: |
+    From the PₓBB000´s room?
+
+  uk: |
+    From the PₓBB000´s room?
+
+  fr: |
+    De la chambre des PₓBB000 ?
+
+  gr: |
+    Aus dem Zimmer des PₓBB000?
+
+  it: |
+    Dalla stanza del PₓBB000?
+
+  sp: |
+    ¿De la habitación del PₓBB000?
+
+  uk: |
+    From the PₓBB000´s room?
+
+  fr: |
+    De la chambre de PₓBB000 ?
+
+  gr: |
+    Aus dem Zimmer des PₓBB000?
+
+  it: |
+    Dalla stanza di PₓBB000?
+
+  sp: |
+    ¿Desde la habitación de PₓBB000?
+
+- id: 3277 #0CCD
+  en: |
+    If you hear anything about PₓEH000 or the King,{:delay AA 00}{:clear } {:delay 05 00}{:clear }the Heartless, the Organization--
+    anything at all--let us know!
+
+  uk: |
+    If you hear anything about PₓEH000 or the King,{:delay AA 00}{:clear } {:delay 05 00}{:clear }the Heartless, the Organization--
+    anything at all--let us know!
+
+  fr: |
+    Si vous entendez parler de PₓEH000 ou du Roi, {:delay AA 00}{:clear } {:delay 05 00}{:clear }les Sans-cœur, l'Organisation--
+    n'importe quoi, faites-le-nous savoir !
+
+  gr: |
+    Wenn Sie etwas über PₓEH000 oder den König hören,{:delay AA 00}{:clear } {:delay 05 00}{:clear }der Herzlose, die Organisation--
+    irgendetwas – lassen Sie es uns wissen!
+
+  it: |
+    Se senti qualcosa riguardo a PₓEH000 o al Re,{:delay AA 00}{:clear } {:delay 05 00}{:clear }gli Heartless, l'Organizzazione--
+    qualsiasi cosa... fatecelo sapere!
+
+  sp: |
+    Si escuchas algo sobre PₓEH000 o el Rey,{:delay AA 00}{:clear } {:delay 05 00}{:clear }the Heartless, the Organization--
+    cualquier cosa, ¡háganoslo saber!
+
+  uk: |
+    If you hear anything about PₓEH000 or the King,{:delay AA 00}{:clear } {:delay 05 00}{:clear }the Heartless, the Organization--
+    anything at all--let us know!
+
+  fr: |
+    Si vous entendez quelque chose à propos de PₓEH000 ou du Roi, {:delay AA 00}{:clear } {:delay 05 00}{:clear }les Sans-cœur, l'Organisation--
+    n'importe quoi, faites-le-nous savoir !
+
+  gr: |
+    Wenn Sie etwas über PₓEH000 oder den König, {:delay AA 00}{:clear } {:delay 05 00}{:clear }die Herzlosen, die Organisation hören –
+    irgendetwas – lassen Sie es uns wissen!
+
+  it: |
+    Se senti qualcosa riguardo a PₓEH000 o al Re,{:delay AA 00}{:clear } {:delay 05 00}{:clear }gli Heartless, l'Organizzazione--
+    qualsiasi cosa... fatecelo sapere!
+
+  sp: |
+    Si escuchas algo sobre PₓEH000 o el Rey, {:delay AA 00}{:clear } {:delay 05 00}{:clear }los Sincorazón, la Organización...
+    cualquier cosa, ¡háganoslo saber!
+
+- id: 3293 #0CDD
+  en: |
+    PₓEX020!
+
+  uk: |
+    PₓEX020!
+
+  fr: |
+    PₓEX020!
+
+  gr: |
+    PₓEX020!
+
+  it: |
+    PₓEX020!
+
+  sp: |
+    PₓEX020!
+
+  uk: |
+    PₓEX020!
+
+  fr: |
+    PₓEX020!
+
+  gr: |
+    PₓEX020!
+
+  it: |
+    PₓEX020!
+
+  sp: |
+    PₓEX020!
+
+- id: 3304 #0CE8
+  en: |
+    PₓBB000!
+    We have to get rid of these guys first!
+
+  uk: |
+    PₓBB000!
+    We have to get rid of these guys first!
+
+  fr: |
+    PₓBB000 !
+    Nous devons d’abord nous débarrasser de ces gars-là !
+
+  gr: |
+    PₓBB000!
+    Wir müssen diese Kerle zuerst loswerden!
+
+  it: |
+    PₓBB000!
+    Dobbiamo prima sbarazzarci di questi tizi!
+
+  sp: |
+    PₓBB000!
+    ¡Primero tenemos que deshacernos de estos tipos!
+
+  uk: |
+    PₓBB000!
+    We have to get rid of these guys first!
+
+  fr: |
+    PₓBB000!
+    Nous devons d’abord nous débarrasser de ces gars-là !
+
+  gr: |
+    PₓBB000!
+    Wir müssen diese Kerle zuerst loswerden!
+
+  it: |
+    PₓBB000!
+    Dobbiamo prima sbarazzarci di questi tizi!
+
+  sp: |
+    PₓBB000!
+    ¡Primero tenemos que deshacernos de estos tipos!
+
+- id: 3305 #0CE9
+  en: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}Where´s
+    NₓBB010!?
+
+  uk: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}Where´s
+    NₓBB010!?
+
+  fr: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}Où est
+    NₓBB010 !?
+
+  gr: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}Wo ist
+    NₓBB010!?
+
+  it: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}Dov'è
+    NₓBB010!?
+
+  sp: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}¿Dónde está?
+    NₓBB010!?
+
+  uk: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}Where´s
+    NₓBB010!?
+
+  fr: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}Où est
+    NₓBB010 !?
+
+  gr: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}Wo ist
+    NₓBB010!?
+
+  it: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}Dov'è
+    NₓBB010!?
+
+  sp: |
+    {:unk06 02}{:unk13 5E 01 64 00}{:unk08 03 01 06}¿Dónde está?
+    NₓBB010!?
+
+- id: 3308 #0CEC
+  en: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Guess BₓEX130 didn´t
+    take anything after
+    all.
+
+  uk: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Guess BₓEX130 didn´t
+    take anything after
+    all.
+
+  fr: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Je suppose que BₓEX130 ne l'a pas fait
+    prendre n'importe quoi après
+    tout.
+
+  gr: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Guess BₓEX130 nicht
+    nimm irgendetwas danach
+    alle.
+
+  it: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Immagino che BₓEX130 non l'abbia fatto
+    prendi qualcosa dopo
+    tutto.
+
+  sp: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Supongo que BₓEX130 no lo hizo
+    tomar cualquier cosa después
+    todos.
+
+  uk: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Guess BₓEX130 didn´t
+    take anything after
+    all.
+
+  fr: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Je suppose que BₓEX130 ne l'a pas fait
+    prendre n'importe quoi après
+    tout.
+
+  gr: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Ich schätze, BₓEX130 hat es nicht getan
+    nimm irgendetwas danach
+    alle.
+
+  it: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Immagino che BₓEX130 non l'abbia fatto
+    prendi qualcosa dopo
+    tutto.
+
+  sp: |
+    {:unk13 0E 01 46 00}{:unk08 01 01 07}Supongo que BₓEX130 no lo hizo
+    tomar cualquier cosa después
+    todos.
+
+- id: 3310 #0CEE
+  en: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  uk: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  fr: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  gr: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  it: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  sp: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  uk: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  fr: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  gr: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  it: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+  sp: |
+    {:unk13 96 00 0E 01}{:unk08 01 01 06}NₓBB010?
+
+- id: 3312 #0CF0
+  en: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Maybe NₓBB010 isn´t the only thing
+    precious to the PₓBB000.
+
+  uk: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Maybe NₓBB010 isn´t the only thing
+    precious to the PₓBB000.
+
+  fr: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Peut-être que NₓBB010 n'est pas la seule chose
+    précieux pour le PₓBB000.
+
+  gr: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Vielleicht ist NₓBB010 nicht das Einzige
+    wertvoll für PₓBB000.
+
+  it: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Forse NₓBB010 non è l'unica cosa
+    prezioso per PₓBB000.
+
+  sp: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Quizás NₓBB010 no sea lo único
+    precioso para el PₓBB000.
+
+  uk: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Maybe NₓBB010 isn´t the only thing
+    precious to the PₓBB000.
+
+  fr: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Peut-être que NₓBB010 n'est pas la seule chose
+    précieux pour le PₓBB000.
+
+  gr: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Vielleicht ist NₓBB010 nicht das Einzige
+    wertvoll für den PₓBB000.
+
+  it: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Forse NₓBB010 non è l'unica cosa
+    prezioso per PₓBB000.
+
+  sp: |
+    {:unk13 C8 00 46 00}{:unk08 01 00 05}Quizás NₓBB010 no sea lo único
+    precioso para el PₓBB000.
+
+- id: 3324 #0CFC
+  en: |
+    That´s not fair, PₓBB000.
+    Don´t take it out on NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }It´s not like she stole it!
+
+  uk: |
+    That´s not fair, PₓBB000.
+    Don´t take it out on NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }It´s not like she stole it!
+
+  fr: |
+    Ce n'est pas juste, PₓBB000.
+    Ne l'enlevez pas sur NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }Ce n'est pas comme si elle l'avait volé !
+
+  gr: |
+    Das ist nicht fair, PₓBB000.
+    Nehmen Sie es nicht an NₓBB010 heraus.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }Es ist nicht so, dass sie es gestohlen hat!
+
+  it: |
+    Non è giusto, PₓBB000.
+    Non portarlo fuori su NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }Non è che l'abbia rubato!
+
+  sp: |
+    Eso no es justo, PₓBB000.
+    No te desquites con NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }¡No es como si ella lo hubiera robado!
+
+  uk: |
+    That´s not fair, PₓBB000.
+    Don´t take it out on NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }It´s not like she stole it!
+
+  fr: |
+    Ce n'est pas juste, PₓBB000.
+    Ne l'enlevez pas sur NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }Ce n'est pas comme si elle l'avait volé !
+
+  gr: |
+    Das ist nicht fair, PₓBB000.
+    Nehmen Sie es nicht heraus auf NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }Es ist nicht so, dass sie es gestohlen hat!
+
+  it: |
+    Non è giusto, PₓBB000.
+    Non portarlo fuori il NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }Non è che l'abbia rubato!
+
+  sp: |
+    Eso no es justo, PₓBB000.
+    No te desquites con NₓBB010.{:delay BE 00}{:clear }{:delay 0F 00}{:clear }¡No es como si ella lo hubiera robado!
+
+- id: 3328 #0D00
+  en: |
+    NₓBB010... PₓEX100...
+    I want you to leave the castle.
+
+  uk: |
+    NₓBB010... PₓEX100...
+    I want you to leave the castle.
+
+  fr: |
+    NₓBB010... PₓEX100...
+    Je veux que tu quittes le château.
+
+  gr: |
+    NₓBB010... PₓEX100...
+    Ich möchte, dass du das Schloss verlässt.
+
+  it: |
+    NₓBB010... PₓEX100...
+    Voglio che tu lasci il castello.
+
+  sp: |
+    NₓBB010... PₓEX100...
+    Quiero que abandones el castillo.
+
+  uk: |
+    NₓBB010... PₓEX100...
+    I want you to leave the castle.
+
+  fr: |
+    NₓBB010... PₓEX100...
+    Je veux que tu quittes le château.
+
+  gr: |
+    NₓBB010... PₓEX100...
+    Ich möchte, dass du das Schloss verlässt.
+
+  it: |
+    NₓBB010... PₓEX100...
+    Voglio che tu lasci il castello.
+
+  sp: |
+    NₓBB010... PₓEX100...
+    Quiero que abandones el castillo.
+
+- id: 3333 #0D05
+  en: |
+    Good-bye, NₓBB010.
+
+  uk: |
+    Good-bye, NₓBB010.
+
+  fr: |
+    Au revoir, NₓBB010.
+
+  gr: |
+    Auf Wiedersehen, NₓBB010.
+
+  it: |
+    Arrivederci, NₓBB010.
+
+  sp: |
+    Adiós, NₓBB010.
+
+  uk: |
+    Good-bye, NₓBB010.
+
+  fr: |
+    Au revoir, NₓBB010.
+
+  gr: |
+    Auf Wiedersehen, NₓBB010.
+
+  it: |
+    Arrivederci, NₓBB010.
+
+  sp: |
+    Adiós, NₓBB010.
+
+- id: 3337 #0D09
+  en: |
+    Look, NₓBB010. Leave this to us.{:delay 7D 00}{:clear }If we can get the PₓBB000´s rose back,
+    he´ll calm down.
+
+  uk: |
+    Look, NₓBB010. Leave this to us.{:delay 7D 00}{:clear }If we can get the PₓBB000´s rose back,
+    he´ll calm down.
+
+  fr: |
+    Regardez, NₓBB010. Laissez-nous faire.{:delay 7D 00}{:clear }Si nous pouvons récupérer la rose PₓBB000,
+    il va se calmer.
+
+  gr: |
+    Schauen Sie, NₓBB010. Überlassen Sie das uns.{:delay 7D 00}{:clear }Wenn wir die Rose von PₓBB000 zurückbekommen,
+    er wird sich beruhigen.
+
+  it: |
+    Guarda, NₓBB010. Lascia fare a noi.{:delay 7D 00}{:clear }Se riusciamo a recuperare la rosa di PₓBB000,
+    si calmerà.
+
+  sp: |
+    Mira, NₓBB010. Déjanos esto a nosotros.{:delay 7D 00}{:clear }Si podemos recuperar la rosa del PₓBB000,
+    él se calmará.
+
+  uk: |
+    Look, NₓBB010. Leave this to us.{:delay 7D 00}{:clear }If we can get the PₓBB000´s rose back,
+    he´ll calm down.
+
+  fr: |
+    Regardez, NₓBB010. Laissez-nous faire.{:delay 7D 00}{:clear }Si nous pouvons récupérer la rose de PₓBB000,
+    il va se calmer.
+
+  gr: |
+    Schauen Sie, NₓBB010. Überlassen Sie das uns.{:delay 7D 00}{:clear }Wenn wir die Rose von PₓBB000 zurückbekommen,
+    er wird sich beruhigen.
+
+  it: |
+    Guarda, NₓBB010. Lascia fare a noi.{:delay 7D 00}{:clear }Se riusciamo a riavere la rosa di PₓBB000,
+    si calmerà.
+
+  sp: |
+    Mira, NₓBB010. Déjanos esto a nosotros.{:delay 7D 00}{:clear }Si podemos recuperar la rosa de PₓBB000,
+    él se calmará.
+
+- id: 3351 #0D17
+  en: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}Poor PₓBB000!
+
+  uk: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}Poor PₓBB000!
+
+  fr: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}Pauvre PₓBB000 !
+
+  gr: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}Armer PₓBB000!
+
+  it: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}Povero PₓBB000!
+
+  sp: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}¡Pobre PₓBB000!
+
+  uk: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}Poor PₓBB000!
+
+  fr: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}Pauvre PₓBB000 !
+
+  gr: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}Schlecht PₓBB000!
+
+  it: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}Scarso PₓBB000!
+
+  sp: |
+    {:unk06 02}{:unk13 C8 00 32 00}{:unk08 03 01 06}¡Pobre PₓBB000!
+
+- id: 3354 #0D1A
+  en: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}We can´t without the
+    PₓBB000, though.{:clear }If it´s that important to him,
+    he´s got to do it himself.
+
+  uk: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}We can´t without the
+    PₓBB000, though.{:clear }If it´s that important to him,
+    he´s got to do it himself.
+
+  fr: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}Nous ne pouvons pas sans le
+    Mais PₓBB000.{:clear }Si c'est si important pour lui,
+    il doit le faire lui-même.
+
+  gr: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}Wir können nicht ohne
+    Allerdings PₓBB000.{:clear }Wenn es ihm so wichtig ist,
+    er muss es selbst machen.
+
+  it: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}Non possiamo senza il
+    PₓBB000, però.{:clear }Se per lui è così importante,
+    deve farlo da solo.
+
+  sp: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}No podemos sin el
+    PₓBB000, sin embargo.{:clear }Si es tan importante para él,
+    tiene que hacerlo él mismo.
+
+  uk: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}We can´t without the
+    PₓBB000, though.{:clear }If it´s that important to him,
+    he´s got to do it himself.
+
+  fr: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}Nous ne pouvons pas sans le
+    PₓBB000, cependant.{:clear }Si c'est si important pour lui,
+    il doit le faire lui-même.
+
+  gr: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}Wir können nicht ohne
+    PₓBB000, aber.{:clear }Wenn es ihm so wichtig ist,
+    er muss es selbst machen.
+
+  it: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}Non possiamo senza il
+    PₓBB000, però.{:clear }Se è così importante per lui,
+    deve farlo da solo.
+
+  sp: |
+    {:unk13 DC 00 3C 00}{:unk08 01 01 05}No podemos sin el
+    PₓBB000, sin embargo.{:clear }Si es tan importante para él,
+    tiene que hacerlo él mismo.
+
+- id: 3355 #0D1B
+  en: |
+    Hey, PₓBB000.
+
+  uk: |
+    Hey, PₓBB000.
+
+  fr: |
+    Salut, PₓBB000.
+
+  gr: |
+    Hey, PₓBB000.
+
+  it: |
+    Ehi, PₓBB000.
+
+  sp: |
+    Hola, PₓBB000.
+
+  uk: |
+    Hey, PₓBB000.
+
+  fr: |
+    Hé, PₓBB000.
+
+  gr: |
+    Hey, PₓBB000.
+
+  it: |
+    Ehi, PₓBB000.
+
+  sp: |
+    Hola, PₓBB000.
+
+- id: 3358 #0D1E
+  en: |
+    You used to be fearless.
+    You would have given your life to save NₓBB010.
+
+  uk: |
+    You used to be fearless.
+    You would have given your life to save NₓBB010.
+
+  fr: |
+    Avant, tu étais intrépide.
+    Vous auriez donné votre vie pour sauver NₓBB010.
+
+  gr: |
+    Früher warst du furchtlos.
+    Sie hätten Ihr Leben gegeben, um NₓBB010 zu retten.
+
+  it: |
+    Eri impavido.
+    Avresti dato la vita per salvare NₓBB010.
+
+  sp: |
+    Solías ser valiente.
+    Habrías dado tu vida para salvar a NₓBB010.
+
+  uk: |
+    You used to be fearless.
+    You would have given your life to save NₓBB010.
+
+  fr: |
+    Avant, tu étais intrépide.
+    Vous auriez donné votre vie pour sauver NₓBB010.
+
+  gr: |
+    Früher warst du furchtlos.
+    Du hättest dein Leben gegeben, um NₓBB010 zu retten.
+
+  it: |
+    Eri impavido.
+    Avresti dato la vita per salvare NₓBB010.
+
+  sp: |
+    Solías ser valiente.
+    Habrías dado tu vida por salvar NₓBB010.
+
+- id: 3363 #0D23
+  en: |
+    Well, it´s the only hope for NₓBB050
+    and the others, too.
+
+  uk: |
+    Well, it´s the only hope for NₓBB050
+    and the others, too.
+
+  fr: |
+    Eh bien, c'est le seul espoir pour NₓBB050
+    et les autres aussi.
+
+  gr: |
+    Nun, es ist die einzige Hoffnung für NₓBB050
+    und die anderen auch.
+
+  it: |
+    Bene, è l'unica speranza per NₓBB050
+    e anche gli altri.
+
+  sp: |
+    Bueno, es la única esperanza para NₓBB050.
+    y los demás también.
+
+  uk: |
+    Well, it´s the only hope for NₓBB050
+    and the others, too.
+
+  fr: |
+    Eh bien, c'est le seul espoir pour NₓBB050
+    et les autres aussi.
+
+  gr: |
+    Nun, es ist die einzige Hoffnung für NₓBB050
+    und die anderen auch.
+
+  it: |
+    Beh, è l'unica speranza per NₓBB050
+    e anche gli altri.
+
+  sp: |
+    Bueno, es la única esperanza para NₓBB050
+    y los demás también.
+
+- id: 3364 #0D24
+  en: |
+    So, don´t throw away your last chance. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Remember what it was like
+    before NₓBB010 lived here?
+
+  uk: |
+    So, don´t throw away your last chance. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Remember what it was like
+    before NₓBB010 lived here?
+
+  fr: |
+    Alors ne gâchez pas votre dernière chance. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Rappelez-vous comment c'était
+    avant que NₓBB010 ne vive ici ?
+
+  gr: |
+    Vergeuden Sie also nicht Ihre letzte Chance. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Erinnern Sie sich daran, wie es war
+    bevor NₓBB010 hier gelebt hat?
+
+  it: |
+    Quindi, non buttare via la tua ultima possibilità. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Ricorda com'era
+    prima che NₓBB010 vivesse qui?
+
+  sp: |
+    Así que no desperdicies tu última oportunidad. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Recuerda cómo era
+    ¿Antes de que NₓBB010 viviera aquí?
+
+  uk: |
+    So, don´t throw away your last chance. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Remember what it was like
+    before NₓBB010 lived here?
+
+  fr: |
+    Alors ne gâchez pas votre dernière chance. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Rappelez-vous comment c'était
+    avant que NₓBB010 ne vive ici ?
+
+  gr: |
+    Vergeuden Sie also nicht Ihre letzte Chance. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Erinnern Sie sich daran, wie es war
+    bevor NₓBB010 hier lebte?
+
+  it: |
+    Quindi, non buttare via la tua ultima possibilità. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Ricorda com'era
+    prima che NₓBB010 vivesse qui?
+
+  sp: |
+    Así que no desperdicies tu última oportunidad. {:delay 78 00}{:clear }{:delay 26 00}{:clear }Recuerda cómo era
+    ¿Antes de que NₓBB010 viviera aquí?
+
+- id: 3368 #0D28
+  en: |
+    This castle belongs to me.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 will never be
+    welcome here.
+
+  uk: |
+    This castle belongs to me.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 will never be
+    welcome here.
+
+  fr: |
+    Ce château m'appartient.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 ne sera jamais
+    bienvenue ici.
+
+  gr: |
+    Dieses Schloss gehört mir.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 wird es niemals sein
+    Willkommen hier.
+
+  it: |
+    Questo castello mi appartiene.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 non sarà mai
+    benvenuto qui.
+
+  sp: |
+    Este castillo me pertenece.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 nunca será
+    Bienvenido aquí.
+
+  uk: |
+    This castle belongs to me.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 will never be
+    welcome here.
+
+  fr: |
+    Ce château m'appartient.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 ne sera jamais
+    bienvenue ici.
+
+  gr: |
+    Dieses Schloss gehört mir.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 wird es niemals sein
+    Willkommen hier.
+
+  it: |
+    Questo castello mi appartiene.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 non sarà mai
+    benvenuto qui.
+
+  sp: |
+    Este castillo me pertenece.{:delay 78 00}{:clear }{:delay 3C 00}{:clear }BₓEX130 nunca será
+    Bienvenido aquí.
+
+- id: 3369 #0D29
+  en: |
+    So, PₓBB000...you came after all.
+
+  uk: |
+    So, PₓBB000...you came after all.
+
+  fr: |
+    Donc, PₓBB000... tu es venu après tout.
+
+  gr: |
+    Also, PₓBB000...du bist doch gekommen.
+
+  it: |
+    Quindi, PₓBB000... dopotutto sei venuto.
+
+  sp: |
+    Entonces, PₓBB000... viniste después de todo.
+
+  uk: |
+    So, PₓBB000...you came after all.
+
+  fr: |
+    Alors, PₓBB000... tu es venu après tout.
+
+  gr: |
+    Also, PₓBB000...du bist doch gekommen.
+
+  it: |
+    Quindi, PₓBB000... alla fine sei venuto.
+
+  sp: |
+    Entonces, PₓBB000... viniste después de todo.
+
+- id: 3374 #0D2E
+  en: |
+    So you see, PₓBB000--that´s why we need
+    your Heartless AND your Nobody!
+
+  uk: |
+    So you see, PₓBB000--that´s why we need
+    your Heartless AND your Nobody!
+
+  fr: |
+    Donc vous voyez, PₓBB000 - c'est pourquoi nous avons besoin
+    votre Sans-cœur ET votre Personne !
+
+  gr: |
+    Sie sehen also, PₓBB000 – dafür brauchen wir
+    dein Herzloser UND dein Niemand!
+
+  it: |
+    Quindi vedi, PₓBB000: ecco perché abbiamo bisogno
+    il tuo Heartless E il tuo Nessuno!
+
+  sp: |
+    Ya ves, PₓBB000, por eso necesitamos
+    ¡Tu Sin Corazón Y tu Nadie!
+
+  uk: |
+    So you see, PₓBB000--that´s why we need
+    your Heartless AND your Nobody!
+
+  fr: |
+    Donc vous voyez, PₓBB000--c'est pourquoi nous avons besoin
+    votre Sans-cœur ET votre Personne !
+
+  gr: |
+    Sie sehen also, PₓBB000 – deshalb brauchen wir
+    dein Herzloser UND dein Niemand!
+
+  it: |
+    Quindi vedi, PₓBB000--ecco perché abbiamo bisogno
+    il tuo Heartless E il tuo Nessuno!
+
+  sp: |
+    Como ves, PₓBB000, es por eso que necesitamos
+    ¡Tu Sin Corazón Y tu Nadie!
+
+- id: 3375 #0D2F
+  en: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  uk: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  fr: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  gr: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  it: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  sp: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  uk: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  fr: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  gr: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  it: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+  sp: |
+    {:unk13 64 00 3C 00}{:unk08 01 00 05}NₓBB010...
+
+- id: 3377 #0D31
+  en: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}After what the PₓBB000 said
+    to her, I´m not surprised.
+
+  uk: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}After what the PₓBB000 said
+    to her, I´m not surprised.
+
+  fr: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}Après ce que le PₓBB000 a dit
+    pour elle, je ne suis pas surpris.
+
+  gr: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}Nach dem, was der PₓBB000 gesagt hat
+    Für sie bin ich nicht überrascht.
+
+  it: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}Dopo quello che ha detto il PₓBB000
+    per lei non sono sorpreso.
+
+  sp: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}Después de lo que dijo el PₓBB000
+    A ella no me sorprende.
+
+  uk: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}After what the PₓBB000 said
+    to her, I´m not surprised.
+
+  fr: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}Après ce que PₓBB000 a dit
+    pour elle, je ne suis pas surpris.
+
+  gr: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}Nach dem, was PₓBB000 gesagt hat
+    Für sie bin ich nicht überrascht.
+
+  it: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}Dopo quello che ha detto PₓBB000
+    per lei non sono sorpreso.
+
+  sp: |
+    {:unk13 B1 00 74 00}{:unk08 01 00 06}Después de lo que dijo el PₓBB000
+    A ella no me sorprende.
+
+- id: 3379 #0D33
+  en: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, the PₓBB000 is going
+    to get the rose back.{:clear }Things will be right again
+    in no time, you´ll see.
+
+  uk: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, the PₓBB000 is going
+    to get the rose back.{:clear }Things will be right again
+    in no time, you´ll see.
+
+  fr: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, le PₓBB000 va
+    pour récupérer la rose.{:clear }Tout ira bien à nouveau
+    en un rien de temps, vous verrez.
+
+  gr: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, der PₓBB000 geht
+    um die Rose zurückzubekommen.{:clear }Alles wird wieder gut
+    In kürzester Zeit werden Sie sehen.
+
+  it: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, il PₓBB000 sta andando
+    per riprendermi la rosa.{:clear }Le cose andranno di nuovo bene
+    in un batter d'occhio vedrai.
+
+  sp: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, el PₓBB000 va
+    para recuperar la rosa.{:clear }Las cosas volverán a estar bien
+    En poco tiempo lo verás.
+
+  uk: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, the PₓBB000 is going
+    to get the rose back.{:clear }Things will be right again
+    in no time, you´ll see.
+
+  fr: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, le PₓBB000 va
+    pour récupérer la rose.{:clear }Tout ira bien à nouveau
+    en un rien de temps, vous verrez.
+
+  gr: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, der PₓBB000 geht
+    um die Rose zurückzubekommen.{:clear }Alles wird wieder gut
+    In kürzester Zeit werden Sie sehen.
+
+  it: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, il PₓBB000 sta andando
+    per riprendermi la rosa.{:clear }Le cose andranno di nuovo bene
+    in un batter d'occhio vedrai.
+
+  sp: |
+    {:unk13 40 01 46 00}{:unk08 01 00 06}NₓBB010, el PₓBB000 va
+    para recuperar la rosa.{:clear }Las cosas volverán a estar bien
+    En poco tiempo lo verás.
+
+- id: 3380 #0D34
+  en: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}No, NₓBB010 has suffered long
+    enough on my acco--
+
+  uk: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}No, NₓBB010 has suffered long
+    enough on my acco--
+
+  fr: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}Non, NₓBB010 a longtemps souffert
+    assez sur mon acco--
+
+  gr: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}Nein, NₓBB010 hat lange gelitten
+    genug für mich--
+
+  it: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}No, NₓBB010 ha sofferto a lungo
+    basta a mio favore...
+
+  sp: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}No, NₓBB010 ha sufrido mucho
+    suficiente en mi cuenta--
+
+  uk: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}No, NₓBB010 has suffered long
+    enough on my acco--
+
+  fr: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}Non, NₓBB010 a longtemps souffert
+    assez sur mon acco--
+
+  gr: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}Nein, NₓBB010 hat lange gelitten
+    genug für mich--
+
+  it: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}No, NₓBB010 ha sofferto a lungo
+    basta a mio favore...
+
+  sp: |
+    {:unk13 54 01 3C 00}{:unk08 01 00 05}No, NₓBB010 ha sufrido mucho
+    suficiente en mi cuenta--
+
+- id: 3385 #0D39
+  en: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010 !
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010!
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+- id: 3390 #0D3E
+  en: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }Or the rose?
+
+  uk: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }Or the rose?
+
+  fr: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }Ou la rose ?
+
+  gr: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }Oder die Rose?
+
+  it: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }O la rosa?
+
+  sp: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }¿O la rosa?
+
+  uk: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }Or the rose?
+
+  fr: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }Ou la rose ?
+
+  gr: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }Oder die Rose?
+
+  it: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }O la rosa?
+
+  sp: |
+    NₓBB010?{:delay 3C 00}{:clear }{:delay 12 00}{:clear }¿O la rosa?
+
+- id: 3391 #0D3F
+  en: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010 !
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+  uk: |
+    NₓBB010!
+
+  fr: |
+    NₓBB010!
+
+  gr: |
+    NₓBB010!
+
+  it: |
+    NₓBB010!
+
+  sp: |
+    NₓBB010!
+
+- id: 3393 #0D41
+  en: |
+    Good one, NₓBB010!
+
+  uk: |
+    Good one, NₓBB010!
+
+  fr: |
+    Bon, NₓBB010 !
+
+  gr: |
+    Gut, NₓBB010!
+
+  it: |
+    Bravo, NₓBB010!
+
+  sp: |
+    ¡Buena, NₓBB010!
+
+  uk: |
+    Good one, NₓBB010!
+
+  fr: |
+    Bien, NₓBB010 !
+
+  gr: |
+    Gut, NₓBB010!
+
+  it: |
+    Bravo, NₓBB010!
+
+  sp: |
+    ¡Buena, NₓBB010!
+
+- id: 3395 #0D43
+  en: |
+    NₓBB010...
+
+  uk: |
+    NₓBB010...
+
+  fr: |
+    NₓBB010...
+
+  gr: |
+    NₓBB010...
+
+  it: |
+    NₓBB010...
+
+  sp: |
+    NₓBB010...
+
+  uk: |
+    NₓBB010...
+
+  fr: |
+    NₓBB010...
+
+  gr: |
+    NₓBB010...
+
+  it: |
+    NₓBB010...
+
+  sp: |
+    NₓBB010...
+
+- id: 3397 #0D45
+  en: |
+    What matters is...
+    You weren´t hurt by BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}You´re safe.
+
+  uk: |
+    What matters is...
+    You weren´t hurt by BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}You´re safe.
+
+  fr: |
+    Ce qui compte c'est...
+    Vous n'avez pas été blessé par BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}Vous êtes en sécurité.
+
+  gr: |
+    Was zählt ist...
+    Du wurdest durch BₓEX130 nicht verletzt...{:delay F0 00}{:clear }{:delay 27 00}Du bist in Sicherheit.
+
+  it: |
+    Ciò che conta è...
+    Non sei stato ferito da BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}Sei al sicuro.
+
+  sp: |
+    Lo que importa es...
+    No fuiste lastimado por BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}Estás a salvo.
+
+  uk: |
+    What matters is...
+    You weren´t hurt by BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}You´re safe.
+
+  fr: |
+    Ce qui compte c'est...
+    Vous n'avez pas été blessé par BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}Vous êtes en sécurité.
+
+  gr: |
+    Was zählt ist...
+    Du wurdest nicht verletzt durch BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}Du bist in Sicherheit.
+
+  it: |
+    Ciò che conta è...
+    Non sei stato ferito da BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}Sei al sicuro.
+
+  sp: |
+    Lo que importa es...
+    No fuiste lastimado por BₓEX130...{:delay F0 00}{:clear }{:delay 27 00}Estás a salvo.
+
+- id: 3400 #0D48
+  en: |
+    Listen, NₓBB010...
+
+  uk: |
+    Listen, NₓBB010...
+
+  fr: |
+    Écoutez, NₓBB010...
+
+  gr: |
+    Hören Sie, NₓBB010...
+
+  it: |
+    Ascolta, NₓBB010...
+
+  sp: |
+    Escucha, NₓBB010...
+
+  uk: |
+    Listen, NₓBB010...
+
+  fr: |
+    Écoute, NₓBB010...
+
+  gr: |
+    Hören Sie, NₓBB010...
+
+  it: |
+    Ascolta, NₓBB010...
+
+  sp: |
+    Escucha, NₓBB010...
+
+- id: 3408 #0D50
+  en: |
+    NₓBB010, I´d like you to stay...
+
+  uk: |
+    NₓBB010, I´d like you to stay...
+
+  fr: |
+    NₓBB010, j'aimerais que tu restes...
+
+  gr: |
+    NₓBB010, ich möchte, dass du bleibst...
+
+  it: |
+    NₓBB010, vorrei che restassi...
+
+  sp: |
+    NₓBB010, me gustaría que te quedaras...
+
+  uk: |
+    NₓBB010, I´d like you to stay...
+
+  fr: |
+    NₓBB010, j'aimerais que tu restes...
+
+  gr: |
+    NₓBB010, ich möchte, dass du bleibst...
+
+  it: |
+    NₓBB010, vorrei che restassi...
+
+  sp: |
+    NₓBB010, me gustaría que te quedaras...
+
+- id: 3413 #0D55
+  en: |
+    Hey, did you see the look on NₓBB010´s face
+    when she grabbed that rose?
+
+  uk: |
+    Hey, did you see the look on NₓBB010´s face
+    when she grabbed that rose?
+
+  fr: |
+    Hé, as-tu vu l'expression sur le visage de NₓBB010
+    quand elle a attrapé cette rose ?
+
+  gr: |
+    Hey, hast du den Gesichtsausdruck von NₓBB010 gesehen?
+    Als sie sich diese Rose schnappte?
+
+  it: |
+    Ehi, hai visto l'espressione sul volto di NₓBB010
+    quando ha afferrato quella rosa?
+
+  sp: |
+    Oye, ¿viste la expresión del rostro de NₓBB010?
+    cuando agarró esa rosa?
+
+  uk: |
+    Hey, did you see the look on NₓBB010´s face
+    when she grabbed that rose?
+
+  fr: |
+    Hé, as-tu vu l'expression sur le visage de NₓBB010
+    quand elle a attrapé cette rose ?
+
+  gr: |
+    Hey, hast du den Gesichtsausdruck von NₓBB010 gesehen?
+    Als sie sich diese Rose schnappte?
+
+  it: |
+    Ehi, hai visto l'espressione sulla faccia di NₓBB010
+    quando ha afferrato quella rosa?
+
+  sp: |
+    Oye, ¿viste la expresión en la cara de NₓBB010?
+    cuando agarró esa rosa?
+
+- id: 7534 #1D6E
+  en: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Well...{:clear }If the PₓBB000 is here in
+    the castle, that lady
+    musta been NₓBB010, right?
+
+  uk: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Well...{:clear }If the PₓBB000 is here in
+    the castle, that lady
+    musta been NₓBB010, right?
+
+  fr: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Eh bien...{:clear }Si le PₓBB000 est ici dans
+    le château, cette dame
+    ça devait être NₓBB010, non ?
+
+  gr: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Nun...{:clear }Wenn der PₓBB000 hier drin ist
+    das Schloss, diese Dame
+    Muss wohl NₓBB010 gewesen sein, oder?
+
+  it: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Bene...{:clear }Se il PₓBB000 è qui
+    il castello, quella signora
+    dev'essere stato NₓBB010, giusto?
+
+  sp: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Bueno...{:clear }Si el PₓBB000 está aquí en
+    el castillo, esa señora
+    Debe ser NₓBB010, ¿verdad?
+
+  uk: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Well...{:clear }If the PₓBB000 is here in
+    the castle, that lady
+    musta been NₓBB010, right?
+
+  fr: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Eh bien...{:clear }Si le PₓBB000 est ici dans
+    le château, cette dame
+    ça devait être NₓBB010, non ?
+
+  gr: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Nun...{:clear }Wenn der PₓBB000 hier drin ist
+    das Schloss, diese Dame
+    Muss doch NₓBB010 gewesen sein, oder?
+
+  it: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Bene...{:clear }Se PₓBB000 è qui
+    il castello, quella signora
+    deve essere stato NₓBB010, giusto?
+
+  sp: |
+    {:unk13 E6 00 5A 00}{:unk08 01 01 05}Bueno...{:clear }Si el PₓBB000 está aquí en
+    el castillo, esa señora
+    Debe haber sido NₓBB010, ¿verdad?
+
+- id: 7535 #1D6F
+  en: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Yeah, maybe so.{:clear }NₓBB010 might know what´s
+    happened to the PₓBB000, too.
+
+  uk: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Yeah, maybe so.{:clear }NₓBB010 might know what´s
+    happened to the PₓBB000, too.
+
+  fr: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Ouais, peut-être.{:clear }NₓBB010 sait peut-être ce que c'est
+    C'est également arrivé au PₓBB000.
+
+  gr: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Ja, vielleicht.{:clear }NₓBB010 weiß vielleicht, was ist
+    ist auch dem PₓBB000 passiert.
+
+  it: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Sì, forse è così.{:clear }NₓBB010 potrebbe sapere cosa c'è
+    è successo anche al PₓBB000.
+
+  sp: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Sí, tal vez sí.{:clear }NₓBB010 podría saber qué es
+    También le pasó al PₓBB000.
+
+  uk: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Yeah, maybe so.{:clear }NₓBB010 might know what´s
+    happened to the PₓBB000, too.
+
+  fr: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Ouais, peut-être.{:clear }NₓBB010 sait peut-être ce que c'est
+    est également arrivé au PₓBB000.
+
+  gr: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Ja, vielleicht.{:clear }NₓBB010 weiß vielleicht, was ist
+    ist auch dem PₓBB000 passiert.
+
+  it: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Sì, forse è così.{:clear }NₓBB010 potrebbe sapere di cosa si tratta
+    è successo anche a PₓBB000.
+
+  sp: |
+    {:unk13 52 01 44 00}{:unk08 01 00 07}Sí, tal vez sí.{:clear }NₓBB010 podría saber qué es
+    También le pasó al PₓBB000.
+
+- id: 7588 #1DA4
+  en: |
+    Command 157 each lantern and use the reaction
+    command Command 237 to put it out.
+
+  uk: |
+    Command 157 each lantern and use the reaction
+    command Command 237 to put it out.
+
+  fr: |
+    Commandez l'ID 157 de chaque lanterne et utilisez la réaction
+    commandez l'Commande 237 pour l'éteindre.
+
+  gr: |
+    Befehlen Sie jeder Laterne die ID 157 und verwenden Sie die Reaktion
+    Geben Sie die Befehls 237 ein, um es zu löschen.
+
+  it: |
+    Comando ID 157 su ciascuna lanterna e usa la reazione
+    comando Comando ID 237 per spegnerlo.
+
+  sp: |
+    Comando 157 cada linterna y usa la reacción
+    comando Comando 237 para apagarlo.
+
+  uk: |
+    Command 157 each lantern and use the reaction
+    command Command 237 to put it out.
+
+  fr: |
+    Commandez ID 157 chaque lanterne et utilisez la réaction
+    commande Commande ID 237 pour l'éteindre.
+
+  gr: |
+    Befehlen Sie jeder Laterne ID 157 und verwenden Sie die Reaktion
+    Befehl Befehl ID 237, um es zu löschen.
+
+  it: |
+    Comanda ID 157 ciascuna lanterna e usa la reazione
+    comando Comando ID 237 per spegnerlo.
+
+  sp: |
+    Ordena ID 157 cada linterna y usa la reacción
+    comando Comando ID 237 para apagarlo.
+
+- id: 7594 #1DAA
+  en: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Before you can continue, you
+    must see to NₓBB050.{:clear }Once he gets his strength
+    back, he´ll grasp the lever
+    again for you.
+
+  uk: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Before you can continue, you
+    must see to NₓBB050.{:clear }Once he gets his strength
+    back, he´ll grasp the lever
+    again for you.
+
+  fr: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Avant de pouvoir continuer, vous
+    doit s'occuper de NₓBB050.{:clear }Une fois qu'il aura retrouvé ses forces
+    de retour, il saisira le levier
+    encore une fois pour toi.
+
+  gr: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Bevor Sie fortfahren können, müssen Sie
+    muss sich um NₓBB050.{:clear } kümmern, sobald er wieder zu Kräften kommt
+    zurück, er greift nach dem Hebel
+    nochmal für dich.
+
+  it: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Prima di poter continuare, tu
+    deve occuparsi di NₓBB050.{:clear }Una volta recuperate le forze
+    indietro, afferrerà la leva
+    ancora per te.
+
+  sp: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Antes de poder continuar, debes
+    debe encargarse de NₓBB050.{:clear }Una vez que recupere sus fuerzas
+    Atrás, agarrará la palanca.
+    otra vez para ti.
+
+  uk: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Before you can continue, you
+    must see to NₓBB050.{:clear }Once he gets his strength
+    back, he´ll grasp the lever
+    again for you.
+
+  fr: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Avant de pouvoir continuer, vous
+    doit veiller à NₓBB050.{:clear }Une fois qu'il aura retrouvé ses forces
+    de retour, il saisira le levier
+    encore une fois pour toi.
+
+  gr: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Bevor Sie fortfahren können, müssen Sie
+    muss für NₓBB050.{:clear } sorgen, sobald er seine Kraft hat
+    zurück, er greift nach dem Hebel
+    nochmal für dich.
+
+  it: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Prima di poter continuare, tu
+    deve occuparsi di NₓBB050.{:clear }Una volta che avrà recuperato le forze
+    indietro, afferrerà la leva
+    ancora per te.
+
+  sp: |
+    {:unk13 4A 01 82 00}{:unk08 01 00 06}Antes de poder continuar, debes
+    debe encargarse de NₓBB050.{:clear }Una vez que recupere su fuerza
+    Atrás, agarrará la palanca.
+    otra vez para ti.
+
+- id: 7595 #1DAB
+  en: |
+    Use the reaction command Command 236 to
+    help NₓBB050 recover his strength.
+
+  uk: |
+    Use the reaction command Command 236 to
+    help NₓBB050 recover his strength.
+
+  fr: |
+    Utilisez la commande de réaction Command 236 pour
+    aidez NₓBB050 à retrouver ses forces.
+
+  gr: |
+    Verwenden Sie den Reaktionsbefehl Befehls 236, um
+    Helfen Sie NₓBB050, wieder zu Kräften zu kommen.
+
+  it: |
+    Utilizzare il comando di reazione Comando 236 per
+    aiuta NₓBB050 a recuperare le forze.
+
+  sp: |
+    Utilice el comando de reacción Comando 236 para
+    ayuda a NₓBB050 a recuperar sus fuerzas.
+
+  uk: |
+    Use the reaction command Command 236 to
+    help NₓBB050 recover his strength.
+
+  fr: |
+    Utilisez la commande de réaction Commande ID 236 pour
+    aidez NₓBB050 à retrouver ses forces.
+
+  gr: |
+    Verwenden Sie den Reaktionsbefehl Command 236
+    Helfen Sie NₓBB050, wieder zu Kräften zu kommen.
+
+  it: |
+    Utilizzare il comando di reazione Comando ID 236 a
+    aiuta NₓBB050 a recuperare le forze.
+
+  sp: |
+    Utilice el comando de reacción Comando ID 236 para
+    ayuda a NₓBB050 a recuperar sus fuerzas.
+
+- id: 7598 #1DAE
+  en: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Certainly you cannot expect
+    NₓBB050 to hang from that
+    handle forever?
+
+  uk: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Certainly you cannot expect
+    NₓBB050 to hang from that
+    handle forever?
+
+  fr: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Vous ne pouvez certainement pas vous attendre
+    NₓBB050 à accrocher à ça
+    gérer pour toujours ?
+
+  gr: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Das kann man sicher nicht erwarten
+    NₓBB050 zum Aufhängen
+    für immer handhaben?
+
+  it: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Certamente non puoi pretendere
+    NₓBB050 da appendere a quello
+    gestire per sempre?
+
+  sp: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Ciertamente no puedes esperar
+    NₓBB050 para colgar de eso
+    manejar para siempre?
+
+  uk: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Certainly you cannot expect
+    NₓBB050 to hang from that
+    handle forever?
+
+  fr: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Vous ne pouvez certainement pas vous attendre
+    NₓBB050 pour s'accrocher à ça
+    gérer pour toujours ?
+
+  gr: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Das kann man sicher nicht erwarten
+    NₓBB050, um daran zu hängen
+    für immer handhaben?
+
+  it: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Certamente non puoi pretendere
+    NₓBB050 per appenderlo
+    gestire per sempre?
+
+  sp: |
+    {:unk13 40 01 78 00}{:unk08 01 01 05}Ciertamente no puedes esperar
+    NₓBB050 para colgar de eso
+    manejar para siempre?
+
+- id: 7743 #1E3F
+  en: |
+    Help PₓBB000 come to his senses!
+    Work with NₓBB050 to make
+    his alarm ring and snap PₓBB000 out of it!
+
+  uk: |
+    Help PₓBB000 come to his senses!
+    Work with NₓBB050 to make
+    his alarm ring and snap PₓBB000 out of it!
+
+  fr: |
+    Aidez PₓBB000 à reprendre ses esprits !
+    Travaillez avec NₓBB050 pour créer
+    son réveil et enlevez PₓBB000 !
+
+  gr: |
+    Helfen Sie PₓBB000, zur Besinnung zu kommen!
+    Zur Herstellung mit NₓBB050 arbeiten
+    Sein Wecker klingelt und schnappt PₓBB000 heraus!
+
+  it: |
+    Aiuta PₓBB000 a tornare in sé!
+    Lavora con NₓBB050 per realizzare
+    la sua sveglia suona e tira fuori PₓBB000!
+
+  sp: |
+    ¡Ayuda a PₓBB000 a recuperar el sentido!
+    Trabaja con NₓBB050 para hacer
+    ¡suena la alarma y saca PₓBB000!
+
+  uk: |
+    Help PₓBB000 come to his senses!
+    Work with NₓBB050 to make
+    his alarm ring and snap PₓBB000 out of it!
+
+  fr: |
+    Aidez PₓBB000 à reprendre ses esprits !
+    Travaillez avec NₓBB050 pour créer
+    son réveil sonne et enlevez PₓBB000 !
+
+  gr: |
+    Helfen Sie PₓBB000, zur Besinnung zu kommen!
+    Arbeiten Sie mit NₓBB050 zusammen, um es zu erstellen
+    Sein Wecker klingelt und PₓBB000 reißt sich aus ihm heraus!
+
+  it: |
+    Aiuta PₓBB000 a tornare in sé!
+    Lavora con NₓBB050 per creare
+    la sua sveglia suona e tira fuori PₓBB000!
+
+  sp: |
+    ¡Ayuda a PₓBB000 a recuperar el sentido!
+    Trabaja con NₓBB050 para hacer
+    ¡suena la alarma y saca PₓBB000!
+
+- id: 7748 #1E44
+  en: |
+    Command 235 all the lanterns!
+
+  uk: |
+    Command 235 all the lanterns!
+
+  fr: |
+    Commande ID 235 toutes les lanternes !
+
+  gr: |
+    Befehls 235, alle Laternen!
+
+  it: |
+    Comando ID 235 tutte le lanterne!
+
+  sp: |
+    ¡Comando ID 235 todas las linternas!
+
+  uk: |
+    Command 235 all the lanterns!
+
+  fr: |
+    Commandez ID 235 toutes les lanternes !
+
+  gr: |
+    Befehl ID 235 allen Laternen!
+
+  it: |
+    Comanda ID 235 tutte le lanterne!
+
+  sp: |
+    ¡Comanda ID 235 todas las linternas!
+
+- id: 7749 #1E45
+  en: |
+    NₓBB050 is drained! Help him recover energy!
+
+  uk: |
+    NₓBB050 is drained! Help him recover energy!
+
+  fr: |
+    NₓBB050 est vidé ! Aidez-le à récupérer de l'énergie !
+
+  gr: |
+    NₓBB050 ist abgelassen! Helfen Sie ihm, neue Energie zu tanken!
+
+  it: |
+    NₓBB050 è scarico! Aiutalo a recuperare energia!
+
+  sp: |
+    ¡NₓBB050 está drenado! ¡Ayúdalo a recuperar energía!
+
+  uk: |
+    NₓBB050 is drained! Help him recover energy!
+
+  fr: |
+    NₓBB050 est vidé ! Aidez-le à récupérer de l'énergie !
+
+  gr: |
+    NₓBB050 ist leer! Helfen Sie ihm, neue Energie zu tanken!
+
+  it: |
+    NₓBB050 è esaurito! Aiutalo a recuperare energia!
+
+  sp: |
+    ¡NₓBB050 está agotado! ¡Ayúdalo a recuperar energía!
+
+- id: 8305 #2071
+  en: |
+    Help NₓBB050 gather energy with successive Charges!
+
+  uk: |
+    Help NₓBB050 gather energy with successive Charges!
+
+  fr: |
+    Aidez NₓBB050 à rassembler de l'énergie avec des charges successives !
+
+  gr: |
+    Helfen Sie NₓBB050, mit aufeinanderfolgenden Ladungen Energie zu sammeln!
+
+  it: |
+    Aiuta NₓBB050 a raccogliere energia con cariche successive!
+
+  sp: |
+    ¡Ayuda a NₓBB050 a reunir energía con cargas sucesivas!
+
+  uk: |
+    Help NₓBB050 gather energy with successive Charges!
+
+  fr: |
+    Aidez NₓBB050 à rassembler de l'énergie avec des Charges successives !
+
+  gr: |
+    Helfen Sie NₓBB050, mit aufeinanderfolgenden Ladungen Energie zu sammeln!
+
+  it: |
+    Aiuta NₓBB050 a raccogliere energia con cariche successive!
+
+  sp: |
+    ¡Ayuda a NₓBB050 a reunir energía con Cargas sucesivas!
+
+- id: 12935 #3287
+  en: |
+    Command 439 needs to help light the lantern!
+
+  uk: |
+    Command 439 needs to help light the lantern!
+
+  fr: |
+    L'Commande 439 doit aider à allumer la lanterne !
+
+  gr: |
+    Kommando-ID 439 muss helfen, die Laterne anzuzünden!
+
+  it: |
+    Il comando ID 439 deve aiutare ad accendere la lanterna!
+
+  sp: |
+    ¡El Comando 439 necesita ayudar a encender la linterna!
+
+  uk: |
+    Command 439 needs to help light the lantern!
+
+  fr: |
+    La commande ID 439 doit aider à allumer la lanterne !
+
+  gr: |
+    Der Befehl ID 439 muss helfen, die Laterne anzuzünden!
+
+  it: |
+    Il comando ID 439 deve aiutare ad accendere la lanterna!
+
+  sp: |
+    ¡El comando ID 439 necesita ayudar a encender la linterna!
+
+- id: 12936 #3288
+  en: |
+    He´s thirsty! NₓBB070 can give him water!
+
+  uk: |
+    He´s thirsty! NₓBB070 can give him water!
+
+  fr: |
+    Il a soif ! NₓBB070 peut lui donner de l'eau !
+
+  gr: |
+    Er ist durstig! NₓBB070 kann ihm Wasser geben!
+
+  it: |
+    Ha sete! NₓBB070 può dargli l'acqua!
+
+  sp: |
+    ¡Tiene sed! ¡NₓBB070 puede darle agua!
+
+  uk: |
+    He´s thirsty! NₓBB070 can give him water!
+
+  fr: |
+    Il a soif ! NₓBB070 peut lui donner de l'eau !
+
+  gr: |
+    Er ist durstig! NₓBB070 kann ihm Wasser geben!
+
+  it: |
+    Ha sete! NₓBB070 può dargli dell'acqua!
+
+  sp: |
+    ¡Tiene sed! ¡NₓBB070 puede darle agua!
+
+- id: 15718 #3D66
+  en: |
+    If you´re going to the {:theme 0A}dungeon{:reset},
+    you can get there through this door.{:clear }I´ll go back to NₓBB010´s room.
+    Please help the others.
+
+  uk: |
+    If you´re going to the {:theme 0A}dungeon{:reset},
+    you can get there through this door.{:clear }I´ll go back to NₓBB010´s room.
+    Please help the others.
+
+  fr: |
+    Si vous allez au donjon {:theme 0A}{:reset},
+    vous pouvez y accéder par cette porte.{:clear }Je vais retourner dans la chambre de NₓBB010.
+    S'il vous plaît, aidez les autres.
+
+  gr: |
+    Wenn Sie zum {:theme 0A}dungeon{:reset} gehen,
+    Du kannst durch diese Tür dorthin gelangen.{:clear }Ich gehe zurück in NₓBB010s Zimmer.
+    Bitte helfen Sie den anderen.
+
+  it: |
+    Se stai andando al {:theme 0A}dungeon{:reset},
+    puoi arrivarci attraverso questa porta.{:clear }Tornerò nella stanza di NₓBB010.
+    Per favore aiuta gli altri.
+
+  sp: |
+    Si vas a la {:theme 0A}mazmorra{:reset},
+    puedes llegar por esta puerta.{:clear }Volveré a la habitación de NₓBB010.
+    Por favor ayuda a los demás.
+
+  uk: |
+    If you´re going to the {:theme 0A}dungeon{:reset},
+    you can get there through this door.{:clear }I´ll go back to NₓBB010´s room.
+    Please help the others.
+
+  fr: |
+    Si vous allez au donjon {:theme 0A}{:reset},
+    vous pouvez y arriver par cette porte.{:clear }Je retournerai dans la chambre de NₓBB010.
+    S'il vous plaît, aidez les autres.
+
+  gr: |
+    Wenn Sie zum {:theme 0A}dungeon{:reset} gehen,
+    Du kannst durch diese Tür dorthin gelangen.{:clear }Ich gehe zurück in das Zimmer von NₓBB010.
+    Bitte helfen Sie den anderen.
+
+  it: |
+    Se stai andando al {:theme 0A}dungeon{:reset},
+    puoi arrivarci attraverso questa porta.{:clear }Tornerò nella stanza di NₓBB010.
+    Per favore aiuta gli altri.
+
+  sp: |
+    Si vas a la {:theme 0A}mazmorra{:reset},
+    puedes llegar por esta puerta.{:clear }Volveré a la habitación de NₓBB010.
+    Por favor ayuda a los demás.
+
+- id: 15719 #3D67
+  en: |
+    Come on, guys.
+    There´s no need to lose hope.{:clear }PₓEX100 and his friends are here!
+    I´m sure they´ll do something!
+
+  uk: |
+    Come on, guys.
+    There´s no need to lose hope.{:clear }PₓEX100 and his friends are here!
+    I´m sure they´ll do something!
+
+  fr: |
+    Allez, les gars.
+    Il ne faut pas perdre espoir.{:clear }PₓEX100 et ses amis sont là !
+    Je suis sûr qu'ils feront quelque chose !
+
+  gr: |
+    Kommt schon, Leute.
+    Es gibt keinen Grund, die Hoffnung zu verlieren.{:clear }PₓEX100 und seine Freunde sind hier!
+    Ich bin mir sicher, dass sie etwas tun werden!
+
+  it: |
+    Andiamo, ragazzi.
+    Non c'è bisogno di perdere la speranza.{:clear }PₓEX100 e i suoi amici sono qui!
+    Sono sicuro che faranno qualcosa!
+
+  sp: |
+    Vamos, chicos.
+    No hay que perder la esperanza.{:clear }PₓEX100 y sus amigos están aquí!
+    ¡Estoy segura que harán algo!
+
+  uk: |
+    Come on, guys.
+    There´s no need to lose hope.{:clear }PₓEX100 and his friends are here!
+    I´m sure they´ll do something!
+
+  fr: |
+    Allez, les gars.
+    Il ne faut pas perdre espoir.{:clear }PₓEX100 et ses amis sont là !
+    Je suis sûr qu'ils feront quelque chose !
+
+  gr: |
+    Kommt schon, Leute.
+    Es gibt keinen Grund, die Hoffnung zu verlieren.{:clear }PₓEX100 und seine Freunde sind hier!
+    Ich bin mir sicher, dass sie etwas tun werden!
+
+  it: |
+    Andiamo, ragazzi.
+    Non c'è bisogno di perdere la speranza.{:clear }PₓEX100 e i suoi amici sono qui!
+    Sono sicuro che faranno qualcosa!
+
+  sp: |
+    Vamos, chicos.
+    No hay que perder la esperanza.{:clear }PₓEX100 y sus amigos están aquí!
+    ¡Estoy segura que harán algo!
+
+- id: 15720 #3D68
+  en: |
+    You´re traveling to all sorts of places,
+    aren´t you, PₓEX100?{:clear }I wanna hear about all your
+    adventures sometime, okay?
+
+  uk: |
+    You´re traveling to all sorts of places,
+    aren´t you, PₓEX100?{:clear }I wanna hear about all your
+    adventures sometime, okay?
+
+  fr: |
+    Vous voyagez dans toutes sortes d'endroits,
+    n'est-ce pas, PₓEX100 ?{:clear }Je veux entendre parler de tous tes
+    des aventures parfois, d'accord ?
+
+  gr: |
+    Du reist an alle möglichen Orte,
+    Bist du nicht, PₓEX100?{:clear }Ich möchte alles über dich hören
+    Abenteuer irgendwann, okay?
+
+  it: |
+    Stai viaggiando in tutti i tipi di posti,
+    non è vero, PₓEX100?{:clear }Voglio sapere tutto tuo
+    avventure qualche volta, ok?
+
+  sp: |
+    Estás viajando a todo tipo de lugares,
+    ¿No es así, PₓEX100? {:clear }Quiero escuchar sobre todos tus
+    aventuras en algún momento, ¿vale?
+
+  uk: |
+    You´re traveling to all sorts of places,
+    aren´t you, PₓEX100?{:clear }I wanna hear about all your
+    adventures sometime, okay?
+
+  fr: |
+    Vous voyagez dans toutes sortes d'endroits,
+    n'est-ce pas, PₓEX100?{:clear }Je veux entendre parler de tous tes
+    des aventures parfois, d'accord ?
+
+  gr: |
+    Du reist an alle möglichen Orte,
+    Bist du nicht, PₓEX100?{:clear }Ich möchte alles über dich hören
+    Abenteuer irgendwann, okay?
+
+  it: |
+    Stai viaggiando in tutti i tipi di posti,
+    non è vero, PₓEX100?{:clear }voglio sapere tutto tuo
+    avventure qualche volta, ok?
+
+  sp: |
+    Estás viajando a todo tipo de lugares,
+    ¿No es así, PₓEX100? {:clear }Quiero escuchar sobre todos tus
+    aventuras en algún momento, ¿vale?
+
+- id: 15724 #3D6C
+  en: |
+    Oh, my. What a terrible turn of events.{:clear }And NₓBB010 was so looking forward
+    to today´s dance...
+
+  uk: |
+    Oh, my. What a terrible turn of events.{:clear }And NₓBB010 was so looking forward
+    to today´s dance...
+
+  fr: |
+    Oh, mon Dieu. Quelle terrible tournure des événements.{:clear }Et NₓBB010 avait tellement hâte
+    à la danse d'aujourd'hui...
+
+  gr: |
+    Oh mein Gott. Was für eine schreckliche Wendung der Ereignisse.{:clear }Und NₓBB010 freute sich so sehr
+    zum heutigen Tanz...
+
+  it: |
+    Oh mio Dio. Che terribile svolta degli eventi.{:clear }E NₓBB010 non vedeva l'ora
+    al ballo di oggi...
+
+  sp: |
+    Dios mío. Qué terrible giro de los acontecimientos.{:clear }Y NₓBB010 estaba tan ansioso
+    al baile de hoy...
+
+  uk: |
+    Oh, my. What a terrible turn of events.{:clear }And NₓBB010 was so looking forward
+    to today´s dance...
+
+  fr: |
+    Oh, mon Dieu. Quelle terrible tournure des événements.{:clear }Et NₓBB010 avait tellement hâte
+    à la danse d'aujourd'hui...
+
+  gr: |
+    Oh mein Gott. Was für eine schreckliche Wendung der Ereignisse.{:clear }Und NₓBB010 freute sich so sehr
+    zum heutigen Tanz...
+
+  it: |
+    Oh mio Dio. Che terribile svolta degli eventi.{:clear }E NₓBB010 non vedeva l'ora
+    al ballo di oggi...
+
+  sp: |
+    Dios mío. Qué terrible giro de los acontecimientos.{:clear }Y NₓBB010 estaba tan ansioso
+    al baile de hoy...
+
+- id: 15725 #3D6D
+  en: |
+    Thanks to you, the master and NₓBB010
+    are on good terms again.{:clear }You have done so much for us.
+    Thank you.
+
+  uk: |
+    Thanks to you, the master and NₓBB010
+    are on good terms again.{:clear }You have done so much for us.
+    Thank you.
+
+  fr: |
+    Merci à vous, le maître et NₓBB010
+    sommes à nouveau en bons termes.{:clear }Vous avez tant fait pour nous.
+    Merci.
+
+  gr: |
+    Vielen Dank an Sie, den Meister und NₓBB010
+    Wir verstehen uns wieder gut.{:clear }Sie haben so viel für uns getan.
+    Danke schön.
+
+  it: |
+    Grazie a te, al maestro e a NₓBB010
+    siamo di nuovo in buoni rapporti.{:clear }Hai fatto così tanto per noi.
+    Grazie.
+
+  sp: |
+    Gracias a ti, el maestro y NₓBB010.
+    Estamos en buenos términos otra vez.{:clear }Has hecho mucho por nosotros.
+    Gracias.
+
+  uk: |
+    Thanks to you, the master and NₓBB010
+    are on good terms again.{:clear }You have done so much for us.
+    Thank you.
+
+  fr: |
+    Merci à vous, le maître et NₓBB010
+    sommes à nouveau en bons termes.{:clear }Vous avez tant fait pour nous.
+    Merci.
+
+  gr: |
+    Vielen Dank an Sie, den Meister und NₓBB010
+    Wir verstehen uns wieder gut.{:clear }Sie haben so viel für uns getan.
+    Danke schön.
+
+  it: |
+    Grazie a te, al maestro e a NₓBB010
+    siamo di nuovo in buoni rapporti.{:clear }Hai fatto così tanto per noi.
+    Grazie.
+
+  sp: |
+    Gracias a ti, el maestro y NₓBB010
+    Estamos en buenos términos otra vez.{:clear }Has hecho mucho por nosotros.
+    Gracias.
+
+- id: 15732 #3D74
+  en: |
+    Hey! Is something going on
+    in the castle today?{:clear }NₓBB010 looks really happy, and everyone
+    seems busy preparing for something.
+
+  uk: |
+    Hey! Is something going on
+    in the castle today?{:clear }NₓBB010 looks really happy, and everyone
+    seems busy preparing for something.
+
+  fr: |
+    Hé! Est-ce qu'il se passe quelque chose
+    au château aujourd'hui ?{:clear }NₓBB010 a l'air vraiment heureux, et tout le monde
+    semble occupé à préparer quelque chose.
+
+  gr: |
+    Hey! Ist etwas los?
+    heute im Schloss?{:clear }NₓBB010 sieht wirklich glücklich aus, und alle
+    scheint damit beschäftigt zu sein, sich auf etwas vorzubereiten.
+
+  it: |
+    EHI! Sta succedendo qualcosa?
+    al castello oggi?{:clear }NₓBB010 sembra davvero felice, e tutti quanti
+    sembra impegnato a prepararsi per qualcosa.
+
+  sp: |
+    ¡Ey! ¿Está pasando algo?
+    ¿En el castillo hoy? {:clear }NₓBB010 parece muy feliz y todos
+    Parece ocupado preparándose para algo.
+
+  uk: |
+    Hey! Is something going on
+    in the castle today?{:clear }NₓBB010 looks really happy, and everyone
+    seems busy preparing for something.
+
+  fr: |
+    Hé! Est-ce qu'il se passe quelque chose
+    au château aujourd'hui ?{:clear }NₓBB010 a l'air vraiment heureux, et tout le monde
+    semble occupé à préparer quelque chose.
+
+  gr: |
+    Hey! Ist etwas los?
+    heute im Schloss?{:clear }NₓBB010 sieht wirklich glücklich aus, und alle
+    scheint damit beschäftigt zu sein, sich auf etwas vorzubereiten.
+
+  it: |
+    EHI! Sta succedendo qualcosa?
+    al castello oggi?{:clear }NₓBB010 sembra davvero felice, e tutti quanti
+    sembra impegnato a prepararsi per qualcosa.
+
+  sp: |
+    ¡Ey! ¿Está pasando algo?
+    ¿En el castillo hoy? {:clear }NₓBB010 se ve muy feliz y todos
+    Parece ocupado preparándose para algo.
+
+- id: 15734 #3D76
+  en: |
+    I have a good feeling
+    about today.{:clear }Not even the master could reject
+    NₓBB010´s request.
+
+  uk: |
+    I have a good feeling
+    about today.{:clear }Not even the master could reject
+    NₓBB010´s request.
+
+  fr: |
+    j'ai un bon pressentiment
+    à peu près aujourd'hui.{:clear }Même le maître ne pouvait pas rejeter
+    Demande de NₓBB010.
+
+  gr: |
+    Ich habe ein gutes Gefühl
+    ungefähr heute.{:clear }Nicht einmal der Meister konnte ablehnen
+    Anfrage von NₓBB010.
+
+  it: |
+    Ho una bella sensazione
+    riguardo oggi.{:clear }Nemmeno il maestro potrebbe rifiutare
+    Richiesta NₓBB010.
+
+  sp: |
+    tengo un buen presentimiento
+    sobre hoy.{:clear }Ni siquiera el maestro pudo rechazar
+    Solicitud de NₓBB010.
+
+  uk: |
+    I have a good feeling
+    about today.{:clear }Not even the master could reject
+    NₓBB010´s request.
+
+  fr: |
+    j'ai un bon pressentiment
+    à peu près aujourd'hui.{:clear }Même le maître ne pouvait pas rejeter
+    Demande de NₓBB010.
+
+  gr: |
+    Ich habe ein gutes Gefühl
+    ungefähr heute.{:clear }Nicht einmal der Meister konnte ablehnen
+    Anfrage von NₓBB010.
+
+  it: |
+    Ho una bella sensazione
+    riguardo oggi.{:clear }Nemmeno il maestro potrebbe rifiutare
+    Richiesta di NₓBB010.
+
+  sp: |
+    tengo un buen presentimiento
+    sobre hoy.{:clear }Ni siquiera el maestro pudo rechazar
+    Solicitud de NₓBB010.
+
+- id: 15736 #3D78
+  en: |
+    Why did the master yell at NₓBB010?{:clear }Would you mind asking him that for me?
+
+  uk: |
+    Why did the master yell at NₓBB010?{:clear }Would you mind asking him that for me?
+
+  fr: |
+    Pourquoi le maître a-t-il crié sur NₓBB010 ?{:clear }Pourriez-vous lui demander cela pour moi ?
+
+  gr: |
+    Warum hat der Meister NₓBB010 angeschrien?{:clear }Würde es Ihnen etwas ausmachen, ihn das für mich zu fragen?
+
+  it: |
+    Perché il padrone ha urlato a NₓBB010?{:clear }Ti dispiacerebbe chiederglielo per me?
+
+  sp: |
+    ¿Por qué el maestro le gritó a NₓBB010?{:clear }¿Te importaría preguntarle eso de mi parte?
+
+  uk: |
+    Why did the master yell at NₓBB010?{:clear }Would you mind asking him that for me?
+
+  fr: |
+    Pourquoi le maître a-t-il crié après NₓBB010 ?{:clear }Pourriez-vous lui demander cela pour moi ?
+
+  gr: |
+    Warum hat der Meister NₓBB010 angeschrien?{:clear }Würde es Ihnen etwas ausmachen, ihn das für mich zu fragen?
+
+  it: |
+    Perché il maestro ha urlato contro NₓBB010?{:clear }Ti dispiacerebbe chiederglielo per me?
+
+  sp: |
+    ¿Por qué el maestro le gritó a NₓBB010? {:clear } ¿Te importaría preguntarle eso por mí?
+
+- id: 15742 #3D7E
+  en: |
+    I´m so relieved everyone is all right.
+    Now there´s just the PₓBB000...{:clear }I´d really like to go with you, but I´d just
+    get in the way. I´m counting on you, PₓEX100!
+
+  uk: |
+    I´m so relieved everyone is all right.
+    Now there´s just the PₓBB000...{:clear }I´d really like to go with you, but I´d just
+    get in the way. I´m counting on you, PₓEX100!
+
+  fr: |
+    Je suis tellement soulagé que tout le monde aille bien.
+    Maintenant, il n'y a plus que le PₓBB000...{:clear }J'aimerais vraiment venir avec toi, mais je voudrais juste
+    se mettre en travers du chemin. Je compte sur toi, PₓEX100 !
+
+  gr: |
+    Ich bin so erleichtert, dass es allen gut geht.
+    Jetzt gibt es nur noch die PₓBB000...{:clear }Ich würde wirklich gerne mit dir gehen, aber ich würde es einfach tun
+    im Weg stehen. Ich zähle auf dich, PₓEX100!
+
+  it: |
+    Sono così sollevato che stiano tutti bene.
+    Ora c'è solo il PₓBB000...{:clear } Mi piacerebbe davvero venire con te, ma vorrei solo
+    mettersi in mezzo. Conto su di te, PₓEX100!
+
+  sp: |
+    Me alivia mucho que todos estén bien.
+    Ahora solo está el PₓBB000...{:clear }Realmente me gustaría ir contigo, pero simplemente
+    interponerse en el camino. ¡Cuento contigo, PₓEX100!
+
+  uk: |
+    I´m so relieved everyone is all right.
+    Now there´s just the PₓBB000...{:clear }I´d really like to go with you, but I´d just
+    get in the way. I´m counting on you, PₓEX100!
+
+  fr: |
+    Je suis tellement soulagé que tout le monde aille bien.
+    Maintenant, il ne reste plus que le PₓBB000...{:clear }. J'aimerais vraiment venir avec toi, mais je voudrais juste
+    se mettre en travers du chemin. Je compte sur toi, PₓEX100 !
+
+  gr: |
+    Ich bin so erleichtert, dass es allen gut geht.
+    Jetzt gibt es nur noch die PₓBB000...{:clear }Ich würde wirklich gerne mit dir gehen, aber ich würde es einfach tun
+    im Weg stehen. Ich zähle auf dich, PₓEX100!
+
+  it: |
+    Sono così sollevato che stiano tutti bene.
+    Ora c'è solo il PₓBB000...{:clear } Mi piacerebbe davvero venire con te, ma vorrei solo
+    mettersi in mezzo. Conto su di te, PₓEX100!
+
+  sp: |
+    Me alivia mucho que todos estén bien.
+    Ahora solo queda el PₓBB000...{:clear }. Realmente me gustaría ir contigo, pero simplemente
+    interponerse en el camino. ¡Cuento contigo, PₓEX100!
+
+- id: 15750 #3D86
+  en: |
+    At first, NₓBB010 and the master
+    barely spoke to each other.{:clear }Now they´re inseparable! Ah, sweet amour!
+    You never know where life will lead.
+
+  uk: |
+    At first, NₓBB010 and the master
+    barely spoke to each other.{:clear }Now they´re inseparable! Ah, sweet amour!
+    You never know where life will lead.
+
+  fr: |
+    Dans un premier temps, NₓBB010 et le maître
+    Ils se parlaient à peine.{:clear }Maintenant, ils sont inséparables ! Ah, doux amour !
+    On ne sait jamais où la vie nous mènera.
+
+  gr: |
+    Zuerst NₓBB010 und der Master
+    kaum miteinander gesprochen.{:clear }Jetzt sind sie unzertrennlich! Ah, süße Liebe!
+    Man weiß nie, wohin das Leben führen wird.
+
+  it: |
+    Inizialmente NₓBB010 e il master
+    si parlavano a malapena.{:clear }Ora sono inseparabili! Ah, dolce amore!
+    Non sai mai dove ti porterà la vita.
+
+  sp: |
+    Al principio, NₓBB010 y el maestro
+    Apenas se hablaban.{:clear }¡Ahora son inseparables! ¡Ah, dulce amor!
+    Nunca se sabe adónde te llevará la vida.
+
+  uk: |
+    At first, NₓBB010 and the master
+    barely spoke to each other.{:clear }Now they´re inseparable! Ah, sweet amour!
+    You never know where life will lead.
+
+  fr: |
+    Dans un premier temps, NₓBB010 et le maître
+    ils se parlaient à peine.{:clear }Maintenant, ils sont inséparables ! Ah, doux amour !
+    On ne sait jamais où la vie nous mènera.
+
+  gr: |
+    Zuerst NₓBB010 und der Master
+    kaum miteinander gesprochen.{:clear }Jetzt sind sie unzertrennlich! Ah, süße Liebe!
+    Man weiß nie, wohin das Leben führen wird.
+
+  it: |
+    Inizialmente, NₓBB010 e il master
+    si parlavano a malapena.{:clear }Ora sono inseparabili! Ah, dolce amore!
+    Non sai mai dove ti porterà la vita.
+
+  sp: |
+    Al principio, NₓBB010 y el maestro
+    Apenas se hablaban.{:clear }¡Ahora son inseparables! ¡Ah, dulce amor!
+    Nunca se sabe adónde te llevará la vida.
+
+- id: 15752 #3D88
+  en: |
+    Did you find NₓBB010?{:clear }What? Her scream was heard from the
+    {:theme 0A}ballroom{:reset}? Oh no! You´ve got to go help!
+
+  uk: |
+    Did you find NₓBB010?{:clear }What? Her scream was heard from the
+    {:theme 0A}ballroom{:reset}? Oh no! You´ve got to go help!
+
+  fr: |
+    Avez-vous trouvé NₓBB010 ?{:clear }Quoi ? Son cri a été entendu du
+    {:theme 0A}salle de bal{:reset} ? Oh non! Vous devez aller aider !
+
+  gr: |
+    Haben Sie NₓBB010 gefunden?{:clear }Was? Ihr Schrei war aus dem zu hören
+    {:theme 0A}Ballsaal{:reset}? Oh nein! Du musst helfen!
+
+  it: |
+    Hai trovato NₓBB010?{:clear }Cosa? Il suo grido è stato sentito dal
+    {:theme 0A}sala da ballo{:reset}? Oh no! Devi andare ad aiutare!
+
+  sp: |
+    ¿Encontraste NₓBB010?{:clear }¿Qué? Su grito se escuchó desde el
+    {:theme 0A}salón de baile{:reset}? ¡Oh, no! ¡Tienes que ir a ayudar!
+
+  uk: |
+    Did you find NₓBB010?{:clear }What? Her scream was heard from the
+    {:theme 0A}ballroom{:reset}? Oh no! You´ve got to go help!
+
+  fr: |
+    Avez-vous trouvé NₓBB010?{:clear }Quoi ? Son cri a été entendu du
+    {:theme 0A}salle de bal{:reset} ? Oh non! Vous devez aller aider !
+
+  gr: |
+    Haben Sie NₓBB010 gefunden?{:clear }Was? Ihr Schrei war aus dem zu hören
+    {:theme 0A}Ballsaal{:reset}? Oh nein! Du musst helfen!
+
+  it: |
+    Hai trovato NₓBB010?{:clear }Cosa? Il suo grido è stato sentito dal
+    {:theme 0A}sala da ballo{:reset}? Oh no! Devi andare ad aiutare!
+
+  sp: |
+    ¿Encontraste NₓBB010?{:clear }¿Qué? Su grito se escuchó desde el
+    {:theme 0A}salón de baile{:reset}? ¡Oh, no! ¡Tienes que ir a ayudar!
+
+- id: 15753 #3D89
+  en: |
+    What´s this!?
+    NₓBB010 needs our help!?{:clear }Then we must not keep her waiting!
+    Let´s be off to the {:theme 0A}ballroom{:reset}, quickly!
+
+  uk: |
+    What´s this!?
+    NₓBB010 needs our help!?{:clear }Then we must not keep her waiting!
+    Let´s be off to the {:theme 0A}ballroom{:reset}, quickly!
+
+  fr: |
+    Qu'est-ce que c'est ça!?
+    NₓBB010 a besoin de notre aide !?{:clear }Alors il ne faut pas la faire attendre !
+    Allons vite à la {:theme 0A}ballroom{:reset} !
+
+  gr: |
+    Was ist das!?
+    NₓBB010 braucht unsere Hilfe!?{:clear }Dann dürfen wir sie nicht warten lassen!
+    Auf geht’s schnell in den {:theme 0A}Ballsaal{:reset}!
+
+  it: |
+    Che cos'è questo!?
+    NₓBB010 ha bisogno del nostro aiuto!?{:clear }Allora non dobbiamo farla aspettare!
+    Andiamo alla {:theme 0A}ballroom{:reset}, presto!
+
+  sp: |
+    ¿¡Qué es esto!?
+    ¿¡NₓBB010 necesita nuestra ayuda!?{:clear }¡Entonces no debemos hacerla esperar!
+    ¡Vámonos al {:theme 0A}ballroom{:reset}, rápido!
+
+  uk: |
+    What´s this!?
+    NₓBB010 needs our help!?{:clear }Then we must not keep her waiting!
+    Let´s be off to the {:theme 0A}ballroom{:reset}, quickly!
+
+  fr: |
+    Qu'est-ce que c'est ça!?
+    NₓBB010 a besoin de notre aide !?{:clear }Alors nous ne devons pas la faire attendre !
+    Allons vite à la {:theme 0A}ballroom{:reset} !
+
+  gr: |
+    Was ist das!?
+    NₓBB010 braucht unsere Hilfe!?{:clear }Dann dürfen wir sie nicht warten lassen!
+    Auf geht's schnell in den {:theme 0A}Ballsaal{:reset}!
+
+  it: |
+    Che cos'è questo!?
+    NₓBB010 ha bisogno del nostro aiuto!?{:clear }Allora non dobbiamo farla aspettare!
+    Andiamo alla {:theme 0A}ballroom{:reset}, presto!
+
+  sp: |
+    ¿¡Qué es esto!?
+    ¿NₓBB010 necesita nuestra ayuda? {:clear } ¡Entonces no debemos hacerla esperar!
+    ¡Vámonos al {:theme 0A}ballroom{:reset}, rápido!
+
+- id: 15762 #3D92
+  en: |
+    I heard NₓBB010´s scream coming
+    from the {:theme 0A}ballroom{:reset}!{:clear }She must be in trouble!
+    What should we do, PₓEX100!?
+
+  uk: |
+    I heard NₓBB010´s scream coming
+    from the {:theme 0A}ballroom{:reset}!{:clear }She must be in trouble!
+    What should we do, PₓEX100!?
+
+  fr: |
+    J'ai entendu le cri de NₓBB010 arriver
+    de la {:theme 0A}ballroom{:reset}!{:clear }Elle doit avoir des ennuis !
+    Que devons-nous faire, PₓEX100 !?
+
+  gr: |
+    Ich hörte den Schrei von NₓBB010
+    aus dem {:theme 0A}Ballsaal{:reset}!{:clear }Sie muss in Schwierigkeiten sein!
+    Was sollen wir tun, PₓEX100!?
+
+  it: |
+    Ho sentito l'urlo di NₓBB010 arrivare
+    dalla {:theme 0A}sala da ballo{:reset}!{:clear }Deve essere nei guai!
+    Cosa dovremmo fare, PₓEX100!?
+
+  sp: |
+    Escuché venir el grito de NₓBB010.
+    del {:theme 0A}salón{:reset}!{:clear }¡Debe estar en problemas!
+    ¿¡Qué debemos hacer, PₓEX100!?
+
+  uk: |
+    I heard NₓBB010´s scream coming
+    from the {:theme 0A}ballroom{:reset}!{:clear }She must be in trouble!
+    What should we do, PₓEX100!?
+
+  fr: |
+    J'ai entendu le cri de NₓBB010 venir
+    de la {:theme 0A}ballroom{:reset}!{:clear }Elle doit avoir des ennuis !
+    Que devons-nous faire, PₓEX100 !?
+
+  gr: |
+    Ich hörte den Schrei von NₓBB010
+    aus dem {:theme 0A}Ballsaal{:reset}!{:clear }Sie muss in Schwierigkeiten sein!
+    Was sollen wir tun, PₓEX100!?
+
+  it: |
+    Ho sentito l'urlo di NₓBB010 arrivare
+    dalla {:theme 0A}sala da ballo{:reset}!{:clear }Deve essere nei guai!
+    Cosa dovremmo fare, PₓEX100!?
+
+  sp: |
+    Escuché venir el grito de NₓBB010
+    del {:theme 0A}salón{:reset}!{:clear }¡Debe estar en problemas!
+    ¿¡Qué debemos hacer, PₓEX100!?
+
+- id: 15763 #3D93
+  en: |
+    A maiden in distress.
+    This is your time for action, Command 552!
+
+  uk: |
+    A maiden in distress.
+    This is your time for action, Command 552!
+
+  fr: |
+    Une jeune fille en détresse.
+    C'est le moment d'agir, Command 552 !
+
+  gr: |
+    Eine Jungfrau in Not.
+    Jetzt ist Ihre Zeit zum Handeln, Kommando-ID 552!
+
+  it: |
+    Una fanciulla in difficoltà.
+    Questo è il tuo momento di agire, Comando 552!
+
+  sp: |
+    Una doncella en apuros.
+    ¡Este es tu momento de actuar, Comando 552!
+
+  uk: |
+    A maiden in distress.
+    This is your time for action, Command 552!
+
+  fr: |
+    Une jeune fille en détresse.
+    C'est le moment d'agir, Commandement ID 552 !
+
+  gr: |
+    Eine Jungfrau in Not.
+    Dies ist Ihre Zeit zum Handeln, Befehl ID 552!
+
+  it: |
+    Una fanciulla in difficoltà.
+    Questo è il tuo momento di agire, Comando ID 552!
+
+  sp: |
+    Una doncella en apuros.
+    ¡Este es tu momento de actuar, Comando ID 552!
+
+- id: 15766 #3D96
+  en: |
+    I wasn´t supposed to, but I kind of snuck
+    along. I´m glad the master´s better.{:clear }Now if you´ll just {:theme 0A}talk to NₓBB010{:reset},
+    I´m sure they´ll get back together again.
+
+  uk: |
+    I wasn´t supposed to, but I kind of snuck
+    along. I´m glad the master´s better.{:clear }Now if you´ll just {:theme 0A}talk to NₓBB010{:reset},
+    I´m sure they´ll get back together again.
+
+  fr: |
+    Je n'étais pas censé le faire, mais je me suis en quelque sorte faufilé
+    le long. I´m glad the master´s better.{:clear }Now if you´ll just {:theme 0A}talk to NₓBB010{:reset},
+    Je suis sûr qu'ils se remettront ensemble.
+
+  gr: |
+    Ich hätte es nicht tun sollen, aber ich habe mich irgendwie geschlichen
+    entlang. Ich bin froh, dass es dem Meister besser geht.{:clear }Wenn Sie jetzt einfach {:theme 0A}mit NₓBB010{:reset} sprechen,
+    Ich bin mir sicher, dass sie wieder zusammenkommen werden.
+
+  it: |
+    Non avrei dovuto farlo, ma in un certo senso mi sono intrufolato
+    insieme. Sono felice che il padrone stia meglio.{:clear }Ora, se solo {:theme 0A}parli con NₓBB010{:reset},
+    Sono sicuro che torneranno di nuovo insieme.
+
+  sp: |
+    Se suponía que no debía hacerlo, pero como que me escabullí
+    a lo largo. Me alegra que el maestro haya mejorado.{:clear }Ahora, si simplemente {:theme 0A} habla con NₓBB010{:reset},
+    Estoy seguro de que volverán a estar juntos.
+
+  uk: |
+    I wasn´t supposed to, but I kind of snuck
+    along. I´m glad the master´s better.{:clear }Now if you´ll just {:theme 0A}talk to NₓBB010{:reset},
+    I´m sure they´ll get back together again.
+
+  fr: |
+    Je n'étais pas censé le faire, mais je me suis en quelque sorte faufilé
+    le long. Je suis content que le maître aille mieux.{:clear }Maintenant, si vous voulez juste {:theme 0A}parler à NₓBB010{:reset},
+    Je suis sûr qu'ils se remettront ensemble.
+
+  gr: |
+    Ich hätte es nicht tun sollen, aber ich habe mich irgendwie geschlichen
+    entlang. Ich bin froh, dass es dem Meister besser geht.{:clear }Wenn Sie jetzt einfach {:theme 0A}mit NₓBB010{:reset} sprechen,
+    Ich bin mir sicher, dass sie wieder zusammenkommen werden.
+
+  it: |
+    Non avrei dovuto farlo, ma in un certo senso mi sono intrufolato
+    insieme. Sono felice che il maestro stia meglio.{:clear }Ora, se solo {:theme 0A}parli con NₓBB010{:reset},
+    Sono sicuro che torneranno di nuovo insieme.
+
+  sp: |
+    Se suponía que no debía hacerlo, pero como que me escabullí
+    a lo largo. Me alegra que el maestro haya mejorado.{:clear }Ahora, si simplemente {:theme 0A} habla con NₓBB010{:reset},
+    Estoy seguro de que volverán a estar juntos.
+
+- id: 16666 #411A
+  en: |
+    NₓBB050 will lower the lantern, and then
+    you can remove the curse with the Keyblade!{:clear }After that, NₓBB070 and NₓBB060
+    will light the lantern.
+
+  uk: |
+    NₓBB050 will lower the lantern, and then
+    you can remove the curse with the Keyblade!{:clear }After that, NₓBB070 and NₓBB060
+    will light the lantern.
+
+  fr: |
+    NₓBB050 abaissera la lanterne, puis
+    you can remove the curse with the Keyblade!{:clear }After that, NₓBB070 and NₓBB060
+    allumera la lanterne.
+
+  gr: |
+    NₓBB050 senkt die Laterne und dann
+    Du kannst den Fluch mit dem Schlüsselschwert entfernen!{:clear }Danach NₓBB070 und NₓBB060
+    wird die Laterne anzünden.
+
+  it: |
+    NₓBB050 abbasserà la lanterna, e poi
+    puoi rimuovere la maledizione con il Keyblade!{:clear }Dopodiché, NₓBB070 e NₓBB060
+    accenderà la lanterna.
+
+  sp: |
+    NₓBB050 bajará la linterna y luego
+    ¡Puedes eliminar la maldición con la llave espada! {:clear }Después de eso, NₓBB070 y NₓBB060
+    encenderá la linterna.
+
+  uk: |
+    NₓBB050 will lower the lantern, and then
+    you can remove the curse with the Keyblade!{:clear }After that, NₓBB070 and NₓBB060
+    will light the lantern.
+
+  fr: |
+    NₓBB050 abaissera la lanterne, puis
+    vous pouvez supprimer la malédiction avec la Keyblade !{:clear }Après cela, NₓBB070 et NₓBB060
+    allumera la lanterne.
+
+  gr: |
+    NₓBB050 senkt die Laterne und dann
+    Du kannst den Fluch mit dem Schlüsselschwert entfernen!{:clear }Danach NₓBB070 und NₓBB060
+    wird die Laterne anzünden.
+
+  it: |
+    NₓBB050 abbasserà la lanterna, quindi
+    puoi rimuovere la maledizione con il Keyblade!{:clear }Dopodiché, NₓBB070 e NₓBB060
+    accenderà la lanterna.
+
+  sp: |
+    NₓBB050 bajará la linterna y luego
+    ¡Puedes eliminar la maldición con la llave espada! {:clear }Después de eso, NₓBB070 y NₓBB060
+    encenderá la linterna.
+
+- id: 16667 #411B
+  en: |
+    That wooden box is getting in everyone´s
+    way, so let´s break it and clear a path.{:clear }If NₓBB050 gets tired, come back
+    and have NₓBB070 take care of him.
+
+  uk: |
+    That wooden box is getting in everyone´s
+    way, so let´s break it and clear a path.{:clear }If NₓBB050 gets tired, come back
+    and have NₓBB070 take care of him.
+
+  fr: |
+    Cette boîte en bois entre dans la maison de tout le monde
+    chemin, alors brisons-le et dégageons un chemin.{:clear }Si NₓBB050 est fatigué, revenez
+    et que NₓBB070 s'occupe de lui.
+
+  gr: |
+    Diese Holzkiste kommt jedem in den Sinn
+    Weg, also lasst uns ihn durchbrechen und einen Weg freimachen.{:clear }Wenn NₓBB050 müde wird, komm zurück
+    und lass NₓBB070 für ihn sorgen.
+
+  it: |
+    Quella scatola di legno sta entrando in tutti
+    modo, quindi rompiamolo e apriamo la strada.{:clear }Se NₓBB050 si stanca, torna indietro
+    e chiedi a NₓBB070 di prendersi cura di lui.
+
+  sp: |
+    Esa caja de madera se está metiendo en el culo de todos.
+    camino, así que rompámoslo y despejemos un camino.{:clear }Si NₓBB050 se cansa, regresa
+    y que NₓBB070 lo cuide.
+
+  uk: |
+    That wooden box is getting in everyone´s
+    way, so let´s break it and clear a path.{:clear }If NₓBB050 gets tired, come back
+    and have NₓBB070 take care of him.
+
+  fr: |
+    Cette boîte en bois entre dans la maison de tout le monde
+    chemin, alors brisons-le et dégageons un chemin.{:clear }Si NₓBB050 est fatigué, revenez
+    et demandez à NₓBB070 de prendre soin de lui.
+
+  gr: |
+    Diese Holzkiste kommt jedem in den Sinn
+    Weg, also lasst uns ihn durchbrechen und einen Weg freimachen.{:clear }Wenn NₓBB050 müde wird, komm zurück
+    und NₓBB070 soll sich um ihn kümmern.
+
+  it: |
+    Quella scatola di legno sta entrando in tutti
+    modo, quindi rompiamolo e apriamo la strada.{:clear }Se NₓBB050 si stanca, torna indietro
+    e chiedi a NₓBB070 di prendersi cura di lui.
+
+  sp: |
+    Esa caja de madera se está metiendo en el culo de todos.
+    camino, así que rompámoslo y despejemos un camino.{:clear }Si NₓBB050 se cansa, regresa
+    y que NₓBB070 lo cuide.
+
+- id: 16793 #4199
+  en: |
+    All right!
+    The master´s his old self again!{:clear }Now we just have to {:theme 0A}go see NₓBB010{:reset}.
+    Come on, let´s go see her!
+
+  uk: |
+    All right!
+    The master´s his old self again!{:clear }Now we just have to {:theme 0A}go see NₓBB010{:reset}.
+    Come on, let´s go see her!
+
+  fr: |
+    D'accord!
+    Le maître est redevenu lui-même !{:clear }Il ne nous reste plus qu'à {:theme 0A}aller voir NₓBB010{:reset}.
+    Allez, allons la voir !
+
+  gr: |
+    In Ordnung!
+    Der Meister ist wieder er selbst!{:clear }Jetzt müssen wir nur noch {:theme 0A}zu NₓBB010{:reset} gehen.
+    Komm, lass uns sie sehen!
+
+  it: |
+    Va bene!
+    Il maestro è tornato quello di sempre!{:clear }Ora non ci resta che {:theme 0A}andare a vedere NₓBB010{:reset}.
+    Dai, andiamo a vederla!
+
+  sp: |
+    ¡Está bien!
+    ¡El maestro vuelve a ser el mismo de antes! {:clear }Ahora solo tenemos que {:theme 0A}ir a ver NₓBB010{:reset}.
+    ¡Vamos, vamos a verla!
+
+  uk: |
+    All right!
+    The master´s his old self again!{:clear }Now we just have to {:theme 0A}go see NₓBB010{:reset}.
+    Come on, let´s go see her!
+
+  fr: |
+    D'accord!
+    Le maître est redevenu lui-même !{:clear }Il ne nous reste plus qu'à {:theme 0A}aller voir NₓBB010{:reset}.
+    Allez, allons la voir !
+
+  gr: |
+    In Ordnung!
+    Der Meister ist wieder er selbst!{:clear }Jetzt müssen wir nur noch {:theme 0A}zu NₓBB010{:reset} gehen.
+    Komm, lass uns sie sehen!
+
+  it: |
+    Va bene!
+    Il maestro è tornato quello di sempre!{:clear }Ora non ci resta che {:theme 0A}andare a vedere NₓBB010{:reset}.
+    Dai, andiamo a vederla!
+
+  sp: |
+    ¡Está bien!
+    ¡El maestro vuelve a ser el mismo de antes! {:clear }Ahora sólo tenemos que {:theme 0A}ir a ver NₓBB010{:reset}.
+    ¡Vamos, vamos a verla!
+
+- id: 16865 #41E1
+  en: |
+    So that´s what happened. I suspected
+    something was wrong by the look of NₓBB010.{:clear }I hate to keep dragging you into this,
+    but could you please {:theme 0A}talk to the master{:reset}?
+
+  uk: |
+    So that´s what happened. I suspected
+    something was wrong by the look of NₓBB010.{:clear }I hate to keep dragging you into this,
+    but could you please {:theme 0A}talk to the master{:reset}?
+
+  fr: |
+    C'est donc ce qui s'est passé. je soupçonnais
+    quelque chose n'allait pas à en juger par l'apparence de NₓBB010.{:clear }Je déteste continuer à t'entraîner là-dedans,
+    mais pourriez-vous s'il vous plaît {:theme 0A}parler au maître{:reset} ?
+
+  gr: |
+    Das ist also passiert. Ich vermutete
+    Beim Aussehen von NₓBB010 stimmte etwas nicht.{:clear }Ich hasse es, dich weiter in diese Sache hineinzuziehen,
+    Aber könnten Sie bitte {:theme 0A}mit dem Master{:reset} sprechen?
+
+  it: |
+    Ecco cosa è successo. sospettavo
+    c'era qualcosa che non andava a giudicare dall'aspetto di NₓBB010.{:clear }Odio continuare a trascinarti in questa situazione,
+    ma potresti {:theme 0A}parlare con il maestro{:reset}?
+
+  sp: |
+    Entonces eso es lo que pasó. sospechaba
+    algo andaba mal por la apariencia de NₓBB010.{:clear }Odio seguir arrastrandote a esto,
+    pero ¿podrías por favor {:theme 0A} hablar con el maestro {:reset}?
+
+  uk: |
+    So that´s what happened. I suspected
+    something was wrong by the look of NₓBB010.{:clear }I hate to keep dragging you into this,
+    but could you please {:theme 0A}talk to the master{:reset}?
+
+  fr: |
+    C'est donc ce qui s'est passé. je soupçonnais
+    quelque chose n'allait pas d'après le regard de NₓBB010.{:clear }Je déteste continuer à t'entraîner là-dedans,
+    mais pourriez-vous s'il vous plaît {:theme 0A}parler au maître{:reset} ?
+
+  gr: |
+    Das ist also passiert. Ich vermutete
+    Anscheinend stimmte etwas nicht mit NₓBB010.{:clear }Ich hasse es, dich weiter in diese Sache hineinzuziehen,
+    Aber könnten Sie bitte {:theme 0A}mit dem Master{:reset} sprechen?
+
+  it: |
+    Ecco cosa è successo. sospettavo
+    c'era qualcosa che non andava a giudicare dall'aspetto di NₓBB010.{:clear }Odio continuare a trascinarti in questa situazione,
+    ma potresti {:theme 0A}parlare con il maestro{:reset}?
+
+  sp: |
+    Entonces eso es lo que pasó. sospechaba
+    algo andaba mal por la apariencia de NₓBB010.{:clear } Odio seguir arrastrándote a esto,
+    pero ¿podrías por favor {:theme 0A} hablar con el maestro {:reset}?
+
+- id: 17323 #43AB
+  en: |
+    Not enough Charges! You need to Command 147 quicker!
+
+  uk: |
+    Not enough Charges! You need to Command 147 quicker!
+
+  fr: |
+    Pas assez de frais ! Vous devez exécuter l'Commande 147 plus rapidement !
+
+  gr: |
+    Nicht genügend Gebühren! Sie müssen die Befehls 147 schneller ausführen!
+
+  it: |
+    Addebiti insufficienti! Devi comandare l'ID 147 più velocemente!
+
+  sp: |
+    ¡No hay suficientes cargos! ¡Necesitas Command 147 más rápido!
+
+  uk: |
+    Not enough Charges! You need to Command 147 quicker!
+
+  fr: |
+    Pas assez de frais ! Vous devez commander ID 147 plus rapidement !
+
+  gr: |
+    Nicht genügend Gebühren! Sie müssen ID 147 schneller befehlen!
+
+  it: |
+    Addebiti insufficienti! Devi comandare ID 147 più velocemente!
+
+  sp: |
+    ¡No hay suficientes cargos! ¡Necesitas ordenar ID 147 más rápido!
+
+- id: 17627 #44DB
+  en: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}The Party Command has been added.{:reset}
+    This Command allows a quick exchange of Party Members.{:clear }Use this Command to switch Party Members
+    during battles where menus can't be opened.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}The Command 81 Command has been added.{:reset}
+    Command 270 {:icon dynamic-dpad-left} to show the Command 81, then select it.{:clear }{:unk0f 00 00 00 00 00}Limits are Abilities that consume PₓEX100's MP
+    and are executed with Party Members.
+
+  uk: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}The Party Command has been added.{:reset}
+    This Command allows a quick exchange of Party Members.{:clear }Use this Command to switch Party Members
+    during battles where menus can't be opened.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}The Command 81 Command has been added.{:reset}
+    Command 270 {:icon dynamic-dpad-left} to show the Command 81, then select it.{:clear }{:unk0f 00 00 00 00 00}Limits are Abilities that consume PₓEX100's MP
+    and are executed with Party Members.
+
+  fr: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}Le commandement du groupe a été ajouté.{:reset}
+    Cette commande permet un échange rapide de membres du groupe.{:clear }Utilisez cette commande pour changer de membre du groupe.
+    pendant les batailles où les menus ne peuvent pas être ouverts.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}La commande Command 81 a été ajoutée.{:reset}
+    Commande 270 {:icon dynamic-dpad-left} pour afficher l'Commande 81, puis sélectionnez-le.{:clear }{:unk0f 00 00 00 00 00}Les limites sont des capacités qui consomment les MP de PₓEX100.
+    et sont exécutés avec les membres du parti.
+
+  gr: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}Das Gruppenkommando wurde hinzugefügt.{:reset}
+    Dieser Befehl ermöglicht einen schnellen Austausch von Gruppenmitgliedern.{:clear }Verwenden Sie diesen Befehl, um Gruppenmitglieder zu wechseln
+    während Schlachten, in denen Menüs nicht geöffnet werden können.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}Der Befehl „Befehl ID 81“ wurde hinzugefügt.{:reset}
+    Befehls 270 {:icon dynamic-dpad-left}, um die Befehls 81 anzuzeigen, und wählen Sie sie dann aus.{:clear }{:unk0f 00 00 00 00 00}Limits sind Fähigkeiten, die die MP von PₓEX100 verbrauchen
+    und werden mit Parteimitgliedern ausgeführt.
+
+  it: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}Il comando del gruppo è stato aggiunto.{:reset}
+    Questo comando consente un rapido scambio di membri del gruppo.{:clear }Utilizza questo comando per cambiare membro del gruppo
+    durante le battaglie in cui non è possibile aprire i menu.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}È stato aggiunto il comando Comando 81.{:reset}
+    Comando 270 {:icon dynamic-dpad-left} per mostrare l'Comando 81, quindi selezionalo.{:clear }{:unk0f 00 00 00 00 00}I limiti sono abilità che consumano gli MP di PₓEX100
+    e vengono eseguiti con i membri del partito.
+
+  sp: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}Se ha agregado el comando del grupo.{:reset}
+    Este comando permite un intercambio rápido de miembros del grupo.{:clear }Utilice este comando para cambiar de miembro del grupo
+    durante las batallas donde los menús no se pueden abrir.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}Se ha agregado el comando ID 81.{:reset}
+    Comando 270 {:icon dynamic-dpad-left} para mostrar el Comando 81, luego selecciónelo.{:clear }{:unk0f 00 00 00 00 00}Los límites son habilidades que consumen MP de PₓEX100
+    y se ejecutan con miembros del partido.
+
+  uk: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}The Party Command has been added.{:reset}
+    This Command allows a quick exchange of Party Members.{:clear }Use this Command to switch Party Members
+    during battles where menus can't be opened.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}The Command 81 Command has been added.{:reset}
+    Command 270 {:icon dynamic-dpad-left} to show the Command 81, then select it.{:clear }{:unk0f 00 00 00 00 00}Limits are Abilities that consume PₓEX100's MP
+    and are executed with Party Members.
+
+  fr: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}Le commandement du groupe a été ajouté.{:reset}
+    Cette commande permet un échange rapide de membres du groupe.{:clear }Utilisez cette commande pour changer de membre du groupe.
+    pendant les batailles où les menus ne peuvent pas être ouverts.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}La commande ID 81 a été ajoutée.{:reset}
+    Commandez ID 270 {:icon dynamic-dpad-left} pour afficher la commande ID 81, puis sélectionnez-la.{:clear }{:unk0f 00 00 00 00 00}Les limites sont des capacités qui consomment les MP de PₓEX100.
+    et sont exécutés avec les membres du parti.
+
+  gr: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}Das Gruppenkommando wurde hinzugefügt.{:reset}
+    Dieser Befehl ermöglicht einen schnellen Austausch von Gruppenmitgliedern.{:clear }Verwenden Sie diesen Befehl, um Gruppenmitglieder zu wechseln
+    während Schlachten, in denen Menüs nicht geöffnet werden können.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}Der Befehl ID 81 wurde hinzugefügt.{:reset}
+    Befehl ID 270 {:icon dynamic-dpad-left}, um den Befehl ID 81 anzuzeigen, und wählen Sie ihn dann aus.{:clear }{:unk0f 00 00 00 00 00}Limits sind Fähigkeiten, die die MP von PₓEX100 verbrauchen
+    und werden mit Parteimitgliedern ausgeführt.
+
+  it: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}Il comando del gruppo è stato aggiunto.{:reset}
+    Questo comando consente un rapido scambio di membri del gruppo.{:clear }Utilizza questo comando per cambiare membro del gruppo
+    durante le battaglie in cui non è possibile aprire i menu.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}Il comando ID 81 Il comando è stato aggiunto.{:reset}
+    Comando ID 270 {:icon dynamic-dpad-left} per mostrare il comando ID 81, quindi selezionalo.{:clear }{:unk0f 00 00 00 00 00}I limiti sono abilità che consumano gli MP di PₓEX100
+    e vengono eseguiti con i membri del partito.
+
+  sp: |
+    {:unk0f 03 0F 00 6D 01}{:color #00F0F080}Se ha agregado el comando del grupo.{:reset}
+    Este comando permite un intercambio rápido de miembros del grupo.{:clear }Utilice este comando para cambiar de miembro del grupo
+    durante las batallas donde los menús no se pueden abrir.{:clear }{:unk0f 00 00 00 00 00}{:unk0f 03 0F 00 84 01}{:color #00F0F080}Se ha agregado el comando ID 81.{:reset}
+    Comando ID 270 {:icon dynamic-dpad-left} para mostrar el Comando ID 81, luego selecciónelo. {:clear }{:unk0f 00 00 00 00 00}Los límites son habilidades que consumen MP de PₓEX100
+    y se ejecutan con miembros del partido.
+
+- id: 17628 #44DC
+  en: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}The Command 81 Command has been added.{:reset}
+    Command 270 {:icon dynamic-dpad-left} to show the Command 81, then select it.{:clear }{:unk0f 00 00 00 00 00}Limits are Abilities that consume PₓEX100's MP
+    and are executed with Party Members.
+
+  uk: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}The Command 81 Command has been added.{:reset}
+    Command 270 {:icon dynamic-dpad-left} to show the Command 81, then select it.{:clear }{:unk0f 00 00 00 00 00}Limits are Abilities that consume PₓEX100's MP
+    and are executed with Party Members.
+
+  fr: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}La commande ID 81 a été ajoutée.{:reset}
+    Commande 270 {:icon dynamic-dpad-left} pour afficher l'Commande 81, puis sélectionnez-le.{:clear }{:unk0f 00 00 00 00 00}Les limites sont des capacités qui consomment les MP de PₓEX100.
+    et sont exécutés avec les membres du parti.
+
+  gr: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}Der Befehl „Befehl ID 81“ wurde hinzugefügt.{:reset}
+    Befehls 270 {:icon dynamic-dpad-left}, um die Befehls 81 anzuzeigen, und wählen Sie sie dann aus.{:clear }{:unk0f 00 00 00 00 00}Limits sind Fähigkeiten, die die MP von PₓEX100 verbrauchen
+    und werden mit Parteimitgliedern ausgeführt.
+
+  it: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}Il comando Comando 81 è stato aggiunto.{:reset}
+    Comando 270 {:icon dynamic-dpad-left} per mostrare l'Comando 81, quindi selezionalo.{:clear }{:unk0f 00 00 00 00 00}I limiti sono abilità che consumano MP di PₓEX100
+    e vengono eseguiti con i membri del partito.
+
+  sp: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}Se ha agregado el comando Comando 81.{:reset}
+    Comando 270 {:icon dynamic-dpad-left} para mostrar el Comando 81, luego selecciónelo.{:clear }{:unk0f 00 00 00 00 00}Los límites son habilidades que consumen MP de PₓEX100
+    y se ejecutan con miembros del partido.
+
+  uk: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}The Command 81 Command has been added.{:reset}
+    Command 270 {:icon dynamic-dpad-left} to show the Command 81, then select it.{:clear }{:unk0f 00 00 00 00 00}Limits are Abilities that consume PₓEX100's MP
+    and are executed with Party Members.
+
+  fr: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}La commande ID 81 a été ajoutée.{:reset}
+    Commandez ID 270 {:icon dynamic-dpad-left} pour afficher la commande ID 81, puis sélectionnez-la.{:clear }{:unk0f 00 00 00 00 00}Les limites sont des capacités qui consomment les MP de PₓEX100.
+    et sont exécutés avec les membres du parti.
+
+  gr: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}Der Befehl ID 81 wurde hinzugefügt.{:reset}
+    Befehl ID 270 {:icon dynamic-dpad-left}, um den Befehl ID 81 anzuzeigen, und wählen Sie ihn dann aus.{:clear }{:unk0f 00 00 00 00 00}Grenzwerte sind Fähigkeiten, die die MP von PₓEX100 verbrauchen
+    und werden mit Parteimitgliedern ausgeführt.
+
+  it: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}Il comando ID 81 Il comando è stato aggiunto.{:reset}
+    Comando ID 270 {:icon dynamic-dpad-left} per mostrare il comando ID 81, quindi selezionalo.{:clear }{:unk0f 00 00 00 00 00}I limiti sono abilità che consumano gli MP di PₓEX100
+    e vengono eseguiti con i membri del partito.
+
+  sp: |
+    {:unk0f 03 0F 00 84 01}{:color #00F0F080}Se ha agregado el comando ID 81.{:reset}
+    Comando ID 270 {:icon dynamic-dpad-left} para mostrar el Comando ID 81, luego selecciónelo. {:clear }{:unk0f 00 00 00 00 00}Los límites son habilidades que consumen MP de PₓEX100
+    y se ejecutan con miembros del partido.
+
+- id: 18736 #4930
+  en: |
+    Defeat BₓEX130 of Organization {XIII}!
+    Using Command 113, obtained from Command 112,
+    will make the battle easier!
+
+  uk: |
+    Defeat BₓEX130 of Organization {XIII}!
+    Using Command 113, obtained from Command 112,
+    will make the battle easier!
+
+  fr: |
+    Battez BₓEX130 de l’organisation {XIII} !
+    En utilisant l'Commande 113, obtenu à partir de l'Commande 112,
+    rendra la bataille plus facile !
+
+  gr: |
+    Besiege BₓEX130 der Organisation {XIII}!
+    Mit der Befehls 113, erhalten von der Befehls 112,
+    wird den Kampf einfacher machen!
+
+  it: |
+    Sconfiggi BₓEX130 dell'Organizzazione {XIII}!
+    Utilizzando l'Comando 113, ottenuto dall'Comando 112,
+    renderà la battaglia più facile!
+
+  sp: |
+    ¡Derrota a BₓEX130 de la organización {XIII}!
+    Usando el Comando 113, obtenido del Comando 112,
+    ¡Hará la batalla más fácil!
+
+  uk: |
+    Defeat BₓEX130 of Organization {XIII}!
+    Using Command 113, obtained from Command 112,
+    will make the battle easier!
+
+  fr: |
+    Battez BₓEX130 de l'organisation {XIII} !
+    À l'aide de la commande ID 113, obtenue à partir de la commande ID 112,
+    rendra la bataille plus facile !
+
+  gr: |
+    Besiege BₓEX130 der Organisation {XIII}!
+    Mit dem Befehl ID 113, erhalten aus dem Befehl ID 112,
+    wird den Kampf einfacher machen!
+
+  it: |
+    Sconfiggi BₓEX130 dell'organizzazione {XIII}!
+    Utilizzando il comando ID 113, ottenuto dal comando ID 112,
+    renderà la battaglia più facile!
+
+  sp: |
+    ¡Derrota a BₓEX130 de la organización {XIII}!
+    Usando el Comando ID 113, obtenido del Comando ID 112,
+    ¡Hará la batalla más fácil!
+
+- id: 18754 #4942
+  en: |
+    {:unk08 02 00 06}Command 261 the wardrobe?
+    {:chardelay 33 00}Leave it alone.
+    {:chardelay 09 00}Command 261 it!
+
+  uk: |
+    {:unk08 02 00 06}Command 261 the wardrobe?
+    {:chardelay 33 00}Leave it alone.
+    {:chardelay 09 00}Command 261 it!
+
+  fr: |
+    {:unk08 02 00 06}Command 261 la garde-robe ?
+    {:chardelay 33 00}Laissez-le tranquille.
+    {:chardelay 09 00}Commande 261 !
+
+  gr: |
+    {:unk08 02 00 06}Befehls 261 der Kleiderschrank?
+    {:chardelay 33 00}Lass es in Ruhe.
+    {:chardelay 09 00}Befehls 261 it!
+
+  it: |
+    {:unk08 02 00 06}Comando ID 261 l'armadio?
+    {:chardelay 33 00}Lascia stare.
+    {:chardelay 09 00}Comando 261 it!
+
+  sp: |
+    {:unk08 02 00 06}Command 261 el armario?
+    {:chardelay 33 00}Déjalo en paz.
+    {:chardelay 09 00}Comando 261 ¡eso!
+
+  uk: |
+    {:unk08 02 00 06}Command 261 the wardrobe?
+    {:chardelay 33 00}Leave it alone.
+    {:chardelay 09 00}Command 261 it!
+
+  fr: |
+    {:unk08 02 00 06}Command 261 la garde-robe ?
+    {:chardelay 33 00}Laissez-le tranquille.
+    {:chardelay 09 00}Commandez ID 261 ça !
+
+  gr: |
+    {:unk08 02 00 06}Command 261 der Kleiderschrank?
+    {:chardelay 33 00}Lass es in Ruhe.
+    {:chardelay 09 00}Befehl ID 261 it!
+
+  it: |
+    {:unk08 02 00 06}Comanda ID 261 l'armadio?
+    {:chardelay 33 00}Lascia stare.
+    {:chardelay 09 00}Comanda ID 261!
+
+  sp: |
+    {:unk08 02 00 06}Comando ID 261 ¿el armario?
+    {:chardelay 33 00}Déjalo en paz.
+    {:chardelay 09 00}Comando ID 261 ¡eso!
+
+- id: 19208 #4B08
+  en: |
+    That man who ran out to the garden looked
+    pretty tough, PₓEX100. Will you be okay?{:clear }Well, I guess if you acted tough, you
+    might be able to scare him.
+
+  uk: |
+    That man who ran out to the garden looked
+    pretty tough, PₓEX100. Will you be okay?{:clear }Well, I guess if you acted tough, you
+    might be able to scare him.
+
+  fr: |
+    Cet homme qui a couru vers le jardin avait l'air
+    assez dur, PₓEX100. Est-ce que tout ira bien ?{:clear }Eh bien, je suppose que si vous avez agi dur, vous
+    pourrait peut-être lui faire peur.
+
+  gr: |
+    Der Mann, der in den Garten rannte, schaute
+    ziemlich hart, PₓEX100. Wird es dir gut gehen?{:clear }Nun, ich denke, wenn du dich hart verhalten würdest, du
+    könnte ihn vielleicht erschrecken.
+
+  it: |
+    Quell'uomo che corse fuori in giardino guardò
+    piuttosto duro, PₓEX100. Starai bene?{:clear }Beh, immagino che se ti comportassi da duro, tu
+    potrebbe riuscire a spaventarlo.
+
+  sp: |
+    Ese hombre que salió corriendo al jardín miró
+    bastante resistente, PₓEX100. ¿Estarás bien? {:clear }Bueno, supongo que si actuaras con dureza,
+    podría asustarlo.
+
+  uk: |
+    That man who ran out to the garden looked
+    pretty tough, PₓEX100. Will you be okay?{:clear }Well, I guess if you acted tough, you
+    might be able to scare him.
+
+  fr: |
+    Cet homme qui a couru vers le jardin avait l'air
+    assez dur, PₓEX100. Est-ce que tout ira bien ?{:clear }Eh bien, je suppose que si vous avez agi dur, vous
+    pourrait peut-être lui faire peur.
+
+  gr: |
+    Der Mann, der in den Garten rannte, schaute
+    Ziemlich hart, PₓEX100. Wird es dir gut gehen?{:clear }Nun, ich denke, wenn du dich hart verhalten würdest, du
+    könnte ihn vielleicht erschrecken.
+
+  it: |
+    Quell'uomo che corse fuori in giardino guardò
+    piuttosto difficile, PₓEX100. Starai bene?{:clear }Beh, immagino che se ti comportassi da duro, tu
+    potrebbe riuscire a spaventarlo.
+
+  sp: |
+    Ese hombre que salió corriendo al jardín miró
+    bastante duro, PₓEX100. ¿Estarás bien?{:clear }Bueno, supongo que si actuaras con dureza,
+    podría asustarlo.
+
+- id: 20602 #507A
+  en: |
+    Command 270 {:icon dynamic-triangle} to begin the duel! Collect the items that drop!
+
+  uk: |
+    Command 270 {:icon dynamic-triangle} to begin the duel! Collect the items that drop!
+
+  fr: |
+    Commande ID 270 {:icon dynamic-triangle} pour commencer le duel ! Récupérez les objets qui tombent !
+
+  gr: |
+    Befehls 270 {:icon dynamic-triangle}, um das Duell zu beginnen! Sammle die fallengelassenen Gegenstände!
+
+  it: |
+    Comando ID 270 {:icon dynamic-triangle} per iniziare il duello! Raccogli gli oggetti che cadono!
+
+  sp: |
+    ¡Comando ID 270 {:icon dynamic-triangle} para comenzar el duelo! ¡Recoge los objetos que caen!
+
+  uk: |
+    Command 270 {:icon dynamic-triangle} to begin the duel! Collect the items that drop!
+
+  fr: |
+    Commandez ID 270 {:icon dynamic-triangle} pour commencer le duel ! Récupérez les objets qui tombent !
+
+  gr: |
+    Befehlen Sie ID 270 {:icon dynamic-triangle}, um das Duell zu beginnen! Sammle die fallengelassenen Gegenstände!
+
+  it: |
+    Comando ID 270 {:icon dynamic-triangle} per iniziare il duello! Raccogli gli oggetti che cadono!
+
+  sp: |
+    ¡Ordena ID 270 {:icon dynamic-triangle} para comenzar el duelo! ¡Recoge los objetos que caen!
+
+- id: 21494 #53F6
+  en: |
+    {:delayandfade 07 B4} 
+    According to NₓBB010, PₓBB000 hasn't been
+    himself lately. He's even locked up all the
+    residents of the castle in the undercroft.
+     
+    PₓEX100 and his friends head to the west hall
+    to discover a wardrobe blocking the door
+    leading downstairs. After a brief
+    conversation, they learn she used to be
+    human, but was magically transformed
+    by an evil spell.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    According to NₓBB010, PₓBB000 hasn't been
+    himself lately. He's even locked up all the
+    residents of the castle in the undercroft.
+     
+    PₓEX100 and his friends head to the west hall
+    to discover a wardrobe blocking the door
+    leading downstairs. After a brief
+    conversation, they learn she used to be
+    human, but was magically transformed
+    by an evil spell.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    D'après NₓBB010, PₓBB000 n'a pas été
+    lui-même ces derniers temps. Il a même enfermé tout le
+    résidents du château dans les sous-sols.
+     
+    PₓEX100 et ses amis se dirigent vers le hall ouest
+    découvrir une armoire bloquant la porte
+    menant en bas. Après un bref
+    conversation, ils apprennent qu'elle était
+    humain, mais a été transformé par magie
+    par un mauvais sort.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Laut NₓBB010 war PₓBB000 nicht vorhanden
+    er selbst in letzter Zeit. Er hat sogar alles eingesperrt
+    Bewohner des Schlosses im Untergeschoss.
+     
+    PₓEX100 und seine Freunde begeben sich in die Westhalle
+    um einen Kleiderschrank zu entdecken, der die Tür blockiert
+    nach unten führt. Nach einer kurzen
+    Im Gespräch erfahren sie, dass sie es einmal war
+    menschlich, wurde aber auf magische Weise verwandelt
+    durch einen bösen Zauber.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Secondo NₓBB010, PₓBB000 non lo è stato
+    se stesso ultimamente. Ha anche rinchiuso tutto
+    residenti del castello nei sotterranei.
+     
+    PₓEX100 e i suoi amici si dirigono verso la sala ovest
+    per scoprire un armadio che blocca la porta
+    che conduce al piano di sotto. Dopo una breve
+    conversazione, scoprono che lo era
+    umano, ma è stato magicamente trasformato
+    da un malefico incantesimo.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Según NₓBB010, PₓBB000 no ha sido
+    él mismo últimamente. Incluso ha encerrado todos los
+    residentes del castillo en el sótano.
+     
+    PₓEX100 y sus amigos se dirigen al pasillo oeste.
+    descubrir un armario bloqueando la puerta
+    conduciendo hacia abajo. Después de un breve
+    conversación, aprenden que ella solía ser
+    humano, pero fue transformado mágicamente
+    por un hechizo maligno.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    According to NₓBB010, PₓBB000 hasn't been
+    himself lately. He's even locked up all the
+    residents of the castle in the undercroft.
+     
+    PₓEX100 and his friends head to the west hall
+    to discover a wardrobe blocking the door
+    leading downstairs. After a brief
+    conversation, they learn she used to be
+    human, but was magically transformed
+    by an evil spell.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    D'après NₓBB010, PₓBB000 n'a pas été
+    lui-même ces derniers temps. Il a même enfermé tout le
+    résidents du château dans les sous-sols.
+     
+    PₓEX100 et ses amis se dirigent vers le hall ouest
+    découvrir une armoire bloquant la porte
+    menant en bas. Après un bref
+    conversation, ils apprennent qu'elle était
+    humain, mais a été transformé par magie
+    par un mauvais sort.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Laut NₓBB010 war PₓBB000 nicht der Fall
+    er selbst in letzter Zeit. Er hat sogar alles eingesperrt
+    Bewohner des Schlosses im Untergeschoss.
+     
+    PₓEX100 und seine Freunde begeben sich in die Westhalle
+    um einen Kleiderschrank zu entdecken, der die Tür blockiert
+    nach unten führt. Nach einer kurzen
+    Im Gespräch erfahren sie, dass sie es einmal war
+    menschlich, wurde aber auf magische Weise verwandelt
+    durch einen bösen Zauber.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Secondo NₓBB010, PₓBB000 non lo è stato
+    se stesso ultimamente. Ha anche rinchiuso tutto
+    residenti del castello nei sotterranei.
+     
+    PₓEX100 e i suoi amici si dirigono verso la sala ovest
+    per scoprire un armadio che blocca la porta
+    che conduce al piano di sotto. Dopo una breve
+    conversazione, scoprono che lo era
+    umano, ma è stato magicamente trasformato
+    da un malefico incantesimo.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Según NₓBB010, PₓBB000 no ha sido
+    él mismo últimamente. Incluso ha encerrado todos los
+    residentes del castillo en el sótano.
+     
+    PₓEX100 y sus amigos se dirigen al pasillo oeste.
+    descubrir un armario bloqueando la puerta
+    conduciendo hacia abajo. Después de un breve
+    conversación, aprenden que ella solía ser
+    humano, pero fue transformado mágicamente
+    por un hechizo maligno.
+
+- id: 21495 #53F7
+  en: |
+    {:delayandfade 07 B4} 
+    She goes on to explain that PₓBB000 was also
+    once human, and prince of the castle. If
+    PₓEX100 wants to know more, his servants
+    have more details they can share.
+     
+    Curious to find out the truth, PₓEX100 heads
+    downstairs.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    She goes on to explain that PₓBB000 was also
+    once human, and prince of the castle. If
+    PₓEX100 wants to know more, his servants
+    have more details they can share.
+     
+    Curious to find out the truth, PₓEX100 heads
+    downstairs.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Elle poursuit en expliquant que PₓBB000 était également
+    autrefois humain et prince du château. Si
+    PₓEX100 veut en savoir plus, ses serviteurs
+    ont plus de détails à partager.
+     
+    Curieux de découvrir la vérité, le PₓEX100 se dirige
+    en bas.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Sie erklärt weiter, dass es auch PₓBB000 gab
+    einst Mensch und Prinz des Schlosses. Wenn
+    PₓEX100 will mehr wissen, seine Diener
+    haben weitere Details, die sie mitteilen können.
+     
+    Neugierig, die Wahrheit herauszufinden, macht sich PₓEX100 auf den Weg
+    unten.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Continua spiegando che lo era anche PₓBB000
+    una volta umano e principe del castello. Se
+    PₓEX100 vuole saperne di più, i suoi servi
+    avere più dettagli da condividere.
+     
+    Curiosi di scoprire la verità, PₓEX100 si dirige
+    al piano di sotto.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Ella continúa explicando que PₓBB000 también fue
+    una vez humano y príncipe del castillo. si
+    PₓEX100 quiere saber más, sus sirvientes.
+    tienen más detalles que pueden compartir.
+     
+    Curioso por saber la verdad, PₓEX100 se dirige
+    abajo.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    She goes on to explain that PₓBB000 was also
+    once human, and prince of the castle. If
+    PₓEX100 wants to know more, his servants
+    have more details they can share.
+     
+    Curious to find out the truth, PₓEX100 heads
+    downstairs.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Elle poursuit en expliquant que PₓBB000 était également
+    autrefois humain et prince du château. Si
+    PₓEX100 veut en savoir plus, ses serviteurs
+    ont plus de détails à partager.
+     
+    Curieux de découvrir la vérité, PₓEX100 se dirige vers
+    en bas.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Sie erklärt weiter, dass PₓBB000 es auch war
+    einst Mensch und Prinz des Schlosses. Wenn
+    PₓEX100 will mehr wissen, seine Diener
+    haben weitere Details, die sie mitteilen können.
+     
+    Neugierig, die Wahrheit herauszufinden, leitet PₓEX100
+    unten.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Continua spiegando che anche PₓBB000 lo era
+    una volta umano e principe del castello. Se
+    PₓEX100 vuole saperne di più, i suoi servi
+    avere più dettagli da condividere.
+     
+    Curioso di scoprire la verità, PₓEX100 teste
+    al piano di sotto.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Ella continúa explicando que PₓBB000 también fue
+    una vez humano y príncipe del castillo. si
+    PₓEX100 quiere saber más, sus sirvientes.
+    tienen más detalles que pueden compartir.
+     
+    Curioso por saber la verdad, PₓEX100 se dirige
+    abajo.
+
+- id: 21497 #53F9
+  en: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and the gang save NₓBB010, managing to
+    protect "something they hold very dear."
+     
+    Or so they thought, until they see PₓBB000
+    run off, leaving NₓBB010 behind. What could
+    be more important to him than NₓBB010?
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and the gang save NₓBB010, managing to
+    protect "something they hold very dear."
+     
+    Or so they thought, until they see PₓBB000
+    run off, leaving NₓBB010 behind. What could
+    be more important to him than NₓBB010?
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 et le gang sauvent NₓBB010, parvenant à
+    protéger « quelque chose qui leur tient très à cœur ».
+     
+    C'est du moins ce qu'ils pensaient, jusqu'à ce qu'ils voient PₓBB000
+    s'enfuir, laissant NₓBB010 derrière lui. Qu'est-ce qui pourrait
+    être plus important pour lui que NₓBB010 ?
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 und die Bande retten NₓBB010 und schaffen es
+    beschütze „etwas, das ihnen sehr am Herzen liegt.“
+     
+    Zumindest dachten sie das, bis sie PₓBB000 sehen
+    rennt weg und lässt NₓBB010 zurück. Was könnte
+    für ihn wichtiger sein als NₓBB010?
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓEX100 e il gruppo salvano NₓBB010, riuscendoci
+    proteggere "qualcosa che hanno di molto caro".
+     
+    O almeno così pensavano, finché non vedono PₓBB000
+    scappare, lasciandosi dietro NₓBB010. Cosa potrebbe
+    essere più importante per lui di NₓBB010?
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓEX100 y la pandilla salvan a NₓBB010, logrando
+    proteger "algo que aprecian mucho".
+     
+    O eso pensaban, hasta que ven PₓBB000
+    huye, dejando atrás a NₓBB010. ¿Qué podría
+    ¿Sería más importante para él que NₓBB010?
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and the gang save NₓBB010, managing to
+    protect "something they hold very dear."
+     
+    Or so they thought, until they see PₓBB000
+    run off, leaving NₓBB010 behind. What could
+    be more important to him than NₓBB010?
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 et le gang sauvent NₓBB010, parvenant à
+    protéger « quelque chose qui leur tient très à cœur ».
+     
+    C'est du moins ce qu'ils pensaient, jusqu'à ce qu'ils voient PₓBB000
+    s'enfuir, laissant NₓBB010 derrière lui. Qu'est-ce qui pourrait
+    être plus important pour lui que NₓBB010 ?
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 und die Bande retten NₓBB010 und schaffen es
+    beschütze „etwas, das ihnen sehr am Herzen liegt.“
+     
+    Zumindest dachten sie das, bis sie PₓBB000 sehen
+    rennt weg und lässt NₓBB010 zurück. Was könnte
+    ihm wichtiger sein als NₓBB010?
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓEX100 e il gruppo salvano NₓBB010, riuscendoci
+    proteggere "qualcosa che hanno di molto caro".
+     
+    O almeno così pensavano, finché non vedono PₓBB000
+    scappa, lasciando dietro di te NₓBB010. Cosa potrebbe
+    essere più importante per lui di NₓBB010?
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓEX100 y la pandilla salvan a NₓBB010, logrando
+    proteger "algo que aprecian mucho".
+     
+    O eso pensaban, hasta que ven PₓBB000
+    salir corriendo, dejando atrás a NₓBB010. ¿Qué podría
+    ¿Será más importante para él que NₓBB010?
+
+- id: 21498 #53FA
+  en: |
+    {:delayandfade 07 B4} 
+    PₓBB000 treasured the rose with his life
+    because it was his only hope of undoing
+    the spell cast upon himself and the others
+    in the castle.
+     
+    It's up to PₓEX100 to convince PₓBB000 to
+    retrieve the precious flower for everyone's
+    sake.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓBB000 treasured the rose with his life
+    because it was his only hope of undoing
+    the spell cast upon himself and the others
+    in the castle.
+     
+    It's up to PₓEX100 to convince PₓBB000 to
+    retrieve the precious flower for everyone's
+    sake.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓBB000 a chéri la rose de sa vie
+    parce que c'était son seul espoir de se défaire
+    le sort jeté sur lui-même et sur les autres
+    dans le château.
+     
+    C'est à PₓEX100 de convaincre PₓBB000 de
+    récupérer la précieuse fleur pour tout le monde
+    saké.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓBB000 schätzte die Rose mit seinem Leben
+    weil es seine einzige Hoffnung war, es rückgängig zu machen
+    der Zauber, der auf ihn selbst und die anderen gewirkt hat
+    im Schloss.
+     
+    Es liegt an PₓEX100, PₓBB000 davon zu überzeugen
+    Holen Sie sich die kostbare Blume für alle
+    um Himmels willen.
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓBB000 ha fatto tesoro della rosa con la sua vita
+    perché era la sua unica speranza di rovinare
+    l'incantesimo lanciato su se stesso e sugli altri
+    nel castello.
+     
+    Tocca a PₓEX100 convincere PₓBB000 a farlo
+    recuperare il fiore prezioso per tutti
+    amor.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓBB000 atesoró la rosa con su vida
+    porque era su única esperanza de deshacer
+    El hechizo lanzado sobre él mismo y los demás.
+    en el castillo.
+     
+    Depende de PₓEX100 convencer a PₓBB000 de
+    recuperar la preciosa flor para el bien de todos
+    bien.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓBB000 treasured the rose with his life
+    because it was his only hope of undoing
+    the spell cast upon himself and the others
+    in the castle.
+     
+    It's up to PₓEX100 to convince PₓBB000 to
+    retrieve the precious flower for everyone's
+    sake.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓBB000 a chéri la rose de sa vie
+    parce que c'était son seul espoir de se défaire
+    le sort jeté sur lui-même et sur les autres
+    dans le château.
+     
+    C'est à PₓEX100 de convaincre PₓBB000 de
+    récupérer la précieuse fleur pour tout le monde
+    saké.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓBB000 schätzte die Rose mit seinem Leben
+    weil es seine einzige Hoffnung war, es rückgängig zu machen
+    der Zauber, der auf ihn selbst und die anderen gewirkt hat
+    im Schloss.
+     
+    Es liegt an PₓEX100, PₓBB000 davon zu überzeugen
+    Holen Sie sich die kostbare Blume für alle
+    um Himmels willen.
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓBB000 ha fatto tesoro della rosa con la sua vita
+    perché era la sua unica speranza di rovinare
+    l'incantesimo lanciato su se stesso e sugli altri
+    nel castello.
+     
+    Tocca a PₓEX100 convincere PₓBB000 a farlo
+    recuperare il fiore prezioso per tutti
+    amor.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓBB000 atesoró la rosa con su vida
+    porque era su única esperanza de deshacer
+    El hechizo lanzado sobre él mismo y los demás.
+    en el castillo.
+     
+    Depende de PₓEX100 convencer a PₓBB000 de
+    recuperar la preciosa flor para el bien de todos
+    bien.
+
+- id: 21631 #547F
+  en: |
+    {:delayandfade 07 B4} 
+    In order to help everyone return to the
+    way they were, PₓBB000 must first come to
+    his senses.
+     
+    Guided by the castle's servants, PₓEX100 and
+    his friends head to PₓBB000's chambers.
+    There's no time to lose!
+
+  uk: |
+    {:delayandfade 07 B4} 
+    In order to help everyone return to the
+    way they were, PₓBB000 must first come to
+    his senses.
+     
+    Guided by the castle's servants, PₓEX100 and
+    his friends head to PₓBB000's chambers.
+    There's no time to lose!
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Afin d'aider tout le monde à retourner au
+    comme ils l'étaient, PₓBB000 doit d'abord arriver à
+    ses sens.
+     
+    Guidés par les serviteurs du château, PₓEX100 et
+    ses amis se dirigent vers les appartements de PₓBB000.
+    Il n'y a pas de temps à perdre !
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Um allen bei der Rückkehr zu helfen
+    So wie sie waren, müssen PₓBB000 zuerst zusammenkommen
+    seine Sinne.
+     
+    Geführt von den Dienern des Schlosses, PₓEX100 und
+    Seine Freunde begeben sich in die Gemächer von PₓBB000.
+    Es gibt keine Zeit zu verlieren!
+
+  it: |
+    {:delayandfade 07 B4} 
+    Per aiutare tutti a tornare al
+    com'erano, prima dovevano arrivare PₓBB000
+    i suoi sensi.
+     
+    Guidati dai servitori del castello, PₓEX100 e
+    i suoi amici si dirigono nelle stanze di PₓBB000.
+    Non c'è tempo da perdere!
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Para ayudar a todos a regresar al
+    como estaban, PₓBB000 primero debe llegar a
+    sus sentidos.
+     
+    Guiados por los sirvientes del castillo, PₓEX100 y
+    sus amigos se dirigen a las habitaciones de PₓBB000.
+    ¡No hay tiempo que perder!
+
+  uk: |
+    {:delayandfade 07 B4} 
+    In order to help everyone return to the
+    way they were, PₓBB000 must first come to
+    his senses.
+     
+    Guided by the castle's servants, PₓEX100 and
+    his friends head to PₓBB000's chambers.
+    There's no time to lose!
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Afin d'aider tout le monde à retourner au
+    tels qu'ils étaient, PₓBB000 doit d'abord venir à
+    ses sens.
+     
+    Guidé par les serviteurs du château, PₓEX100 et
+    ses amis se dirigent vers les appartements de PₓBB000.
+    Il n'y a pas de temps à perdre !
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Um allen bei der Rückkehr zu helfen
+    So wie sie waren, muss PₓBB000 zuerst zu sich kommen
+    seine Sinne.
+     
+    Geführt von den Dienern des Schlosses, PₓEX100 und
+    Seine Freunde begeben sich in die Gemächer von PₓBB000.
+    Es gibt keine Zeit zu verlieren!
+
+  it: |
+    {:delayandfade 07 B4} 
+    Per aiutare tutti a tornare al
+    com'erano, PₓBB000 deve prima riprendersi
+    i suoi sensi.
+     
+    Guidato dai servitori del castello, PₓEX100 e
+    i suoi amici si dirigono verso le stanze di PₓBB000.
+    Non c'è tempo da perdere!
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Para ayudar a todos a regresar al
+    como estaban, PₓBB000 primero debe llegar a
+    sus sentidos.
+     
+    Guiados por los sirvientes del castillo, PₓEX100 y
+    sus amigos se dirigen a las habitaciones de PₓBB000.
+    ¡No hay tiempo que perder!
+

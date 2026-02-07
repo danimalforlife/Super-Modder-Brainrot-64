@@ -1,0 +1,3715 @@
+- id: 5774 #168E
+  en: |
+    Oh no! Command 439, look! There´s smoke
+    coming out of the house!{:clear }You´ve got to rescue Santa,
+    quick!
+
+  uk: |
+    Oh no! Command 439, look! There´s smoke
+    coming out of the house!{:clear }You´ve got to rescue Santa,
+    quick!
+
+  fr: |
+    Oh non! Commande 439, regardez ! Il y a de la fumée
+    je sors de la maison !{:clear }Tu dois sauver le Père Noël,
+    vite !
+
+  gr: |
+    Oh nein! Befehls 439, schauen Sie! Es gibt Rauch
+    Komm aus dem Haus!{:clear }Du musst den Weihnachtsmann retten,
+    schnell!
+
+  it: |
+    Oh no! Comando ID 439, guarda! C'è fumo
+    uscendo di casa!{:clear }Devi salvare Babbo Natale,
+    veloce!
+
+  sp: |
+    ¡Oh, no! Comando 439, ¡mira! hay humo
+    ¡Saliendo de la casa! {:clear } Tienes que rescatar a Santa,
+    rápido!
+
+- id: 5781 #1695
+  en: |
+    Now then, I can´t let PₓNM/CA000
+    upstage me.{:clear }I hope all of you enjoy Halloween and
+    Christmas this year.
+
+  uk: |
+    Now then, I can´t let PₓNM/CA000
+    upstage me.{:clear }I hope all of you enjoy Halloween and
+    Christmas this year.
+
+  fr: |
+    Maintenant, je ne peux pas laisser le PₓNM/CA000
+    derrière moi.{:clear }J'espère que vous apprécierez tous Halloween et
+    Noël cette année.
+
+  gr: |
+    Nun denn, ich kann die Befehls 64 nicht zulassen
+    upstage me.{:clear }Ich hoffe, dass ihr alle Halloween genießt und
+    Weihnachten dieses Jahr.
+
+  it: |
+    Allora, non posso lasciare che il PₓNM/CA000
+    dietro le quinte.{:clear }Spero che a tutti voi piaccia Halloween e
+    Natale quest'anno.
+
+  sp: |
+    Ahora bien, no puedo dejar que PₓNM/CA000
+    eclipsarme.{:clear }Espero que todos disfruten Halloween y
+    Navidad este año.
+
+- id: 5784 #1698
+  en: |
+    The Heartless are causing trouble in
+    the{:theme 0A} nm00{:reset}.{:clear }It looked like they were playing with
+    presents. Be careful.
+
+  uk: |
+    The Heartless are causing trouble in
+    the{:theme 0A} nm00{:reset}.{:clear }It looked like they were playing with
+    presents. Be careful.
+
+  fr: |
+    Les Sans-cœur sèment le trouble dans
+    the{:theme 0A} nm00{:reset}.{:clear }On aurait dit qu'ils jouaient avec
+    présente. Sois prudent.
+
+  gr: |
+    Die Herzlosen machen Ärger
+    the{:theme 0A} nm00{:reset}.{:clear }Es sah aus, als würden sie damit spielen
+    Geschenke. Seien Sie vorsichtig.
+
+  it: |
+    Gli Heartless stanno causando problemi
+    the{:theme 0A} nm00{:reset}.{:clear }Sembrava che stessero giocando con
+    presenta. Stai attento.
+
+  sp: |
+    Los Heartless están causando problemas en
+    the{:theme 0A} nm00{:reset}.{:clear }Parecía que estaban jugando con
+    regalos. Ten cuidado.
+
+- id: 5790 #169E
+  en: |
+    Hey, this is NM, right?
+
+  uk: |
+    Hey, this is NM, right?
+
+  fr: |
+    Hé, c'est NM, non ?
+
+  gr: |
+    Hey, das ist NM, oder?
+
+  it: |
+    Ehi, questo è NM, giusto?
+
+  sp: |
+    Oye, esto es NM, ¿verdad?
+
+- id: 5792 #16A0
+  en: |
+    Hey, it´s NₓNM030!{:delay 3C 00}{:clear }How´ve you been, boy?
+
+  uk: |
+    Hey, it´s NₓNM030!{:delay 3C 00}{:clear }How´ve you been, boy?
+
+  fr: |
+    Hé, c'est NₓNM030 !{:delay 3C 00}{:clear }Comment vas-tu, mon garçon ?
+
+  gr: |
+    Hey, es ist NₓNM030!{:delay 3C 00}{:clear }Wie geht es dir, Junge?
+
+  it: |
+    Ehi, sono NₓNM030!{:delay 3C 00}{:clear }Come stai, ragazzo?
+
+  sp: |
+    ¡Oye, soy NₓNM030!{:delay 3C 00}{:clear }¿Cómo has estado, muchacho?
+
+- id: 5794 #16A2
+  en: |
+    It´s PₓNM/CA000!
+
+  uk: |
+    It´s PₓNM/CA000!
+
+  fr: |
+    C'est l'Commande 64 !
+
+  gr: |
+    Es ist die Befehls 64!
+
+  it: |
+    È l'Comando 64!
+
+  sp: |
+    ¡Es el Comando 64!
+
+- id: 5795 #16A3
+  en: |
+    PₓEX100, PₓEX020, and PₓEX030!{:delay A8 00}{:clear }Welcome back,{:delay 5A 00}{:clear }and Merry Christmas!
+
+  uk: |
+    PₓEX100, PₓEX020, and PₓEX030!{:delay A8 00}{:clear }Welcome back,{:delay 5A 00}{:clear }and Merry Christmas!
+
+  fr: |
+    PₓEX100, PₓEX020 et PₓEX030 !{:delay A8 00}{:clear }Bienvenue,{:delay 5A 00}{:clear }et Joyeux Noël !
+
+  gr: |
+    PₓEX100, PₓEX020 und PₓEX030!{:delay A8 00}{:clear }Willkommen zurück,{:delay 5A 00}{:clear }und frohe Weihnachten!
+
+  it: |
+    PₓEX100, PₓEX020 e PₓEX030!{:delay A8 00}{:clear }Bentornato,{:delay 5A 00}{:clear }e buon Natale!
+
+  sp: |
+    ¡PₓEX100, PₓEX020 y PₓEX030!{:delay A8 00}{:clear }Bienvenidos de nuevo,{:delay 5A 00}{:clear }y ¡Feliz Navidad!
+
+- id: 5797 #16A5
+  en: |
+    Of course. Halloween greetings from
+    PₓNM000, the Pumpkin King.
+
+  uk: |
+    Of course. Halloween greetings from
+    PₓNM000, the Pumpkin King.
+
+  fr: |
+    Bien sûr. Salutations d'Halloween de
+    PₓNM000, le Roi Citrouille.
+
+  gr: |
+    Natürlich. Halloween-Grüße von
+    PₓNM000, der Kürbiskönig.
+
+  it: |
+    Ovviamente. Saluti di Halloween da
+    PₓNM000, il Re delle Zucche.
+
+  sp: |
+    Por supuesto. Saludos de Halloween de
+    PₓNM000, el Rey Calabaza.
+
+- id: 5798 #16A6
+  en: |
+    Forgive me. I´m in
+    a Christmas mood.{:delay 87 00}{:clear }You see, I´m running the show
+    again this year--{:delay 8A 00}{:clear }but I need Sandy Claws´s blessing,
+    so I´m off to Christmas ca02.
+
+  uk: |
+    Forgive me. I´m in
+    a Christmas mood.{:delay 87 00}{:clear }You see, I´m running the show
+    again this year--{:delay 8A 00}{:clear }but I need Sandy Claws´s blessing,
+    so I´m off to Christmas ca02.
+
+  fr: |
+    Pardonne-moi. je suis dedans
+    une ambiance de Noël.{:delay 87 00}{:clear }Vous voyez, je dirige le spectacle
+    encore cette année--{:delay 8A 00}{:clear }mais j'ai besoin de la bénédiction de Sandy Claws,
+    donc je pars à Noël ca02.
+
+  gr: |
+    Verzeihen Sie mir. Ich bin dabei
+    Eine Weihnachtsstimmung.{:delay 87 00}{:clear }Sie sehen, ich leite die Show
+    dieses Jahr wieder--{:delay 8A 00}{:clear }aber ich brauche den Segen von Sandy Claws,
+    also ich fahre zu Weihnachten ca02.
+
+  it: |
+    Perdonami. Ci sto
+    un'atmosfera natalizia.{:delay 87 00}{:clear }Vedi, sono io a condurre lo spettacolo
+    anche quest'anno--{:delay 8A 00}{:clear }ma ho bisogno della benedizione di Sandy Claws,
+    quindi parto per Natale ca02.
+
+  sp: |
+    Perdóname. estoy en
+    un ambiente navideño.{:delay 87 00}{:clear }Verás, yo soy el que dirige el espectáculo
+    nuevamente este año--{:delay 8A 00}{:clear }pero necesito la bendición de Sandy Claws,
+    así que me voy a Navidad ca02.
+
+- id: 5800 #16A8
+  en: |
+    I think he means NₓNM090.
+
+  uk: |
+    I think he means NₓNM090.
+
+  fr: |
+    Je pense qu'il veut dire NₓNM090.
+
+  gr: |
+    Ich denke, er meint NₓNM090.
+
+  it: |
+    Penso che intenda NₓNM090.
+
+  sp: |
+    Creo que se refiere a NₓNM090.
+
+- id: 5802 #16AA
+  en: |
+    This year NM´s
+    going to handle Christmas too!
+
+  uk: |
+    This year NM´s
+    going to handle Christmas too!
+
+  fr: |
+    Cette année, les NM
+    je vais aussi m'occuper de Noël !
+
+  gr: |
+    Dieses Jahr NM´s
+    werde auch Weihnachten bewältigen!
+
+  it: |
+    Quest'anno NM
+    affronteremo anche il Natale!
+
+  sp: |
+    Este año NM
+    ¡También me encargaré de la Navidad!
+
+- id: 5804 #16AC
+  en: |
+    We have to visit NₓNM010.{:delay 70 00}{:clear }She´s working on something no self-
+    respecting NₓNM090 can do without.{:delay FD 00}{:clear }Come along--I´ll show you!
+
+  uk: |
+    We have to visit NₓNM010.{:delay 70 00}{:clear }She´s working on something no self-
+    respecting NₓNM090 can do without.{:delay FD 00}{:clear }Come along--I´ll show you!
+
+  fr: |
+    Nous devons rendre visite à NₓNM010.{:delay 70 00}{:clear }Elle travaille sur quelque chose qui ne lui est pas personnel.
+    en respectant NₓNM090, on peut s'en passer.{:delay FD 00}{:clear }Viens, je vais te montrer !
+
+  gr: |
+    Wir müssen NₓNM010 besuchen.{:delay 70 00}{:clear }Sie arbeitet an etwas, das nicht selbst-
+    Respekt NₓNM090 kann auch ohne auskommen.{:delay FD 00}{:clear }Komm mit – ich zeige es dir!
+
+  it: |
+    Dobbiamo visitare NₓNM010.{:delay 70 00}{:clear }Sta lavorando a qualcosa che non è personale
+    rispettando NₓNM090 posso farne a meno.{:delay FD 00}{:clear }Vieni, te lo faccio vedere!
+
+  sp: |
+    Tenemos que visitar NₓNM010.{:delay 70 00}{:clear }Está trabajando en algo que no es propio.
+    respetando NₓNM090 puedo prescindir.{:delay FD 00}{:clear }¡Ven, te lo mostraré!
+
+- id: 5805 #16AD
+  en: |
+    A NM Christmas...
+
+  uk: |
+    A NM Christmas...
+
+  fr: |
+    Un Noël NM...
+
+  gr: |
+    Ein NM-Weihnachten...
+
+  it: |
+    Un Natale nel New Mexico...
+
+  sp: |
+    Una Navidad en Nuevo México...
+
+- id: 5808 #16B0
+  en: |
+    Hello, Doctor! Where´s NₓNM010?
+
+  uk: |
+    Hello, Doctor! Where´s NₓNM010?
+
+  fr: |
+    Bonjour Docteur ! Où est NₓNM010 ?
+
+  gr: |
+    Hallo, Doktor! Wo ist NₓNM010?
+
+  it: |
+    Salve, dottore! Dov'è NₓNM010?
+
+  sp: |
+    ¡Hola doctora! ¿Dónde está NₓNM010?
+
+- id: 5815 #16B7
+  en: |
+    NₓNM010! Did you finish it?{:delay 64 00}{:clear }  {:delay 0A 00}{:clear }I want to show my good friends.
+
+  uk: |
+    NₓNM010! Did you finish it?{:delay 64 00}{:clear }  {:delay 0A 00}{:clear }I want to show my good friends.
+
+  fr: |
+    NₓNM010 ! L'avez-vous terminé ?{:delay 64 00}{:clear } {:delay 0A 00}{:clear }Je veux le montrer à mes bons amis.
+
+  gr: |
+    NₓNM010! Hast du es fertig?{:delay 64 00}{:clear } {:delay 0A 00}{:clear }Ich möchte es meinen guten Freunden zeigen.
+
+  it: |
+    NₓNM010! L'hai finito?{:delay 64 00}{:clear } {:delay 0A 00}{:clear }Voglio mostrarlo ai miei cari amici.
+
+  sp: |
+    NₓNM010! ¿Lo terminaste?{:delay 64 00}{:clear } {:delay 0A 00}{:clear }Quiero mostrárselo a mis buenos amigos.
+
+- id: 5816 #16B8
+  en: |
+    I´m sorry, PₓNM/CA000. I...{:delay 64 00}{:clear }  {:delay 1E 00}{:clear }I need a little bit more time.
+
+  uk: |
+    I´m sorry, PₓNM/CA000. I...{:delay 64 00}{:clear }  {:delay 1E 00}{:clear }I need a little bit more time.
+
+  fr: |
+    Je suis désolé, Commande 64. Je...{:delay 64 00}{:clear } {:delay 1E 00}{:clear }J'ai besoin d'un peu plus de temps.
+
+  gr: |
+    Es tut mir leid, Befehls 64. Ich...{:delay 64 00}{:clear } {:delay 1E 00}{:clear }Ich brauche etwas mehr Zeit.
+
+  it: |
+    Mi dispiace, Comando 64. Io...{:delay 64 00}{:clear } {:delay 1E 00}{:clear }Ho bisogno di un po' più di tempo.
+
+  sp: |
+    Lo siento, Comando 64. Yo...{:delay 64 00}{:clear } {:delay 1E 00}{:clear }Necesito un poco más de tiempo.
+
+- id: 5819 #16BB
+  en: |
+    But... PₓNM/CA000...
+
+  uk: |
+    But... PₓNM/CA000...
+
+  fr: |
+    Mais... Commande 64...
+
+  gr: |
+    Aber... Befehls 64...
+
+  it: |
+    Ma... Comando 64...
+
+  sp: |
+    Pero... Comando 64...
+
+- id: 5823 #16BF
+  en: |
+    Go get NₓNM090...?
+
+  uk: |
+    Go get NₓNM090...?
+
+  fr: |
+    Allez chercher le NₓNM090... ?
+
+  gr: |
+    Holen Sie sich NₓNM090...?
+
+  it: |
+    Vai a prendere NₓNM090...?
+
+  sp: |
+    ¿Ir a buscar NₓNM090...?
+
+- id: 5824 #16C0
+  en: |
+    Please, PₓEX100.{:delay 33 00}{:clear }I´m afraid something terrible will
+    happen if PₓNM/CA000 goes through with this.
+
+  uk: |
+    Please, PₓEX100.{:delay 33 00}{:clear }I´m afraid something terrible will
+    happen if PₓNM/CA000 goes through with this.
+
+  fr: |
+    S'il vous plaît, PₓEX100.{:delay 33 00}{:clear }J'ai peur que quelque chose de terrible ne se produise.
+    se produire si l'Commande 64 passe à travers cela.
+
+  gr: |
+    Bitte, PₓEX100.{:delay 33 00}{:clear }Ich fürchte, es wird etwas Schreckliches passieren
+    passieren, wenn die Befehls 64 dies durchführt.
+
+  it: |
+    Per favore, PₓEX100.{:delay 33 00}{:clear }Temo che accadrà qualcosa di terribile
+    accadere se il comando ID 64 porta a termine questa operazione.
+
+  sp: |
+    Por favor, PₓEX100.{:delay 33 00}{:clear }Me temo que algo terrible sucederá.
+    Esto sucederá si el Comando 64 continúa con esto.
+
+- id: 5826 #16C2
+  en: |
+    PₓEX100?
+
+  uk: |
+    PₓEX100?
+
+  fr: |
+    PₓEX100 ?
+
+  gr: |
+    PₓEX100?
+
+  it: |
+    PₓEX100?
+
+  sp: |
+    ¿PₓEX100?
+
+- id: 5830 #16C6
+  en: |
+    They're definitely not with us.{:delay 5A 00}{:clear }  {:delay 14 00}{:clear }But PₓEX020, PₓEX030, and I
+    can get rid of them for you.
+
+  uk: |
+    They're definitely not with us.{:delay 5A 00}{:clear }  {:delay 14 00}{:clear }But PₓEX020, PₓEX030, and I
+    can get rid of them for you.
+
+  fr: |
+    Ils ne sont définitivement pas avec nous.{:delay 5A 00}{:clear } {:delay 14 00}{:clear }Mais PₓEX020, PₓEX030 et moi
+    peut s'en débarrasser pour vous.
+
+  gr: |
+    Sie sind definitiv nicht bei uns.{:delay 5A 00}{:clear } {:delay 14 00}{:clear }Aber PₓEX020, PₓEX030 und ich
+    kann sie für Sie loswerden.
+
+  it: |
+    Sicuramente non sono con noi.{:delay 5A 00}{:clear } {:delay 14 00}{:clear }Ma PₓEX020, PₓEX030 e io
+    puoi sbarazzartene per te.
+
+  sp: |
+    Definitivamente no están con nosotros.{:delay 5A 00}{:clear } {:delay 14 00}{:clear }Pero PₓEX020, PₓEX030 y yo
+    puede deshacerse de ellos por usted.
+
+- id: 5833 #16C9
+  en: |
+    Now hear this, you...you things!{:delay AD 00}{:clear }Leave NM at once...{:delay 84 00}{:clear }by order of the mayor!
+
+  uk: |
+    Now hear this, you...you things!{:delay AD 00}{:clear }Leave NM at once...{:delay 84 00}{:clear }by order of the mayor!
+
+  fr: |
+    Maintenant, écoutez ceci, vous... vous les choses !{:delay AD 00}{:clear }Quittez NM immédiatement...{:delay 84 00}{:clear }par ordre du maire !
+
+  gr: |
+    Jetzt hört euch das an, ihr ... ihr Dinger!{:delay AD 00}{:clear }Verlasst NM sofort...{:delay 84 00}{:clear }auf Anordnung des Bürgermeisters!
+
+  it: |
+    Ora ascolta, tu... tu roba!{:delay AD 00}{:clear }Lascia NM immediatamente...{:delay 84 00}{:clear }per ordine del sindaco!
+
+  sp: |
+    Ahora escuchen esto ustedes...ustedes cosas!{:delay AD 00}{:clear }¡Salgan de NM de una vez...{:delay 84 00}{:clear }por orden del alcalde!
+
+- id: 5834 #16CA
+  en: |
+    PₓNM/CA000? Where are you?{:delay 72 00}{:clear }I´m only an elected official--
+    I can´t handle this by myself.
+
+  uk: |
+    PₓNM/CA000? Where are you?{:delay 72 00}{:clear }I´m only an elected official--
+    I can´t handle this by myself.
+
+  fr: |
+    Commande 64 ? Où es-tu ?{:delay 72 00}{:clear }Je ne suis qu'un élu--
+    Je ne peux pas gérer ça tout seul.
+
+  gr: |
+    Befehls 64? Wo sind Sie?{:delay 72 00}{:clear }Ich bin nur ein gewählter Beamter--
+    Ich kann das nicht alleine bewältigen.
+
+  it: |
+    Comando 64? Dove ti trovi?{:delay 72 00}{:clear }Sono solo un funzionario eletto--
+    Non posso farcela da solo.
+
+  sp: |
+    ¿Comando 64? ¿Dónde estás?{:delay 72 00}{:clear }Solo soy un funcionario electo--
+    No puedo manejar esto solo.
+
+- id: 5835 #16CB
+  en: |
+    PₓNM/CA000!
+
+  uk: |
+    PₓNM/CA000!
+
+  fr: |
+    Commande 64 !
+
+  gr: |
+    Befehls 64!
+
+  it: |
+    Comando 64!
+
+  sp: |
+    ¡Comando 64!
+
+- id: 5849 #16D9
+  en: |
+    All right, bodyguards!{:delay 73 00}{:clear }Christmas ca02 is this way!{:delay 8C 00}{:clear }The doorway is in the woods
+    just past the graveyard!
+
+  uk: |
+    All right, bodyguards!{:delay 73 00}{:clear }Christmas ca02 is this way!{:delay 8C 00}{:clear }The doorway is in the woods
+    just past the graveyard!
+
+  fr: |
+    Très bien, gardes du corps !{:delay 73 00}{:clear }Noël ca02, c'est par ici !{:delay 8C 00}{:clear }La porte est dans les bois
+    juste après le cimetière !
+
+  gr: |
+    Alles klar, Leibwächter!{:delay 73 00}{:clear }Weihnachten ca02 ist hier entlang!{:delay 8C 00}{:clear }Die Tür ist im Wald
+    gleich hinter dem Friedhof!
+
+  it: |
+    Va bene, guardie del corpo!{:delay 73 00}{:clear }Natale ca02 è da questa parte!{:delay 8C 00}{:clear }La porta è nel bosco
+    appena passato il cimitero!
+
+  sp: |
+    ¡Muy bien, guardaespaldas!{:delay 73 00}{:clear }¡La Navidad ca02 es por aquí!{:delay 8C 00}{:clear }La puerta está en el bosque.
+    justo después del cementerio!
+
+- id: 5850 #16DA
+  en: |
+    Here it is! The door to Christmas ca02.
+
+  uk: |
+    Here it is! The door to Christmas ca02.
+
+  fr: |
+    C'est ici! La porte de Noël ca02.
+
+  gr: |
+    Hier ist es! Die Tür zu Weihnachten ca02.
+
+  it: |
+    Ecco qui! La porta del Natale ca02.
+
+  sp: |
+    ¡Aquí lo tienes! La puerta a la Navidad ca02.
+
+- id: 5866 #16EA
+  en: |
+    Um, PₓEX100, sir.
+
+  uk: |
+    Um, PₓEX100, sir.
+
+  fr: |
+    Euh, PₓEX100, monsieur.
+
+  gr: |
+    Ähm, PₓEX100, Sir.
+
+  it: |
+    Ehm, PₓEX100, signore.
+
+  sp: |
+    Mmm, PₓEX100, señor.
+
+- id: 5867 #16EB
+  en: |
+    Let´s see...PₓEX100...
+
+  uk: |
+    Let´s see...PₓEX100...
+
+  fr: |
+    Voyons... PₓEX100...
+
+  gr: |
+    Mal sehen...PₓEX100...
+
+  it: |
+    Vediamo...PₓEX100...
+
+  sp: |
+    Veamos...PₓEX100...
+
+- id: 5869 #16ED
+  en: |
+    Well, according to my list, PₓEX100...{:delay AF 00}{:clear }seven years ago you told everyone
+    you did not believe in NₓNM090...{:delay 50 01}{:clear }Oh, that is unfortunate.
+
+  uk: |
+    Well, according to my list, PₓEX100...{:delay AF 00}{:clear }seven years ago you told everyone
+    you did not believe in NₓNM090...{:delay 50 01}{:clear }Oh, that is unfortunate.
+
+  fr: |
+    Eh bien, d'après ma liste, PₓEX100...{:delay AF 00}{:clear }il y a sept ans, vous l'avez dit à tout le monde
+    vous ne croyiez pas en NₓNM090...{:delay 50 01}{:clear }Oh, c'est malheureux.
+
+  gr: |
+    Nun, laut meiner Liste PₓEX100...{:delay AF 00}{:clear } hast du es vor sieben Jahren allen erzählt
+    Du hast nicht an NₓNM090 geglaubt...{:delay 50 01}{:clear }Oh, das ist bedauerlich.
+
+  it: |
+    Beh, secondo la mia lista, PₓEX100...{:delay AF 00}{:clear }sette anni fa lo dicesti a tutti
+    non credevi in NₓNM090...{:delay 50 01}{:clear }Oh, è un peccato.
+
+  sp: |
+    Bueno, según mi lista, PₓEX100...{:delay AF 00}{:clear } hace siete años le dijiste a todo el mundo
+    no creíste en NₓNM090...{:delay 50 01}{:clear }Oh, eso es desafortunado.
+
+- id: 5870 #16EE
+  en: |
+    How about PₓEX020 and PₓEX030?
+
+  uk: |
+    How about PₓEX020 and PₓEX030?
+
+  fr: |
+    Qu’en est-il du PₓEX020 et du PₓEX030 ?
+
+  gr: |
+    Wie wäre es mit PₓEX020 und PₓEX030?
+
+  it: |
+    Che ne dici di PₓEX020 e PₓEX030?
+
+  sp: |
+    ¿Qué tal PₓEX020 y PₓEX030?
+
+- id: 5872 #16F0
+  en: |
+    Am I on your list too, by any chance?{:delay 72 00}{:clear }It´s me, PₓNM/CA000!
+
+  uk: |
+    Am I on your list too, by any chance?{:delay 72 00}{:clear }It´s me, PₓNM/CA000!
+
+  fr: |
+    Suis-je aussi sur votre liste, par hasard ?{:delay 72 00}{:clear }C'est moi, PₓNM/CA000 !
+
+  gr: |
+    Stehe ich zufällig auch auf Ihrer Liste?{:delay 72 00}{:clear }Ich bin es, Kommando-ID 64!
+
+  it: |
+    Sono anch'io sulla tua lista, per caso?{:delay 72 00}{:clear }Sono io, Comando 64!
+
+  sp: |
+    ¿Estoy yo también en tu lista, por casualidad? {:delay 72 00}{:clear }¡Soy yo, Comando 64!
+
+- id: 5873 #16F1
+  en: |
+    PₓNM000!?
+
+  uk: |
+    PₓNM000!?
+
+  fr: |
+    PₓNM000 !?
+
+  gr: |
+    PₓNM000!?
+
+  it: |
+    PₓNM000!?
+
+  sp: |
+    ¿¡PₓNM000!?
+
+- id: 5878 #16F6
+  en: |
+    Silence!{:delay 64 00}{:clear } {:delay 0F 00}{:clear }Well, this is a pleasant surprise. That fool
+    PₓNM/CA000 brought PₓEX100 and the others with him.{:delay 2C 01}{:clear } {:delay 0F 00}{:clear }Now we can deal with all of them at once!
+
+  uk: |
+    Silence!{:delay 64 00}{:clear } {:delay 0F 00}{:clear }Well, this is a pleasant surprise. That fool
+    PₓNM/CA000 brought PₓEX100 and the others with him.{:delay 2C 01}{:clear } {:delay 0F 00}{:clear }Now we can deal with all of them at once!
+
+  fr: |
+    Silence !{:delay 64 00}{:clear } {:delay 0F 00}{:clear }Eh bien, c'est une agréable surprise. Cet imbécile
+    L'ID de commandement 64 a amené PₓEX100 et les autres avec lui.{:delay 2C 01}{:clear } {:delay 0F 00}{:clear }Maintenant, nous pouvons les gérer tous en même temps !
+
+  gr: |
+    Stille!{:delay 64 00}{:clear } {:delay 0F 00}{:clear }Nun, das ist eine angenehme Überraschung. Dieser Idiot
+    Befehls 64 brachte PₓEX100 und die anderen mit sich.{:delay 2C 01}{:clear } {:delay 0F 00}{:clear }Jetzt können wir mit allen auf einmal umgehen!
+
+  it: |
+    Silenzio!{:delay 64 00}{:clear } {:delay 0F 00}{:clear }Bene, questa è una piacevole sorpresa. Quello sciocco
+    Il comando ID 64 ha portato con sé PₓEX100 e gli altri.{:delay 2C 01}{:clear } {:delay 0F 00}{:clear }Ora possiamo affrontarli tutti in una volta!
+
+  sp: |
+    ¡Silencio!{:delay 64 00}{:clear } {:delay 0F 00}{:clear }Bueno, esta es una agradable sorpresa. ese tonto
+    El Comando 64 trajo a PₓEX100 y a los demás con él.{:delay 2C 01}{:clear } {:delay 0F 00}{:clear }¡Ahora podemos ocuparnos de todos ellos a la vez!
+
+- id: 5882 #16FA
+  en: |
+    It´s NₓNM050, NₓNM060, and NₓNM070!
+
+  uk: |
+    It´s NₓNM050, NₓNM060, and NₓNM070!
+
+  fr: |
+    Il s'agit du NₓNM050, du NₓNM060 et du NₓNM070 !
+
+  gr: |
+    Es sind NₓNM050, NₓNM060 und NₓNM070!
+
+  it: |
+    Sono NₓNM050, NₓNM060 e NₓNM070!
+
+  sp: |
+    ¡Son NₓNM050, NₓNM060 y NₓNM070!
+
+- id: 5885 #16FD
+  en: |
+    Well, whatever the case,
+    they´ve been quite naughty.{:delay 9B 00}{:clear }Command 27 them and bring them back here.{:delay 96 00}{:clear }They´re going to get a lecture.
+
+  uk: |
+    Well, whatever the case,
+    they´ve been quite naughty.{:delay 9B 00}{:clear }Command 27 them and bring them back here.{:delay 96 00}{:clear }They´re going to get a lecture.
+
+  fr: |
+    Eh bien, quoi qu'il en soit,
+    ils ont été plutôt méchants.{:delay 9B 00}{:clear }Command 27 et ramenez-les ici.{:delay 96 00}{:clear }Ils vont recevoir une conférence.
+
+  gr: |
+    Nun ja, wie dem auch sei,
+    Sie waren ziemlich unartig.{:delay 9B 00}{:clear }Befehls 27 und bring sie hierher zurück.{:delay 96 00}{:clear }Sie werden einen Vortrag bekommen.
+
+  it: |
+    Ebbene, in ogni caso,
+    sono stati piuttosto cattivi.{:delay 9B 00}{:clear }Command 27 e riportali qui.{:delay 96 00}{:clear }Fanno una lezione.
+
+  sp: |
+    Bueno, sea cual sea el caso,
+    han sido bastante traviesos.{:delay 9B 00}{:clear }Command 27 y tráelos de vuelta aquí.{:delay 96 00}{:clear }Van a recibir un sermón.
+
+- id: 5888 #1700
+  en: |
+    C´mon, PₓNM/CA000--{:delay 23 00}{:clear }let´s catch those little pranksters.
+
+  uk: |
+    C´mon, PₓNM/CA000--{:delay 23 00}{:clear }let´s catch those little pranksters.
+
+  fr: |
+    Allez, Commande 64--{:delay 23 00}{:clear }attrapons ces petits farceurs.
+
+  gr: |
+    Komm schon, Befehls 64--{:delay 23 00}{:clear }Lass uns diese kleinen Scherze fangen.
+
+  it: |
+    Forza, Comando 64--{:delay 23 00}{:clear }prendiamo quei piccoli burloni.
+
+  sp: |
+    Vamos, Comando 64--{:delay 23 00}{:clear }atrapemos a esos pequeños bromistas.
+
+- id: 5890 #1702
+  en: |
+    I was so looking forward to destroying
+    that ridiculous Christmas ca02.{:delay 18 01}{:clear }  {:delay 0F 00}{:clear }But now that PₓEX100 and those imbeciles are
+    here I think a change of plan is called for.{:delay 7C 01}{:clear }  {:delay 0F 00}{:clear }Revenge before pleasure, after all.{:delay B4 00}{:clear }
+
+  uk: |
+    I was so looking forward to destroying
+    that ridiculous Christmas ca02.{:delay 18 01}{:clear }  {:delay 0F 00}{:clear }But now that PₓEX100 and those imbeciles are
+    here I think a change of plan is called for.{:delay 7C 01}{:clear }  {:delay 0F 00}{:clear }Revenge before pleasure, after all.{:delay B4 00}{:clear }
+
+  fr: |
+    J'avais tellement hâte de détruire
+    ce Noël ridicule ca02.{:delay 18 01}{:clear } {:delay 0F 00}{:clear }Mais maintenant que PₓEX100 et ces imbéciles sont
+    ici, je pense qu'un changement de plan s'impose.{:delay 7C 01}{:clear } {:delay 0F 00}{:clear }La vengeance avant le plaisir, après tout.{:delay B4 00}{:clear }
+
+  gr: |
+    Ich hatte mich so auf die Zerstörung gefreut
+    dieses lächerliche Weihnachtsca02.{:delay 18 01}{:clear } {:delay 0F 00}{:clear }Aber jetzt, da PₓEX100 und diese Idioten es sind
+    Hier ist meiner Meinung nach eine Planänderung angebracht.{:delay 7C 01}{:clear } {:delay 0F 00}{:clear }Immerhin Rache vor Vergnügen.{:delay B4 00}{:clear }
+
+  it: |
+    Non vedevo l'ora di distruggere
+    quel ridicolo Natale ca02.{:delay 18 01}{:clear } {:delay 0F 00}{:clear }Ma ora che PₓEX100 e quegli imbecilli sono
+    qui credo che sia necessario un cambio di programma.{:delay 7C 01}{:clear } {:delay 0F 00}{:clear }La vendetta prima del piacere, dopo tutto.{:delay B4 00}{:clear }
+
+  sp: |
+    Tenía tantas ganas de destruir
+    esa ridícula Navidad ca02.{:delay 18 01}{:clear } {:delay 0F 00}{:clear }Pero ahora que PₓEX100 y esos imbéciles están
+    aquí creo que es necesario un cambio de plan.{:delay 7C 01}{:clear } {:delay 0F 00}{:clear }La venganza antes que el placer, al fin y al cabo.{:delay B4 00}{:clear }
+
+- id: 5896 #1708
+  en: |
+    BₓNM000?{:delay 3C 00}{:clear }  {:delay 32 00}{:clear }That bag of incensed insects?{:delay B4 00}{:clear }  {:delay 64 00}{:clear }How intriguing.{:delay 78 00}{:clear }And where might I find him?
+
+  uk: |
+    BₓNM000?{:delay 3C 00}{:clear }  {:delay 32 00}{:clear }That bag of incensed insects?{:delay B4 00}{:clear }  {:delay 64 00}{:clear }How intriguing.{:delay 78 00}{:clear }And where might I find him?
+
+  fr: |
+    BₓNM000 ?{:delay 3C 00}{:clear } {:delay 32 00}{:clear }Ce sac d'insectes encensés ?{:delay B4 00}{:clear } {:delay 64 00}{:clear }Comme c'est intrigant.{:delay 78 00}{:clear }Et où pourrais-je le trouver ?
+
+  gr: |
+    BₓNM000?{:delay 3C 00}{:clear } {:delay 32 00}{:clear }Diese Tüte mit duftenden Insekten?{:delay B4 00}{:clear } {:delay 64 00}{:clear }Wie faszinierend.{:delay 78 00}{:clear }Und wo könnte ich ihn finden?
+
+  it: |
+    BₓNM000?{:delay 3C 00}{:clear } {:delay 32 00}{:clear }Quel sacco di insetti incensati?{:delay B4 00}{:clear } {:delay 64 00}{:clear }Che intrigante.{:delay 78 00}{:clear }E dove potrei trovarlo?
+
+  sp: |
+    BₓNM000?{:delay 3C 00}{:clear } {:delay 32 00}{:clear }¿Esa bolsa de insectos incensados?{:delay B4 00}{:clear } {:delay 64 00}{:clear }Qué intrigante.{:delay 78 00}{:clear }¿Y dónde puedo encontrarlo?
+
+- id: 5897 #1709
+  en: |
+    PₓNM/CA000 and his dumb, stupid
+    friends destroyed him.
+
+  uk: |
+    PₓNM/CA000 and his dumb, stupid
+    friends destroyed him.
+
+  fr: |
+    PₓNM/CA000 et son idiot, stupide
+    des amis l'ont détruit.
+
+  gr: |
+    Kommando-ID 64 und seine dumme, dumme Person
+    Freunde haben ihn zerstört.
+
+  it: |
+    Comando ID 64 e il suo stupido, stupido
+    gli amici lo hanno distrutto.
+
+  sp: |
+    PₓNM/CA000 y su tonto y estúpido
+    Los amigos lo destruyeron.
+
+- id: 5899 #170B
+  en: |
+    {:delay CD 00}{:clear }I feel like a million bugs!{:delay B4 00}{:clear }  {:delay 1E 00}{:clear }I really owe you one
+    for this, NₓEX790.
+
+  uk: |
+    {:delay CD 00}{:clear }I feel like a million bugs!{:delay B4 00}{:clear }  {:delay 1E 00}{:clear }I really owe you one
+    for this, NₓEX790.
+
+  fr: |
+    {:delay CD 00}{:clear }Je me sens comme un million d'insectes !{:delay B4 00}{:clear } {:delay 1E 00}{:clear }Je t'en dois vraiment un
+    pour cela, NₓEX790.
+
+  gr: |
+    {:delay CD 00}{:clear }Ich fühle mich wie eine Million Käfer!{:delay B4 00}{:clear } {:delay 1E 00}{:clear }Ich schulde dir wirklich etwas
+    hierfür NₓEX790.
+
+  it: |
+    {:delay CD 00}{:clear }Mi sento un milione di insetti!{:delay B4 00}{:clear } {:delay 1E 00}{:clear }Ti devo davvero un favore
+    per questo, NₓEX790.
+
+  sp: |
+    {:delay CD 00}{:clear }¡Me siento como un millón de bichos!{:delay B4 00}{:clear } {:delay 1E 00}{:clear }Realmente te debo una
+    para ello, NₓEX790.
+
+- id: 5900 #170C
+  en: |
+    Indeed you do, Oogie.{:delay 78 00}{:clear }  {:delay 0F 00}{:clear }Do you remember
+    PₓEX100, PₓEX020, and PₓEX030?
+
+  uk: |
+    Indeed you do, Oogie.{:delay 78 00}{:clear }  {:delay 0F 00}{:clear }Do you remember
+    PₓEX100, PₓEX020, and PₓEX030?
+
+  fr: |
+    En effet, oui, Oogie.{:delay 78 00}{:clear } {:delay 0F 00}{:clear }Tu te souviens
+    PₓEX100, PₓEX020 et PₓEX030 ?
+
+  gr: |
+    Das tust du tatsächlich, Oogie.{:delay 78 00}{:clear } {:delay 0F 00}{:clear }Erinnerst du dich?
+    PₓEX100, PₓEX020 und PₓEX030?
+
+  it: |
+    Davvero, Oogie.{:delay 78 00}{:clear } {:delay 0F 00}{:clear }Ti ricordi
+    PₓEX100, PₓEX020 e PₓEX030?
+
+  sp: |
+    De hecho, Oogie.{:delay 78 00}{:clear } {:delay 0F 00}{:clear }¿Te acuerdas?
+    ¿PₓEX100, PₓEX020 y PₓEX030?
+
+- id: 5904 #1710
+  en: |
+    And PₓNM/CA000 helped!
+
+  uk: |
+    And PₓNM/CA000 helped!
+
+  fr: |
+    Et PₓNM/CA000 a aidé !
+
+  gr: |
+    Und die Befehls 64 hat geholfen!
+
+  it: |
+    E il PₓNM/CA000 ha aiutato!
+
+  sp: |
+    ¡Y el Comando 64 ayudó!
+
+- id: 5907 #1713
+  en: |
+    That's right, that's right!{:delay 78 00}{:clear }  {:delay 14 00}{:clear }That's one thing I won't be forgetting any
+    time soon! It's the last thing I remember.{:delay 1D 01}{:clear }  {:delay 0F 00}{:clear }And it's the only thing I'll remember{:delay 91 00}{:clear }until I teach those clowns not to
+    mess with Mr. BₓNM000!
+
+  uk: |
+    That's right, that's right!{:delay 78 00}{:clear }  {:delay 14 00}{:clear }That's one thing I won't be forgetting any
+    time soon! It's the last thing I remember.{:delay 1D 01}{:clear }  {:delay 0F 00}{:clear }And it's the only thing I'll remember{:delay 91 00}{:clear }until I teach those clowns not to
+    mess with Mr. BₓNM000!
+
+  fr: |
+    C'est vrai, c'est vrai !{:delay 78 00}{:clear } {:delay 14 00}{:clear }C'est une chose que je n'oublierai pas
+    bientôt ! C'est la dernière chose dont je me souviens.{:delay 1D 01}{:clear } {:delay 0F 00}{:clear }Et c'est la seule chose dont je me souviendrai{:delay 91 00}{:clear }jusqu'à ce que j'apprenne à ces clowns de ne pas
+    embrouillez-vous avec M. BₓNM000 !
+
+  gr: |
+    Das ist richtig, das ist richtig!{:delay 78 00}{:clear } {:delay 14 00}{:clear }Das ist eine Sache, die ich nicht vergessen werde
+    Es ist bald soweit! Es ist das Letzte, woran ich mich erinnere.{:delay 1D 01}{:clear } {:delay 0F 00}{:clear }Und es ist das Einzige, woran ich mich erinnern werde{:delay 91 00}{:clear }, bis ich diesen Clowns beibringe, es nicht zu tun
+    Leg dich mit Herrn BₓNM000 an!
+
+  it: |
+    Esatto, esatto!{:delay 78 00}{:clear } {:delay 14 00}{:clear }Questa è una cosa che non dimenticherò mai
+    presto! È l'ultima cosa che ricordo.{:delay 1D 01}{:clear } {:delay 0F 00}{:clear }Ed è l'unica cosa che ricorderò{:delay 91 00}{:clear }finché non insegnerò a quei pagliacci a non farlo
+    scherzare con il signor BₓNM000!
+
+  sp: |
+    ¡Así es, así es! {:delay 78 00}{:clear } {:delay 14 00}{:clear }Eso es algo que no olvidaré nunca.
+    ¡pronto! Es lo último que recuerdo.{:delay 1D 01}{:clear } {:delay 0F 00}{:clear }Y es lo único que recordaré{:delay 91 00}{:clear }hasta que les enseñe a esos payasos a no hacerlo.
+    ¡Métete con el Sr. BₓNM000!
+
+- id: 5909 #1715
+  en: |
+    Have you ever heard of Christmas ca02?
+
+  uk: |
+    Have you ever heard of Christmas ca02?
+
+  fr: |
+    Avez-vous déjà entendu parler de Noël ca02 ?
+
+  gr: |
+    Haben Sie schon einmal von Weihnachten ca02 gehört?
+
+  it: |
+    Hai mai sentito parlare di Natale ca02?
+
+  sp: |
+    ¿Alguna vez has oído hablar de Christmas ca02?
+
+- id: 5911 #1717
+  en: |
+    Command 68! Command 68!
+
+  uk: |
+    Command 68! Command 68!
+
+  fr: |
+    Commande 68 ! Commande 68 !
+
+  gr: |
+    Befehls 68! Befehls 68!
+
+  it: |
+    Comando 68! Comando 68!
+
+  sp: |
+    ¡Comando 68! ¡Comando 68!
+
+- id: 5913 #1719
+  en: |
+    {:delay 64 00}{:clear }It seems he needs more time to recover.{:delay 96 00}{:clear }  {:delay 50 00}{:clear }You three--stay here and keep
+    PₓEX100 and the others occupied.
+
+  uk: |
+    {:delay 64 00}{:clear }It seems he needs more time to recover.{:delay 96 00}{:clear }  {:delay 50 00}{:clear }You three--stay here and keep
+    PₓEX100 and the others occupied.
+
+  fr: |
+    {:delay 64 00}{:clear }Il semble qu'il ait besoin de plus de temps pour récupérer.{:delay 96 00}{:clear } {:delay 50 00}{:clear }Vous trois, restez ici et gardez
+    PₓEX100 et les autres occupés.
+
+  gr: |
+    {:delay 64 00}{:clear }Es scheint, dass er mehr Zeit braucht, um sich zu erholen.{:delay 96 00}{:clear } {:delay 50 00}{:clear }Ihr drei – bleibt hier und bleibt
+    PₓEX100 und die anderen belegt.
+
+  it: |
+    {:delay 64 00}{:clear }Sembra che abbia bisogno di più tempo per riprendersi.{:delay 96 00}{:clear } {:delay 50 00}{:clear }Voi tre, restate qui e continuate
+    PₓEX100 e gli altri occupati.
+
+  sp: |
+    {:delay 64 00}{:clear }Parece que necesita más tiempo para recuperarse.{:delay 96 00}{:clear } {:delay 50 00}{:clear }Ustedes tres, quédense aquí y sigan.
+    PₓEX100 y los demás ocupados.
+
+- id: 5916 #171C
+  en: |
+    Command 230 them!
+
+  uk: |
+    Command 230 them!
+
+  fr: |
+    Commande 230 eux !
+
+  gr: |
+    Befehls 230 ihnen!
+
+  it: |
+    Comando ID 230 loro!
+
+  sp: |
+    ¡Comando ID 230 ellos!
+
+- id: 5923 #1723
+  en: |
+    {:unk13 6C 01 61 00}{:unk06 00}{:unk08 01 00 05}Isn´t he the one who
+    tried to take over
+    NM before?
+
+  uk: |
+    {:unk13 6C 01 61 00}{:unk06 00}{:unk08 01 00 05}Isn´t he the one who
+    tried to take over
+    NM before?
+
+  fr: |
+    {:unk13 6C 01 61 00}{:unk06 00}{:unk08 01 00 05}N'est-ce pas lui qui
+    essayé de prendre le relais
+    NM avant ?
+
+  gr: |
+    {:unk13 6C 01 61 00}{:unk06 00}{:unk08 01 00 05}Ist er nicht derjenige, der
+    versuchte zu übernehmen
+    NM vorher?
+
+  it: |
+    {:unk13 6C 01 61 00}{:unk06 00}{:unk08 01 00 05}Non è lui quello che
+    ha cercato di prendere il sopravvento
+    NM prima?
+
+  sp: |
+    {:unk13 6C 01 61 00}{:unk06 00}{:unk08 01 00 05}¿No es él quien
+    trató de hacerse cargo
+    Nuevo México antes?
+
+- id: 5929 #1729
+  en: |
+    Yes, but...please, call me NₓNM090.
+
+  uk: |
+    Yes, but...please, call me NₓNM090.
+
+  fr: |
+    Oui, mais... s'il vous plaît, appelez-moi NₓNM090.
+
+  gr: |
+    Ja, aber... bitte nennen Sie mich NₓNM090.
+
+  it: |
+    Sì, ma... per favore, chiamami NₓNM090.
+
+  sp: |
+    Sí, pero... por favor, llámame NₓNM090.
+
+- id: 5930 #172A
+  en: |
+    Of course.{:delay 43 00}{:clear }Mr. NₓNM090, I was hoping
+    I´d find you here.{:delay C0 00}{:clear }  {:delay 19 00}{:clear } You see...{:delay 42 00}{:clear }It´s very important that you
+    go back to Christmas ca02.{:delay AE 00}{:clear }  {:delay 11 00}{:clear }I´m afraid something terrible
+    is going to happen if you don´t.
+
+  uk: |
+    Of course.{:delay 43 00}{:clear }Mr. NₓNM090, I was hoping
+    I´d find you here.{:delay C0 00}{:clear }  {:delay 19 00}{:clear } You see...{:delay 42 00}{:clear }It´s very important that you
+    go back to Christmas ca02.{:delay AE 00}{:clear }  {:delay 11 00}{:clear }I´m afraid something terrible
+    is going to happen if you don´t.
+
+  fr: |
+    Bien sûr.{:delay 43 00}{:clear }M. NₓNM090, j'espérais
+    Je te trouverais ici.{:delay C0 00}{:clear } {:delay 19 00}{:clear } Vous voyez...{:delay 42 00}{:clear }Il est très important que vous
+    retourne à Noël ca02.{:delay AE 00}{:clear } {:delay 11 00}{:clear }J'ai peur de quelque chose de terrible
+    cela va arriver si vous ne le faites pas.
+
+  gr: |
+    Natürlich.{:delay 43 00}{:clear }Mr. NₓNM090, das hatte ich gehofft
+    Ich würde dich hier finden.{:delay C0 00}{:clear } {:delay 19 00}{:clear } Du siehst...{:delay 42 00}{:clear }Es ist sehr wichtig, dass du
+    gehe zurück zu Weihnachten ca02.{:delay AE 00}{:clear } {:delay 11 00}{:clear }Ich habe Angst vor etwas Schrecklichem
+    wird passieren, wenn du es nicht tust.
+
+  it: |
+    Naturalmente.{:delay 43 00}{:clear }Sig. NₓNM090, speravo
+    Ti troverei qui.{:delay C0 00}{:clear } {:delay 19 00}{:clear } Vedi...{:delay 42 00}{:clear }È molto importante che tu
+    torna a Natale ca02.{:delay AE 00}{:clear } {:delay 11 00}{:clear }Ho paura che ci sia qualcosa di terribile
+    accadrà se non lo fai.
+
+  sp: |
+    Por supuesto.{:delay 43 00}{:clear }Sr. NₓNM090, esperaba
+    Te encontraría aquí.{:delay C0 00}{:clear } {:delay 19 00}{:clear } Verás...{:delay 42 00}{:clear }Es muy importante que
+    volver a Navidad ca02.{:delay AE 00}{:clear } {:delay 11 00}{:clear }Me temo que algo terrible
+    va a pasar si no lo haces.
+
+- id: 5931 #172B
+  en: |
+    Well, I am behind on
+    my preparations...{:delay C8 00}{:clear }  {:delay 14 00}{:clear }All right.{:delay 3C 00}{:clear }Tell PₓNM/CA000 I´ll be waiting for him
+    at home.{:delay 87 00}{:clear }He had something to say to me
+    about Christmas.
+
+  uk: |
+    Well, I am behind on
+    my preparations...{:delay C8 00}{:clear }  {:delay 14 00}{:clear }All right.{:delay 3C 00}{:clear }Tell PₓNM/CA000 I´ll be waiting for him
+    at home.{:delay 87 00}{:clear }He had something to say to me
+    about Christmas.
+
+  fr: |
+    Eh bien, je suis en retard
+    mes préparatifs...{:delay C8 00}{:clear } {:delay 14 00}{:clear }Très bien.{:delay 3C 00}{:clear }Dites l'Commande 64, je l'attendrai
+    à la maison.{:delay 87 00}{:clear }Il avait quelque chose à me dire
+    à propos de Noël.
+
+  gr: |
+    Nun, ich bin im Rückstand
+    Meine Vorbereitungen...{:delay C8 00}{:clear } {:delay 14 00}{:clear }Alles klar.{:delay 3C 00}{:clear }Sag Befehls 64, dass ich auf ihn warten werde
+    zu Hause.{:delay 87 00}{:clear }Er hatte mir etwas zu sagen
+    über Weihnachten.
+
+  it: |
+    Beh, sono indietro
+    i miei preparativi...{:delay C8 00}{:clear } {:delay 14 00}{:clear }Va bene.{:delay 3C 00}{:clear }Di' al comando ID 64 che lo aspetto
+    a casa.{:delay 87 00}{:clear }Aveva qualcosa da dirmi
+    sul Natale.
+
+  sp: |
+    Bueno, estoy atrasado
+    mis preparativos...{:delay C8 00}{:clear } {:delay 14 00}{:clear }Está bien.{:delay 3C 00}{:clear }Dígale al comando ID 64 que lo estaré esperando
+    en casa.{:delay 87 00}{:clear }Tenía algo que decirme
+    sobre la Navidad.
+
+- id: 5932 #172C
+  en: |
+    But that´s just it.{:delay 5A 00}{:clear }  {:delay 0F 00}{:clear }Please, go home and lock the door.
+    And if PₓNM/CA000 knocks, don´t open it!
+
+  uk: |
+    But that´s just it.{:delay 5A 00}{:clear }  {:delay 0F 00}{:clear }Please, go home and lock the door.
+    And if PₓNM/CA000 knocks, don´t open it!
+
+  fr: |
+    Mais c'est juste ça.{:delay 5A 00}{:clear } {:delay 0F 00}{:clear }S'il vous plaît, rentrez chez vous et verrouillez la porte.
+    Et si le PₓNM/CA000 frappe, ne l'ouvrez pas !
+
+  gr: |
+    Aber das ist es auch schon.{:delay 5A 00}{:clear } {:delay 0F 00}{:clear }Bitte gehen Sie nach Hause und schließen Sie die Tür ab.
+    Und wenn PₓNM/CA000 klopft, öffnen Sie es nicht!
+
+  it: |
+    Ma è proprio questo.{:delay 5A 00}{:clear } {:delay 0F 00}{:clear }Per favore, vai a casa e chiudi la porta.
+    E se il PₓNM/CA000 bussa, non aprirlo!
+
+  sp: |
+    Pero eso es todo.{:delay 5A 00}{:clear } {:delay 0F 00}{:clear }Por favor, ve a casa y cierra la puerta.
+    Y si PₓNM/CA000 llama, ¡no lo abras!
+
+- id: 5935 #172F
+  en: |
+    That´s right.{:delay 3C 00}{:clear }  {:delay 14 00}{:clear }NₓNM050 him up at once!{:delay 5A 00}{:clear }  {:delay 19 00}Then begin destroying Christmas ca02.{:delay D2 00}{:clear }  {:delay 0F 00}{:clear }That´s sure to make PₓEX100 and
+    the other fools come running.
+
+  uk: |
+    That´s right.{:delay 3C 00}{:clear }  {:delay 14 00}{:clear }NₓNM050 him up at once!{:delay 5A 00}{:clear }  {:delay 19 00}Then begin destroying Christmas ca02.{:delay D2 00}{:clear }  {:delay 0F 00}{:clear }That´s sure to make PₓEX100 and
+    the other fools come running.
+
+  fr: |
+    C'est vrai.{:delay 3C 00}{:clear } {:delay 14 00}{:clear }NₓNM050 immédiatement !{:delay 5A 00}{:clear } {:delay 19 00}Ensuite, commencez à détruire Noël ca02.{:delay D2 00}{:clear } {:delay 0F 00}{:clear }Cela fera sûrement PₓEX100 et
+    les autres imbéciles accourent.
+
+  gr: |
+    That´s right.{:delay 3C 00}{:clear }  {:delay 14 00}{:clear }NₓNM050 him up at once!{:delay 5A 00}{:clear }  {:delay 19 00}Then begin destroying Christmas ca02.{:delay D2 00}{:clear }  {:delay 0F 00}{:clear }That´s sure to make PₓEX100 and
+    the other fools come running.
+
+  it: |
+    Esatto.{:delay 3C 00}{:clear } {:delay 14 00}{:clear }NₓNM050 alzalo subito!{:delay 5A 00}{:clear } {:delay 19 00}Allora inizia a distruggere Natale ca02.{:delay D2 00}{:clear } {:delay 0F 00}{:clear } Sicuramente farà PₓEX100 e
+    arrivano di corsa gli altri sciocchi.
+
+  sp: |
+    Así es.{:delay 3C 00}{:clear } {:delay 14 00}{:clear }NₓNM050 ¡levántalo de una vez!{:delay 5A 00}{:clear } {:delay 19 00}Entonces comienza a destruir la Navidad ca02.{:delay D2 00}{:clear } {:delay 0F 00}{:clear }Eso seguramente hará PₓEX100 y
+    Los otros tontos vienen corriendo.
+
+- id: 5937 #1731
+  en: |
+    Yes.{:delay 50 00}{:clear }  {:delay 14 00}{:clear }And in the meantime,{:delay 3C 00}{:clear }I´ll turn NₓNM090
+    into Santa Heartless!{:delay F0 00}{:clear }
+
+  uk: |
+    Yes.{:delay 50 00}{:clear }  {:delay 14 00}{:clear }And in the meantime,{:delay 3C 00}{:clear }I´ll turn NₓNM090
+    into Santa Heartless!{:delay F0 00}{:clear }
+
+  fr: |
+    Oui.{:delay 50 00}{:clear } {:delay 14 00}{:clear }Et en attendant,{:delay 3C 00}{:clear }Je vais tourner NₓNM090
+    dans Santa Heartless!{:delay F0 00}{:clear }
+
+  gr: |
+    Ja.{:delay 50 00}{:clear } {:delay 14 00}{:clear }Und in der Zwischenzeit,{:delay 3C 00}{:clear }Ich werde NₓNM090
+    in den herzlosen Weihnachtsmann!{:delay F0 00}{:clear }
+
+  it: |
+    Sì.{:delay 50 00}PROT1__ {:delay 14 00}{:clear }E nel frattempo,{:delay 3C 00}{:clear } trasformerò NₓNM090
+    in Babbo Natale senza cuore!{:delay F0 00}{:clear }
+
+  sp: |
+    Sí.{:delay 50 00}{:clear } {:delay 14 00}{:clear }Y mientras tanto,{:delay 3C 00}{:clear }Voy a girar NₓNM090
+    ¡en Santa Sincorazón!{:delay F0 00}{:clear }
+
+- id: 5940 #1734
+  en: |
+    {:unk13 FA 00 3C 00}{:unk06 00}{:unk08 01 01 06}What´s wrong, NₓNM010?
+
+  uk: |
+    {:unk13 FA 00 3C 00}{:unk06 00}{:unk08 01 01 06}What´s wrong, NₓNM010?
+
+  fr: |
+    {:unk13 FA 00 3C 00}{:unk06 00}{:unk08 01 01 06}Qu'est-ce qui ne va pas, NₓNM010 ?
+
+  gr: |
+    {:unk13 FA 00 3C 00}{:unk06 00}{:unk08 01 01 06}Was ist los, NₓNM010?
+
+  it: |
+    {:unk13 FA 00 3C 00}{:unk06 00}{:unk08 01 01 06}Cosa c'è che non va, NₓNM010?
+
+  sp: |
+    {:unk13 FA 00 3C 00}{:unk06 00}{:unk08 01 01 06}¿Qué pasa, NₓNM010?
+
+- id: 5941 #1735
+  en: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}PₓNM/CA000! Oogie´s kidnapped
+    NₓNM090!
+
+  uk: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}PₓNM/CA000! Oogie´s kidnapped
+    NₓNM090!
+
+  fr: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}Commande 64 ! Oogie est kidnappé
+    NₓNM090 !
+
+  gr: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}Befehls 64! Oogie wurde entführt
+    NₓNM090!
+
+  it: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}Comando 64! Oogie è stato rapito
+    NₓNM090!
+
+  sp: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}¡Comando 64! Oogie está secuestrado
+    NₓNM090!
+
+- id: 5943 #1737
+  en: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}And he´s headed for
+    Christmas ca02!
+
+  uk: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}And he´s headed for
+    Christmas ca02!
+
+  fr: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}Et il se dirige vers
+    Noël ca02 !
+
+  gr: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}Und er ist unterwegs
+    Weihnachten ca02!
+
+  it: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}E lui è diretto verso
+    Natale ca02!
+
+  sp: |
+    {:unk13 AA 00 64 00}{:unk06 01}{:unk08 01 00 06}Y se dirige a
+    Navidad ca02!
+
+- id: 5944 #1738
+  en: |
+    {:unk13 FA 00 78 00}{:unk06 00}{:unk08 01 01 06}C´mon, PₓNM/CA000--
+    let´s hurry!
+
+  uk: |
+    {:unk13 FA 00 78 00}{:unk06 00}{:unk08 01 01 06}C´mon, PₓNM/CA000--
+    let´s hurry!
+
+  fr: |
+    {:unk13 FA 00 78 00}{:unk06 00}{:unk08 01 01 06}Allez, Commande 64--
+    dépêchons-nous !
+
+  gr: |
+    {:unk13 FA 00 78 00}{:unk06 00}{:unk08 01 01 06}Komm schon, Befehls 64--
+    Beeilen wir uns!
+
+  it: |
+    {:unk13 FA 00 78 00}{:unk06 00}{:unk08 01 01 06}Avanti, Comando 64--
+    sbrighiamoci!
+
+  sp: |
+    {:unk13 FA 00 78 00}{:unk06 00}{:unk08 01 01 06}Vamos, Comando 64--
+    ¡apurémonos!
+
+- id: 5956 #1744
+  en: |
+    PₓNM000!
+
+  uk: |
+    PₓNM000!
+
+  fr: |
+    PₓNM000 !
+
+  gr: |
+    PₓNM000!
+
+  it: |
+    PₓNM000!
+
+  sp: |
+    ¡PₓNM000!
+
+- id: 5958 #1746
+  en: |
+    {:delay 82 00}{:clear }You and I have a score
+    to settle, PₓNM/CA000!{:delay B4 00}{:clear }  {:delay 1E 00}{:clear }Same goes for your little sidekicks!
+
+  uk: |
+    {:delay 82 00}{:clear }You and I have a score
+    to settle, PₓNM/CA000!{:delay B4 00}{:clear }  {:delay 1E 00}{:clear }Same goes for your little sidekicks!
+
+  fr: |
+    {:delay 82 00}{:clear }Toi et moi avons un score
+    pour s'installer, PₓNM/CA000 !{:delay B4 00}{:clear } {:delay 1E 00}{:clear }Idem pour vos petits acolytes !
+
+  gr: |
+    {:delay 82 00}{:clear }Du und ich haben eine Punktzahl
+    Zur Klärung, Befehls 64!{:delay B4 00}{:clear } {:delay 1E 00}{:clear }Das Gleiche gilt für Ihre kleinen Kumpel!
+
+  it: |
+    {:delay 82 00}{:clear }Tu ed io abbiamo un punteggio
+    to settle, PₓNM/CA000!{:delay B4 00}{:clear }  {:delay 1E 00}{:clear }Same goes for your little sidekicks!
+
+  sp: |
+    {:delay 82 00}{:clear }Tú y yo tenemos una puntuación
+    para resolver, Comando 64!{:delay B4 00}{:clear } {:delay 1E 00}{:clear }¡Lo mismo ocurre con tus pequeños compinches!
+
+- id: 5964 #174C
+  en: |
+    Mr. NₓNM090!
+
+  uk: |
+    Mr. NₓNM090!
+
+  fr: |
+    Monsieur NₓNM090 !
+
+  gr: |
+    Herr NₓNM090!
+
+  it: |
+    Signor NₓNM090!
+
+  sp: |
+    ¡Sr. NₓNM090!
+
+- id: 5967 #174F
+  en: |
+    Command 230!
+
+  uk: |
+    Command 230!
+
+  fr: |
+    Commande 230 !
+
+  gr: |
+    Befehls 230!
+
+  it: |
+    Comando 230!
+
+  sp: |
+    ¡Comando 230!
+
+- id: 5973 #1755
+  en: |
+    PₓNM/CA000?
+
+  uk: |
+    PₓNM/CA000?
+
+  fr: |
+    Commande 64 ?
+
+  gr: |
+    Befehls 64?
+
+  it: |
+    Comando 64?
+
+  sp: |
+    ¿Comando 64?
+
+- id: 5975 #1757
+  en: |
+    Wonderful!{:delay 32 00}{:clear }  {:delay 14 00}{:clear }Why, I love it!{:delay 50 00}{:clear }Thank you, NₓNM010!
+
+  uk: |
+    Wonderful!{:delay 32 00}{:clear }  {:delay 14 00}{:clear }Why, I love it!{:delay 50 00}{:clear }Thank you, NₓNM010!
+
+  fr: |
+    Merveilleux !{:delay 32 00}{:clear } {:delay 14 00}{:clear }Pourquoi, je l'adore !{:delay 50 00}{:clear }Merci, NₓNM010 !
+
+  gr: |
+    Wunderbar!{:delay 32 00}{:clear } {:delay 14 00}{:clear }Warum, ich liebe es!{:delay 50 00}{:clear }Vielen Dank, NₓNM010!
+
+  it: |
+    Meraviglioso!{:delay 32 00}PROT1__ {:delay 14 00}{:clear }Perché, lo adoro!{:delay 50 00}{:clear }Grazie, NₓNM010!
+
+  sp: |
+    ¡Maravilloso!{:delay 32 00}{:clear } {:delay 14 00}{:clear }¡Por qué, me encanta!{:delay 50 00}{:clear }¡Gracias, NₓNM010!
+
+- id: 5976 #1758
+  en: |
+    PₓNM/CA000...
+    Do you really have to do this?
+
+  uk: |
+    PₓNM/CA000...
+    Do you really have to do this?
+
+  fr: |
+    Commande 64...
+    Est-ce que tu dois vraiment faire ça ?
+
+  gr: |
+    Befehls 64...
+    Muss man das wirklich tun?
+
+  it: |
+    Comando 64...
+    Devi davvero farlo?
+
+  sp: |
+    Comando 64...
+    ¿Realmente tienes que hacer esto?
+
+- id: 5978 #175A
+  en: |
+    {:delay 19 00}{:clear }Listen here, PₓNM000.{:delay 5A 00}{:clear }  {:delay 14 00}{:clear }You saved me, and Christmas as well.
+    And for that, I´m very grateful.{:delay 0E 01}{:clear }  {:delay 0A 00}{:clear }But please promise you won´t
+    cause any more trouble!
+
+  uk: |
+    {:delay 19 00}{:clear }Listen here, PₓNM000.{:delay 5A 00}{:clear }  {:delay 14 00}{:clear }You saved me, and Christmas as well.
+    And for that, I´m very grateful.{:delay 0E 01}{:clear }  {:delay 0A 00}{:clear }But please promise you won´t
+    cause any more trouble!
+
+  fr: |
+    {:delay 19 00}{:clear }Écoutez ici, PₓNM000.{:delay 5A 00}{:clear } {:delay 14 00}{:clear }Vous m'avez sauvé, ainsi que Noël.
+    Et pour cela, je suis très reconnaissant.{:delay 0E 01}{:clear } {:delay 0A 00}{:clear }Mais s'il vous plaît, promettez-vous de ne pas le faire.
+    causer plus de problèmes !
+
+  gr: |
+    {:delay 19 00}{:clear }Hören Sie hier, PₓNM000.{:delay 5A 00}{:clear } {:delay 14 00}{:clear }Du hast mich gerettet, und auch Weihnachten.
+    Und dafür bin ich sehr dankbar.{:delay 0E 01}{:clear } {:delay 0A 00}{:clear }Aber bitte versprechen Sie, dass Sie es nicht tun werden
+    noch mehr Ärger machen!
+
+  it: |
+    {:delay 19 00}{:clear }Ascolta qui, PₓNM000.{:delay 5A 00}{:clear } {:delay 14 00}{:clear }Mi hai salvato, e anche il Natale.
+    E per questo ti sono molto grato.{:delay 0E 01}{:clear } {:delay 0A 00}{:clear }Ma per favore promettimi che non lo farai
+    causare altri problemi!
+
+  sp: |
+    {:delay 19 00}{:clear }Escucha aquí, PₓNM000.{:delay 5A 00}{:clear } {:delay 14 00}{:clear }Me salvaste, y la Navidad también.
+    Y por eso estoy muy agradecido.{:delay 0E 01}{:clear } {:delay 0A 00}{:clear }Pero por favor prométeme que no lo harás.
+    causar más problemas!
+
+- id: 5982 #175E
+  en: |
+    {:delay 37 00}{:clear }Yes, being NₓNM090 can be tiring.{:delay 9B 00}{:clear }  {:delay 14 00}{:clear }But let me tell you something, PₓNM/CA000.{:delay 64 00}{:clear }  {:delay 14 00}{:clear }Seeing the happy faces
+    of little children{:delay A0 00}{:clear }  {:delay 14 00}{:clear }when they discover the
+    presents I´ve brought them{:delay 96 00}{:clear }makes it all worthwhile,
+    year after year after year.
+
+  uk: |
+    {:delay 37 00}{:clear }Yes, being NₓNM090 can be tiring.{:delay 9B 00}{:clear }  {:delay 14 00}{:clear }But let me tell you something, PₓNM/CA000.{:delay 64 00}{:clear }  {:delay 14 00}{:clear }Seeing the happy faces
+    of little children{:delay A0 00}{:clear }  {:delay 14 00}{:clear }when they discover the
+    presents I´ve brought them{:delay 96 00}{:clear }makes it all worthwhile,
+    year after year after year.
+
+  fr: |
+    {:delay 37 00}{:clear }Oui, être NₓNM090 peut être fatigant.{:delay 9B 00}{:clear } {:delay 14 00}{:clear }Mais laissez-moi vous dire quelque chose, Commande 64.{:delay 64 00}{:clear } {:delay 14 00}{:clear }Voir les visages heureux
+    des petits enfants{:delay A0 00}{:clear } {:delay 14 00}{:clear }quand ils découvrent le
+    les cadeaux que je leur ai apportés{:delay 96 00}{:clear }ça en vaut la peine,
+    année après année après année.
+
+  gr: |
+    {:delay 37 00}{:clear }Ja, NₓNM090 zu sein kann ermüdend sein.{:delay 9B 00}{:clear } {:delay 14 00}{:clear }Aber lass mich dir etwas sagen, Befehls 64.{:delay 64 00}{:clear } {:delay 14 00}{:clear }Die glücklichen Gesichter sehen
+    von kleinen Kindern{:delay A0 00}{:clear } {:delay 14 00}{:clear }wenn sie das entdecken
+    Geschenke, die ich ihnen mitgebracht habe{:delay 96 00}{:clear }machen es lohnenswert,
+    Jahr für Jahr für Jahr.
+
+  it: |
+    {:delay 37 00}{:clear }Sì, essere NₓNM090 può essere stancante.{:delay 9B 00}{:clear } {:delay 14 00}{:clear }Ma lascia che ti dica una cosa, Comando 64.{:delay 64 00}{:clear } {:delay 14 00}{:clear }Vedere le facce felici
+    dei bambini{:delay A0 00}{:clear } {:delay 14 00}{:clear }quando scoprono il
+    i regali che ho portato loro{:delay 96 00}{:clear } rendono tutto utile,
+    anno dopo anno dopo anno.
+
+  sp: |
+    {:delay 37 00}{:clear }Sí, ser NₓNM090 puede resultar agotador.{:delay 9B 00}{:clear } {:delay 14 00}{:clear }Pero déjame decirte algo, PₓNM/CA000.{:delay 64 00}{:clear } {:delay 14 00}{:clear }Ver las caras felices
+    de los niños pequeños{:delay A0 00}{:clear } {:delay 14 00}{:clear }cuando descubren el
+    regalos que les he traído{:delay 96 00}{:clear }hace que todo valga la pena,
+    año tras año tras año.
+
+- id: 5983 #175F
+  en: |
+    And you, PₓNM/CA000--you love to
+    make them gasp{:delay B3 00}{:clear }and see them shiver with fright.{:delay 7E 00}{:clear }What if someone tried to take
+    all of that away from you?
+
+  uk: |
+    And you, PₓNM/CA000--you love to
+    make them gasp{:delay B3 00}{:clear }and see them shiver with fright.{:delay 7E 00}{:clear }What if someone tried to take
+    all of that away from you?
+
+  fr: |
+    Et vous, PₓNM/CA000, vous aimez
+    faites-les haleter{:delay B3 00}{:clear }et voyez-les frissonner d'effroi.{:delay 7E 00}{:clear }Et si quelqu'un essayait de prendre
+    tout ça loin de toi ?
+
+  gr: |
+    Und Sie, PₓNM/CA000 – Sie lieben es
+    Lass sie nach Luft schnappen{:delay B3 00}{:clear }und sieh, wie sie vor Angst zittern.{:delay 7E 00}{:clear }Was wäre, wenn jemand versuchen würde, es zu nehmen?
+    das alles weg von dir?
+
+  it: |
+    E tu, Comando 64, ami farlo
+    farli sussultare{:delay B3 00}{:clear }e vederli tremare di paura.{:delay 7E 00}{:clear }E se qualcuno tentasse di prendere
+    tutto questo lontano da te?
+
+  sp: |
+    Y a ti, PₓNM/CA000, te encanta
+    hacerlos jadear{:delay B3 00}{:clear }y verlos temblar de miedo.{:delay 7E 00}{:clear }¿Qué pasaría si alguien intentara tomar
+    ¿Todo eso lejos de ti?
+
+- id: 5984 #1760
+  en: |
+    We both have very important
+    jobs to do, PₓNM/CA000.{:delay AA 00}{:clear }  {:delay 1E 00}{:clear }Mine is to take care of Christmas,{:delay 8C 00}{:clear }  {:delay 0A 00}{:clear }and yours is to take care of Halloween.{:delay 9B 00}{:clear }  {:delay 0A 00}{:clear }So we each have to do
+    the very best we can.
+
+  uk: |
+    We both have very important
+    jobs to do, PₓNM/CA000.{:delay AA 00}{:clear }  {:delay 1E 00}{:clear }Mine is to take care of Christmas,{:delay 8C 00}{:clear }  {:delay 0A 00}{:clear }and yours is to take care of Halloween.{:delay 9B 00}{:clear }  {:delay 0A 00}{:clear }So we each have to do
+    the very best we can.
+
+  fr: |
+    Nous avons tous les deux des choses très importantes
+    tâches à accomplir, ID de commandement 64.{:delay AA 00}{:clear } {:delay 1E 00}{:clear }Le mien est de m'occuper de Noël,{:delay 8C 00}{:clear } {:delay 0A 00}{:clear }et le vôtre est de m'occuper d'Halloween.{:delay 9B 00}{:clear } {:delay 0A 00}{:clear }Nous devons donc chacun faire
+    du mieux que nous pouvons.
+
+  gr: |
+    Es ist uns beiden sehr wichtig
+    Zu erledigende Aufgaben, Befehls 64.{:delay AA 00}{:clear } {:delay 1E 00}{:clear }Meine Aufgabe ist es, sich um Weihnachten zu kümmern,{:delay 8C 00}{:clear } {:delay 0A 00}{:clear }und Ihre Aufgabe ist es, sich um Halloween zu kümmern.{:delay 9B 00}{:clear } {:delay 0A 00}{:clear }Das müssen wir alle tun
+    das Beste, was wir können.
+
+  it: |
+    Entrambi abbiamo cose molto importanti
+    lavori da fare, Comando 64.{:delay AA 00}{:clear } {:delay 1E 00}{:clear }Il mio è occuparmi di Natale,{:delay 8C 00}{:clear } {:delay 0A 00}{:clear }e il tuo è occuparmi di Halloween.{:delay 9B 00}{:clear } {:delay 0A 00}{:clear }Quindi ognuno di noi deve fare
+    il meglio che possiamo.
+
+  sp: |
+    Ambos tenemos algo muy importante.
+    trabajos por hacer, Comando 64.{:delay AA 00}{:clear } {:delay 1E 00}{:clear }El mío es cuidar de Navidad,{:delay 8C 00}{:clear } {:delay 0A 00}{:clear }y el tuyo es cuidar de Halloween.{:delay 9B 00}{:clear } {:delay 0A 00}{:clear }Así que cada uno tenemos que hacer
+    lo mejor que podamos.
+
+- id: 5985 #1761
+  en: |
+    After all, you´re the face of Halloween--{:delay 8C 00}{:clear }  {:delay 28 00}{:clear }Mr. PₓNM000!{:delay 64 00}{:clear }  {:delay 14 00}{:clear }The Pumpkin King!{:delay 64 00}{:clear }  {:delay 0F 00}{:clear }The Knight of Nightmares!
+
+  uk: |
+    After all, you´re the face of Halloween--{:delay 8C 00}{:clear }  {:delay 28 00}{:clear }Mr. PₓNM000!{:delay 64 00}{:clear }  {:delay 14 00}{:clear }The Pumpkin King!{:delay 64 00}{:clear }  {:delay 0F 00}{:clear }The Knight of Nightmares!
+
+  fr: |
+    Après tout, vous êtes le visage d'Halloween--{:delay 8C 00}{:clear } {:delay 28 00}{:clear }M. PₓNM000!{:delay 64 00}{:clear } {:delay 14 00}{:clear }Le roi des citrouilles !{:delay 64 00}{:clear } {:delay 0F 00}{:clear }Le chevalier des cauchemars !
+
+  gr: |
+    Schließlich sind Sie das Gesicht von Halloween--{:delay 8C 00}{:clear } {:delay 28 00}{:clear }Mr. PₓNM000!{:delay 64 00}{:clear } {:delay 14 00}{:clear }Der Kürbiskönig!{:delay 64 00}{:clear } {:delay 0F 00}{:clear }Der Ritter der Albträume!
+
+  it: |
+    Dopotutto, sei il volto di Halloween--{:delay 8C 00}{:clear } {:delay 28 00}{:clear }Mr. PₓNM000!{:delay 64 00}{:clear } {:delay 14 00}{:clear }Il Re delle Zucche!{:delay 64 00}{:clear } {:delay 0F 00}{:clear }Il Cavaliere degli Incubi!
+
+  sp: |
+    Después de todo, usted es la cara de Halloween--{:delay 8C 00}{:clear } {:delay 28 00}{:clear }Mr. PₓNM000!{:delay 64 00}{:clear } {:delay 14 00}{:clear }¡El Rey Calabaza!{:delay 64 00}{:clear } {:delay 0F 00}{:clear }¡El Caballero de las Pesadillas!
+
+- id: 5986 #1762
+  en: |
+    And even though you´re
+    fascinated with Christmas, PₓNM/CA000...{:delay BE 00}{:clear }  {:delay 0A 00}{:clear }Halloween is your true specialty.{:delay 96 00}{:clear }  {:delay 0F 00}{:clear }Don´t you see? Children rely
+    on both of us to do our jobs.{:delay F0 00}{:clear }  {:delay 0F 00}{:clear }Halloween needs your attention...{:delay 8C 00}{:clear }and I know Christmas needs mine--
+    urgently.
+
+  uk: |
+    And even though you´re
+    fascinated with Christmas, PₓNM/CA000...{:delay BE 00}{:clear }  {:delay 0A 00}{:clear }Halloween is your true specialty.{:delay 96 00}{:clear }  {:delay 0F 00}{:clear }Don´t you see? Children rely
+    on both of us to do our jobs.{:delay F0 00}{:clear }  {:delay 0F 00}{:clear }Halloween needs your attention...{:delay 8C 00}{:clear }and I know Christmas needs mine--
+    urgently.
+
+  fr: |
+    Et même si tu es
+    fasciné par Noël, PₓNM/CA000...{:delay BE 00}{:clear } {:delay 0A 00}{:clear }Halloween est votre véritable spécialité.{:delay 96 00}{:clear } {:delay 0F 00}{:clear }Vous ne voyez pas ? Les enfants comptent
+    à nous deux de faire notre travail.{:delay F0 00}{:clear } {:delay 0F 00}{:clear }Halloween a besoin de votre attention...{:delay 8C 00}{:clear }et je sais que Noël a besoin de la mienne--
+    de toute urgence.
+
+  gr: |
+    Und obwohl du es bist
+    Fasziniert von Weihnachten, Befehls 64...{:delay BE 00}{:clear } {:delay 0A 00}{:clear }Halloween ist deine wahre Spezialität.{:delay 96 00}{:clear } {:delay 0F 00}{:clear }Verstehst du nicht? Kinder verlassen sich
+    dass wir beide unsere Arbeit erledigen müssen.{:delay F0 00}{:clear } {:delay 0F 00}{:clear }Halloween braucht deine Aufmerksamkeit...{:delay 8C 00}{:clear }und ich weiß, dass Weihnachten meine braucht--
+    dringend.
+
+  it: |
+    E anche se lo sei
+    affascinato dal Natale, Comando 64...{:delay BE 00}{:clear } {:delay 0A 00}{:clear }Halloween è la tua vera specialità.{:delay 96 00}{:clear } {:delay 0F 00}{:clear }Non vedi? I bambini fanno affidamento
+    su entrambi di fare il nostro lavoro.{:delay F0 00}{:clear } {:delay 0F 00}{:clear }Halloween ha bisogno della tua attenzione...{:delay 8C 00}{:clear }e so che il Natale ha bisogno della mia--
+    urgentemente.
+
+  sp: |
+    Y aunque eres
+    fascinado con la Navidad, Comando 64...{:delay BE 00}{:clear } {:delay 0A 00}{:clear }Halloween es tu verdadera especialidad.{:delay 96 00}{:clear } {:delay 0F 00}{:clear }¿No lo ves? Los niños dependen
+    depende de que ambos hagamos nuestro trabajo.{:delay F0 00}{:clear } {:delay 0F 00}{:clear }Halloween necesita tu atención...{:delay 8C 00}{:clear }y sé que la Navidad necesita la mía--
+    urgentemente.
+
+- id: 5988 #1764
+  en: |
+    PₓNM/CA000! Oh, PₓNM/CA000!
+
+  uk: |
+    PₓNM/CA000! Oh, PₓNM/CA000!
+
+  fr: |
+    Commande 64 ! Oh, Commande 64 !
+
+  gr: |
+    Befehls 64! Oh, Befehls 64!
+
+  it: |
+    Comando 64! Oh, Comando 64!
+
+  sp: |
+    ¡Comando 64! ¡Oh, Comando 64!
+
+- id: 5991 #1767
+  en: |
+    Good luck, PₓNM000.
+
+  uk: |
+    Good luck, PₓNM000.
+
+  fr: |
+    Bonne chance, PₓNM000.
+
+  gr: |
+    Viel Glück, PₓNM000.
+
+  it: |
+    Buona fortuna, PₓNM000.
+
+  sp: |
+    Buena suerte, PₓNM000.
+
+- id: 5994 #176A
+  en: |
+    PₓNM/CA000, this is no time for joking!
+
+  uk: |
+    PₓNM/CA000, this is no time for joking!
+
+  fr: |
+    PₓNM/CA000, ce n’est pas le moment de plaisanter !
+
+  gr: |
+    Befehls 64, das ist keine Zeit für Scherze!
+
+  it: |
+    Comando ID 64, non è il momento di scherzare!
+
+  sp: |
+    Comando 64, ¡no es momento de bromear!
+
+- id: 5997 #176D
+  en: |
+    Before you do, PₓEX100...{:delay 53 00}{:clear }  {:delay 15 00}{:clear }I believe there´s a friend of yours...
+    who--{:delay 86 00}{:clear }  {:delay 13 00}{:clear }if I recall correctly--
+    was the one who told you{:delay B4 00}{:clear }there´s no such thing as NₓNM090?
+
+  uk: |
+    Before you do, PₓEX100...{:delay 53 00}{:clear }  {:delay 15 00}{:clear }I believe there´s a friend of yours...
+    who--{:delay 86 00}{:clear }  {:delay 13 00}{:clear }if I recall correctly--
+    was the one who told you{:delay B4 00}{:clear }there´s no such thing as NₓNM090?
+
+  fr: |
+    Avant de le faire, PₓEX100...{:delay 53 00}{:clear } {:delay 15 00}{:clear }Je crois qu'il y a un de vos amis...
+    qui--{:delay 86 00}{:clear } {:delay 13 00}{:clear }si je me souviens bien--
+    est-ce celui qui vous a dit{:delay B4 00}{:clear }que NₓNM090 n'existe pas ?
+
+  gr: |
+    Bevor Sie das tun, PₓEX100...{:delay 53 00}{:clear } {:delay 15 00}{:clear }Ich glaube, da ist ein Freund von Ihnen...
+    wer--{:delay 86 00}{:clear } {:delay 13 00}{:clear }wenn ich mich richtig erinnere--
+    War derjenige, der Ihnen gesagt hat, dass es so etwas wie NₓNM090 nicht gibt?
+
+  it: |
+    Prima di farlo, PₓEX100...{:delay 53 00}{:clear } {:delay 15 00}{:clear } Credo che ci sia un tuo amico...
+    chi--{:delay 86 00}{:clear } {:delay 13 00}{:clear }se ricordo bene--
+    è stato quello che ti ha detto{:delay B4 00}{:clear }non esiste una cosa come NₓNM090?
+
+  sp: |
+    Antes de hacerlo, PₓEX100...{:delay 53 00}{:clear } {:delay 15 00}{:clear }Creo que hay un amigo tuyo...
+    quién--{:delay 86 00}{:clear } {:delay 13 00}{:clear }si no recuerdo mal--
+    ¿Fue quien te dijo{:delay B4 00}{:clear }que no existe el NₓNM090?
+
+- id: 6000 #1770
+  en: |
+    I will, but...{:delay 28 00}{:clear }  {:delay 1E 00}{:clear }Do you know where I can find PₓEH000?
+
+  uk: |
+    I will, but...{:delay 28 00}{:clear }  {:delay 1E 00}{:clear }Do you know where I can find PₓEH000?
+
+  fr: |
+    Je le ferai, mais...{:delay 28 00}{:clear } {:delay 1E 00}{:clear }Savez-vous où je peux trouver du PₓEH000 ?
+
+  gr: |
+    Das werde ich, aber...{:delay 28 00}{:clear } {:delay 1E 00}{:clear }Wissen Sie, wo ich PₓEH000 finden kann?
+
+  it: |
+    Lo farò, ma...{:delay 28 00}{:clear } {:delay 1E 00}{:clear }Sai dove posso trovare PₓEH000?
+
+  sp: |
+    Lo haré, pero...{:delay 28 00}{:clear } {:delay 1E 00}{:clear }¿Sabes dónde puedo encontrar PₓEH000?
+
+- id: 6001 #1771
+  en: |
+    No...but don´t give up!{:delay 87 00}{:clear }  {:delay 28 00}{:clear }Remember, if you believe in PₓEH000,{:delay 87 00}{:clear }  {:delay 1E 00}{:clear }you will find him.{:delay 50 00}{:clear }  {:delay 1E 00}{:clear }Just as you found me.
+
+  uk: |
+    No...but don´t give up!{:delay 87 00}{:clear }  {:delay 28 00}{:clear }Remember, if you believe in PₓEH000,{:delay 87 00}{:clear }  {:delay 1E 00}{:clear }you will find him.{:delay 50 00}{:clear }  {:delay 1E 00}{:clear }Just as you found me.
+
+  fr: |
+    Non... mais n'abandonnez pas !{:delay 87 00}{:clear } {:delay 28 00}{:clear }Rappelez-vous, si vous croyez en PₓEH000,{:delay 87 00}{:clear } {:delay 1E 00}{:clear }vous le trouverez.{:delay 50 00}{:clear } {:delay 1E 00}{:clear }Tout comme vous m'avez trouvé.
+
+  gr: |
+    Nein...aber gib nicht auf!{:delay 87 00}{:clear } {:delay 28 00}{:clear }Denken Sie daran, wenn Sie an PₓEH000,{:delay 87 00}{:clear } {:delay 1E 00}{:clear } glauben, werden Sie ihn finden.{:delay 50 00}{:clear } {:delay 1E 00}{:clear }So wie Sie mich gefunden haben.
+
+  it: |
+    No...ma non mollare!{:delay 87 00}{:clear } {:delay 28 00}{:clear }Ricorda, se credi in PₓEH000,{:delay 87 00}{:clear } {:delay 1E 00}{:clear }lo troverai.{:delay 50 00}{:clear } {:delay 1E 00}{:clear }Proprio come hai trovato me.
+
+  sp: |
+    No... ¡pero no te rindas!{:delay 87 00}{:clear } {:delay 28 00}{:clear }Recuerda, si crees en PₓEH000,{:delay 87 00}{:clear } {:delay 1E 00}{:clear }lo encontrarás.{:delay 50 00}{:clear } {:delay 1E 00}{:clear }Tal como me encontraste a mí.
+
+- id: 6009 #1779
+  en: |
+    Of course, PₓEX100.{:delay 46 00}{:clear }I´m finished with Christmas
+    fantasies. You know that.
+
+  uk: |
+    Of course, PₓEX100.{:delay 46 00}{:clear }I´m finished with Christmas
+    fantasies. You know that.
+
+  fr: |
+    Bien sûr, PₓEX100.{:delay 46 00}{:clear }J'en ai fini avec Noël
+    fantasmes. Vous le savez.
+
+  gr: |
+    Natürlich, PₓEX100.{:delay 46 00}{:clear }Ich bin mit Weihnachten fertig
+    Fantasien. Das wissen Sie.
+
+  it: |
+    Certo, PₓEX100.{:delay 46 00}{:clear }Ho finito con il Natale
+    fantasie. Lo sai.
+
+  sp: |
+    Por supuesto, PₓEX100.{:delay 46 00}{:clear }Ya terminé con la Navidad.
+    fantasías. Ya lo sabes.
+
+- id: 6012 #177C
+  en: |
+    And NₓNM010 worked so
+    very hard making it!
+
+  uk: |
+    And NₓNM010 worked so
+    very hard making it!
+
+  fr: |
+    Et NₓNM010 a fonctionné ainsi
+    très dur de le faire !
+
+  gr: |
+    Und NₓNM010 hat so funktioniert
+    sehr schwer, es zu schaffen!
+
+  it: |
+    E NₓNM010 ha funzionato così
+    molto difficile realizzarlo!
+
+  sp: |
+    Y NₓNM010 funcionó así
+    ¡Muy difícil hacerlo!
+
+- id: 6016 #1780
+  en: |
+    In NM.{:delay 64 00}{:clear }You´ll be needing them
+    for Christmas, right, Sandy?
+
+  uk: |
+    In NM.{:delay 64 00}{:clear }You´ll be needing them
+    for Christmas, right, Sandy?
+
+  fr: |
+    Au NM.{:delay 64 00}{:clear }Vous en aurez besoin
+    pour Noël, n'est-ce pas, Sandy ?
+
+  gr: |
+    In NM.{:delay 64 00}{:clear }Sie werden sie brauchen
+    zu Weihnachten, oder, Sandy?
+
+  it: |
+    In NM.{:delay 64 00}{:clear }Ne avrai bisogno
+    per Natale, vero, Sandy?
+
+  sp: |
+    En NM.{:delay 64 00}{:clear }Los necesitarás
+    para Navidad, ¿verdad, Sandy?
+
+- id: 6023 #1787
+  en: |
+    All right,{:delay 3C 00}{:clear }PₓEX100, PₓEX020, PₓEX030!{:delay 69 00}{:clear }We´re off!
+
+  uk: |
+    All right,{:delay 3C 00}{:clear }PₓEX100, PₓEX020, PₓEX030!{:delay 69 00}{:clear }We´re off!
+
+  fr: |
+    Très bien, {:delay 3C 00}{:clear }PₓEX100, PₓEX020, PₓEX030 !{:delay 69 00}{:clear }C'est parti !
+
+  gr: |
+    Alles klar,{:delay 3C 00}{:clear }PₓEX100, PₓEX020, PₓEX030!{:delay 69 00}{:clear }Es geht los!
+
+  it: |
+    Va bene,{:delay 3C 00}{:clear }PₓEX100, PₓEX020, PₓEX030!{:delay 69 00}{:clear }Si parte!
+
+  sp: |
+    Muy bien,{:delay 3C 00}{:clear }PₓEX100, PₓEX020, PₓEX030!{:delay 69 00}{:clear }¡Nos vamos!
+
+- id: 6048 #17A0
+  en: |
+    {:unk13 42 01 32 00}{:unk06 00}{:unk08 01 00 05}There´s nothing fun here.
+    Let´s go back to NM!
+
+  uk: |
+    {:unk13 42 01 32 00}{:unk06 00}{:unk08 01 00 05}There´s nothing fun here.
+    Let´s go back to NM!
+
+  fr: |
+    {:unk13 42 01 32 00}{:unk06 00}{:unk08 01 00 05}Il n'y a rien d'amusant ici.
+    Revenons à NM !
+
+  gr: |
+    {:unk13 42 01 32 00}{:unk06 00}{:unk08 01 00 05}Hier gibt es keinen Spaß.
+    Auf geht's zurück nach NM!
+
+  it: |
+    {:unk13 42 01 32 00}{:unk06 00}{:unk08 01 00 05}Non c'è niente di divertente qui.
+    Torniamo a NM!
+
+  sp: |
+    {:unk13 42 01 32 00}{:unk06 00}{:unk08 01 00 05}No hay nada divertido aquí.
+    ¡Volvamos a NM!
+
+- id: 6052 #17A4
+  en: |
+    {:unk13 96 00 64 00}{:unk06 00}{:unk08 01 00 05}NₓNM010!
+
+  uk: |
+    {:unk13 96 00 64 00}{:unk06 00}{:unk08 01 00 05}NₓNM010!
+
+  fr: |
+    {:unk13 96 00 64 00}{:unk06 00}{:unk08 01 00 05}NₓNM010 !
+
+  gr: |
+    {:unk13 96 00 64 00}{:unk06 00}{:unk08 01 00 05}NₓNM010!
+
+  it: |
+    {:unk13 96 00 64 00}{:unk06 00}{:unk08 01 00 05}NₓNM010!
+
+  sp: |
+    {:unk13 96 00 64 00}{:unk06 00}{:unk08 01 00 05}NₓNM010!
+
+- id: 6057 #17A9
+  en: |
+    {:unk13 5E 01 96 00}{:unk06 00}{:unk08 01 00 05}Back to NM!
+
+  uk: |
+    {:unk13 5E 01 96 00}{:unk06 00}{:unk08 01 00 05}Back to NM!
+
+  fr: |
+    {:unk13 5E 01 96 00}{:unk06 00}{:unk08 01 00 05}Retour à NM !
+
+  gr: |
+    {:unk13 5E 01 96 00}{:unk06 00}{:unk08 01 00 05}Zurück nach NM!
+
+  it: |
+    {:unk13 5E 01 96 00}{:unk06 00}{:unk08 01 00 05}Torna a NM!
+
+  sp: |
+    {:unk13 5E 01 96 00}{:unk06 00}{:unk08 01 00 05}¡Regreso a Nuevo México!
+
+- id: 6061 #17AD
+  en: |
+    You! You can´t be here!{:delay 82 00}{:clear }Leave NM,
+    by order of the mayor!
+
+  uk: |
+    You! You can´t be here!{:delay 82 00}{:clear }Leave NM,
+    by order of the mayor!
+
+  fr: |
+    Toi! Vous ne pouvez pas être ici !{:delay 82 00}{:clear }Quittez NM,
+    par arrêté du maire !
+
+  gr: |
+    Du! Du kannst nicht hier sein!{:delay 82 00}{:clear }Verlasse NM,
+    im Auftrag des Bürgermeisters!
+
+  it: |
+    Voi! Non puoi essere qui!{:delay 82 00}{:clear }Lascia NM,
+    per ordinanza del sindaco!
+
+  sp: |
+    ¡Tú! ¡No puedes estar aquí!{:delay 82 00}{:clear }Sal de NM,
+    por orden del alcalde!
+
+- id: 6063 #17AF
+  en: |
+    NₓNM010 was right.
+
+  uk: |
+    NₓNM010 was right.
+
+  fr: |
+    NₓNM010 avait raison.
+
+  gr: |
+    NₓNM010 hatte recht.
+
+  it: |
+    NₓNM010 aveva ragione.
+
+  sp: |
+    NₓNM010 tenía razón.
+
+- id: 6066 #17B2
+  en: |
+    Uh, PₓNM/CA000--
+
+  uk: |
+    Uh, PₓNM/CA000--
+
+  fr: |
+    Euh, Commande 64...
+
+  gr: |
+    Äh, Befehls 64--
+
+  it: |
+    Uh, Comando 64...
+
+  sp: |
+    Uh, Comando 64--
+
+- id: 6084 #17C4
+  en: |
+    {:unk13 A0 00 6E 00}{:unk06 00}{:unk08 01 01 06}What do you say we
+    go with PₓNM/CA000´s plan...
+    just for now?
+
+  uk: |
+    {:unk13 A0 00 6E 00}{:unk06 00}{:unk08 01 01 06}What do you say we
+    go with PₓNM/CA000´s plan...
+    just for now?
+
+  fr: |
+    {:unk13 A0 00 6E 00}{:unk06 00}{:unk08 01 01 06}Que dis-tu de nous
+    suivez le plan du PₓNM/CA000...
+    juste pour l'instant ?
+
+  gr: |
+    {:unk13 A0 00 6E 00}{:unk06 00}{:unk08 01 01 06}Was sagen Sie zu uns?
+    Folgen Sie dem Plan von PₓNM/CA000 ...
+    nur für jetzt?
+
+  it: |
+    {:unk13 A0 00 6E 00}{:unk06 00}{:unk08 01 01 06}Che ne dici noi
+    segui il piano del PₓNM/CA000...
+    solo per ora?
+
+  sp: |
+    {:unk13 A0 00 6E 00}{:unk06 00}{:unk08 01 01 06}¿Qué dices?
+    vaya con el plan de PₓNM/CA000...
+    ¿solo por ahora?
+
+- id: 6096 #17D0
+  en: |
+    Yup, just waiting for PₓNM/CA000.
+
+  uk: |
+    Yup, just waiting for PₓNM/CA000.
+
+  fr: |
+    Ouais, j'attends juste l'Commande 64.
+
+  gr: |
+    Ja, ich warte nur auf die Befehls 64.
+
+  it: |
+    Sì, sto solo aspettando il PₓNM/CA000.
+
+  sp: |
+    Sí, solo estoy esperando el Comando 64.
+
+- id: 6102 #17D6
+  en: |
+    Now, PₓNM/CA000...what IS your plan?
+
+  uk: |
+    Now, PₓNM/CA000...what IS your plan?
+
+  fr: |
+    Maintenant, PₓNM/CA000... quel est votre plan ?
+
+  gr: |
+    Nun, Kommando-ID 64 ... was ist Ihr Plan?
+
+  it: |
+    Ora, comando ID 64... qual è il tuo piano?
+
+  sp: |
+    Ahora, Comando 64... ¿cuál ES su plan?
+
+- id: 6108 #17DC
+  en: |
+    Command 230 kicking!
+
+  uk: |
+    Command 230 kicking!
+
+  fr: |
+    Commande 230, coup de pied !
+
+  gr: |
+    Befehls 230 tritt!
+
+  it: |
+    Comando ID 230 in azione!
+
+  sp: |
+    ¡Comando ID 230 pateando!
+
+- id: 6109 #17DD
+  en: |
+    It´s not me, PₓEX020.
+
+  uk: |
+    It´s not me, PₓEX020.
+
+  fr: |
+    Ce n'est pas moi, PₓEX020.
+
+  gr: |
+    Ich bin es nicht, PₓEX020.
+
+  it: |
+    Non sono io, PₓEX020.
+
+  sp: |
+    No soy yo, PₓEX020.
+
+- id: 6127 #17EF
+  en: |
+    Now listen, PₓNM/CA000.
+    I´d like to thank you,{:delay AF 00}{:clear } {:delay 05 00}{:clear }and while delivering presents is
+    something only I can do,{:delay C8 00}{:clear } {:delay 0A 00}{:clear }I can give you an idea
+    of what it´s like.
+
+  uk: |
+    Now listen, PₓNM/CA000.
+    I´d like to thank you,{:delay AF 00}{:clear } {:delay 05 00}{:clear }and while delivering presents is
+    something only I can do,{:delay C8 00}{:clear } {:delay 0A 00}{:clear }I can give you an idea
+    of what it´s like.
+
+  fr: |
+    Maintenant écoutez, Commande 64.
+    Je voudrais vous remercier,{:delay AF 00}{:clear } {:delay 05 00}{:clear }et même si livrer des cadeaux est
+    quelque chose que moi seul peux faire,{:delay C8 00}{:clear } {:delay 0A 00}{:clear }Je peux vous donner une idée
+    de ce que c'est.
+
+  gr: |
+    Hören Sie jetzt zu, Befehls 64.
+    Ich möchte mich bei Ihnen bedanken, {:delay AF 00}{:clear } {:delay 05 00}{:clear }und beim Überbringen von Geschenken
+    etwas, das nur ich tun kann,{:delay C8 00}{:clear } {:delay 0A 00}{:clear }Ich kann Ihnen eine Idee geben
+    davon, wie es ist.
+
+  it: |
+    Ora ascolta, Comando 64.
+    Vorrei ringraziarti,{:delay AF 00}{:clear } {:delay 05 00}{:clear }e mentre consegnare i regali è
+    qualcosa che solo io posso fare,{:delay C8 00}{:clear } {:delay 0A 00}{:clear }Posso darti un'idea
+    di com'è.
+
+  sp: |
+    Ahora escuche, Comando 64.
+    Me gustaría agradecerte,{:delay AF 00}{:clear } {:delay 05 00}{:clear }y mientras entregamos regalos es
+    algo que solo yo puedo hacer,{:delay C8 00}{:clear } {:delay 0A 00}{:clear }Puedo darte una idea
+    de cómo es.
+
+- id: 6132 #17F4
+  en: |
+    NₓNM090 thinks maybe it left because
+    it was trying to find a heart.
+
+  uk: |
+    NₓNM090 thinks maybe it left because
+    it was trying to find a heart.
+
+  fr: |
+    NₓNM090 pense qu'il est peut-être parti parce que
+    il essayait de trouver un cœur.
+
+  gr: |
+    NₓNM090 denkt, dass es vielleicht deshalb weggegangen ist
+    es versuchte ein Herz zu finden.
+
+  it: |
+    NₓNM090 pensa che forse se n'è andato perché
+    stava cercando di trovare un cuore.
+
+  sp: |
+    NₓNM090 piensa que tal vez se fue porque
+    estaba tratando de encontrar un corazón.
+
+- id: 6133 #17F5
+  en: |
+    That´s quite possible. Unlike my NₓNM010,
+    it wasn´t equipped with a heart.
+
+  uk: |
+    That´s quite possible. Unlike my NₓNM010,
+    it wasn´t equipped with a heart.
+
+  fr: |
+    C'est tout à fait possible. Contrairement à mon NₓNM010,
+    il n'était pas équipé d'un cœur.
+
+  gr: |
+    Das ist durchaus möglich. Im Gegensatz zu meinem NₓNM010,
+    Es war nicht mit einem Herzen ausgestattet.
+
+  it: |
+    E' del tutto possibile. A differenza del mio NₓNM010,
+    non era dotato di cuore.
+
+  sp: |
+    Eso es muy posible. A diferencia de mi NₓNM010,
+    no estaba equipado con un corazón.
+
+- id: 6140 #17FC
+  en: |
+    PₓNM/CA000, it´s not about the
+    box or the ribbons.{:delay A5 00}{:clear } {:delay 0A 00}{:clear }It´s about what´s inside the box!
+
+  uk: |
+    PₓNM/CA000, it´s not about the
+    box or the ribbons.{:delay A5 00}{:clear } {:delay 0A 00}{:clear }It´s about what´s inside the box!
+
+  fr: |
+    Commande 64, il ne s'agit pas du
+    boîte ou les rubans.{:delay A5 00}{:clear } {:delay 0A 00}{:clear }Il s'agit de ce qu'il y a à l'intérieur de la boîte !
+
+  gr: |
+    Befehls 64, es geht nicht darum
+    Box oder die Bänder.{:delay A5 00}{:clear } {:delay 0A 00}{:clear }Es kommt darauf an, was sich in der Box befindet!
+
+  it: |
+    Comando ID 64, non si tratta di
+    scatola o i nastri.{:delay A5 00}{:clear } {:delay 0A 00}{:clear }La questione è cosa c'è dentro la scatola!
+
+  sp: |
+    Comando 64, no se trata del
+    caja o las cintas.{:delay A5 00}{:clear } {:delay 0A 00}{:clear }¡Se trata de lo que hay dentro de la caja!
+
+- id: 6141 #17FD
+  en: |
+    No, PₓEX100.{:delay 3C 00}{:clear } {:delay 08 00}{:clear }What really counts--what´s really
+    special--is the act of giving the gift.{:delay 00 01}{:clear } {:delay 0A 00}{:clear }To wish deep in your heart
+    to make someone else happy.
+
+  uk: |
+    No, PₓEX100.{:delay 3C 00}{:clear } {:delay 08 00}{:clear }What really counts--what´s really
+    special--is the act of giving the gift.{:delay 00 01}{:clear } {:delay 0A 00}{:clear }To wish deep in your heart
+    to make someone else happy.
+
+  fr: |
+    Non, PₓEX100.{:delay 3C 00}{:clear } {:delay 08 00}{:clear }Ce qui compte vraiment, ce qui est vraiment
+    spécial - est l'acte d'offrir le cadeau.{:delay 00 01}{:clear } {:delay 0A 00}{:clear }Pour souhaiter au plus profond de votre cœur
+    pour rendre quelqu'un d'autre heureux.
+
+  gr: |
+    Nein, PₓEX100.{:delay 3C 00}{:clear } {:delay 08 00}{:clear }Was wirklich zählt – was wirklich zählt
+    Besonders – ist der Akt des Schenkens.{:delay 00 01}{:clear } {:delay 0A 00}{:clear }Ein Wunsch tief in deinem Herzen
+    jemand anderen glücklich machen.
+
+  it: |
+    No, PₓEX100.{:delay 3C 00}{:clear } {:delay 08 00}{:clear }Ciò che conta davvero, ciò che conta veramente
+    speciale: è l'atto di fare il regalo.{:delay 00 01}{:clear } {:delay 0A 00}{:clear }Per augurare nel profondo del tuo cuore
+    per rendere felice qualcun altro.
+
+  sp: |
+    No, PₓEX100.{:delay 3C 00}{:clear } {:delay 08 00}{:clear }Lo que realmente cuenta, lo que realmente
+    especial--es el acto de dar el regalo.{:delay 00 01}{:clear } {:delay 0A 00}{:clear }Para desear en lo más profundo de tu corazón
+    para hacer feliz a otra persona.
+
+- id: 6142 #17FE
+  en: |
+    Right...of course!{:delay A2 00}{:clear } {:delay 0A 00}{:clear }Thank you, NₓNM010, you´re absolutely right.
+
+  uk: |
+    Right...of course!{:delay A2 00}{:clear } {:delay 0A 00}{:clear }Thank you, NₓNM010, you´re absolutely right.
+
+  fr: |
+    C'est vrai... bien sûr !{:delay A2 00}{:clear } {:delay 0A 00}{:clear }Merci, NₓNM010, vous avez tout à fait raison.
+
+  gr: |
+    Richtig...natürlich!{:delay A2 00}{:clear } {:delay 0A 00}{:clear }Danke, NₓNM010, du hast absolut Recht.
+
+  it: |
+    Giusto...certamente!{:delay A2 00}{:clear } {:delay 0A 00}{:clear }Grazie, NₓNM010, hai assolutamente ragione.
+
+  sp: |
+    ¡Claro...por supuesto!{:delay A2 00}{:clear } {:delay 0A 00}{:clear }Gracias, NₓNM010, tienes toda la razón.
+
+- id: 6144 #1800
+  en: |
+    PₓNM/CA000, that must be NₓNM010´s present!
+
+  uk: |
+    PₓNM/CA000, that must be NₓNM010´s present!
+
+  fr: |
+    Commande 64, qui doit être présent NₓNM010 !
+
+  gr: |
+    Befehls 64, das muss NₓNM010 vorhanden sein!
+
+  it: |
+    Comando 64, deve essere presente NₓNM010!
+
+  sp: |
+    Comando 64, ¡debe ser el NₓNM010 presente!
+
+- id: 6146 #1802
+  en: |
+    Oh, NₓNM010!{:delay 46 00}{:clear } {:delay 14 00}{:clear }You´ve given me the nicest
+    present in the world!{:delay 8C 00}{:clear } {:delay 1E 00}{:clear }And I´ve nothing to give you in return.{:delay 82 00}{:clear } {:delay 14 00}{:clear }What would you like? Just name it.
+    Absolutely anything.
+
+  uk: |
+    Oh, NₓNM010!{:delay 46 00}{:clear } {:delay 14 00}{:clear }You´ve given me the nicest
+    present in the world!{:delay 8C 00}{:clear } {:delay 1E 00}{:clear }And I´ve nothing to give you in return.{:delay 82 00}{:clear } {:delay 14 00}{:clear }What would you like? Just name it.
+    Absolutely anything.
+
+  fr: |
+    Oh, NₓNM010 !{:delay 46 00}{:clear } {:delay 14 00}{:clear }Tu m'as donné le plus beau
+    présent dans le monde !{:delay 8C 00}{:clear } {:delay 1E 00}{:clear }Et je n'ai rien à te donner en retour.{:delay 82 00}{:clear } {:delay 14 00}{:clear }Que voudrais-tu ? Nommez-le simplement.
+    Absolument n'importe quoi.
+
+  gr: |
+    Oh, NₓNM010!{:delay 46 00}{:clear } {:delay 14 00}{:clear }Du hast mir das Schönste gegeben
+    präsent in der Welt!{:delay 8C 00}{:clear } {:delay 1E 00}{:clear }Und ich habe dir nichts zurückzugeben.{:delay 82 00}{:clear } {:delay 14 00}{:clear }Was möchtest du? Nennen Sie es einfach.
+    Absolut alles.
+
+  it: |
+    Oh, NₓNM010!{:delay 46 00}{:clear } {:delay 14 00}{:clear }Mi hai dato la cosa più bella
+    presente nel mondo!{:delay 8C 00}{:clear } {:delay 1E 00}{:clear }E non ho niente da darti in cambio.{:delay 82 00}{:clear } {:delay 14 00}{:clear }Cosa vorresti? Basta nominarlo.
+    Assolutamente qualsiasi cosa.
+
+  sp: |
+    ¡Oh, NₓNM010!{:delay 46 00}{:clear } {:delay 14 00}{:clear }Me has dado lo mejor
+    presente en el mundo!{:delay 8C 00}{:clear } {:delay 1E 00}{:clear }Y no tengo nada que darte a cambio.{:delay 82 00}{:clear } {:delay 14 00}{:clear }¿Qué te gustaría? Solo nómbralo.
+    Absolutamente cualquier cosa.
+
+- id: 6147 #1803
+  en: |
+    The nicest present I could
+    ever ask for, PₓNM/CA000,{:delay F0 00}{:clear } {:delay 2E 00}{:clear }is just to be with you.
+
+  uk: |
+    The nicest present I could
+    ever ask for, PₓNM/CA000,{:delay F0 00}{:clear } {:delay 2E 00}{:clear }is just to be with you.
+
+  fr: |
+    Le plus beau cadeau que je pouvais
+    Si jamais vous le demandez, l'Commande 64,{:delay F0 00}{:clear } {:delay 2E 00}{:clear }est juste pour être avec vous.
+
+  gr: |
+    Das schönste Geschenk, das ich machen konnte
+    Fragen Sie jemals danach, die Befehls 64,{:delay F0 00}{:clear } {:delay 2E 00}{:clear } dient nur dazu, bei Ihnen zu sein.
+
+  it: |
+    Il regalo più bello che potessi
+    mai chiedere, l'Comando 64,{:delay F0 00}{:clear } {:delay 2E 00}{:clear } è solo per stare con te.
+
+  sp: |
+    El mejor regalo que pude
+    alguna vez pida, Comando 64,{:delay F0 00}{:clear } {:delay 2E 00}{:clear }es solo para estar con usted.
+
+- id: 6151 #1807
+  en: |
+    Aw, I bet NₓEX550 would like
+    most anything you gave her.
+
+  uk: |
+    Aw, I bet NₓEX550 would like
+    most anything you gave her.
+
+  fr: |
+    Oh, je parie que le NₓEX550 aimerait
+    presque tout ce que tu lui as donné.
+
+  gr: |
+    Oh, ich wette, NₓEX550 würde es mögen
+    fast alles, was du ihr gegeben hast.
+
+  it: |
+    Oh, scommetto che NₓEX550 vorrebbe
+    quasi tutto quello che le hai dato.
+
+  sp: |
+    Ah, apuesto a que a NₓEX550 le gustaría
+    Casi todo lo que le diste.
+
+- id: 6155 #180B
+  en: |
+    You bet, NₓEX550´s like NₓNM010!
+
+  uk: |
+    You bet, NₓEX550´s like NₓNM010!
+
+  fr: |
+    Vous pariez que le NₓEX550 est comme le NₓNM010 !
+
+  gr: |
+    Wetten, NₓEX550 ist wie NₓNM010!
+
+  it: |
+    Puoi scommetterci, NₓEX550 è come NₓNM010!
+
+  sp: |
+    ¡Puedes apostar que el NₓEX550 es como el NₓNM010!
+
+- id: 7984 #1F30
+  en: |
+    PₓNM/CA000´s planning another
+    Halloween.{:clear }I wonder why he´s still in his red outfit,
+    though.
+
+  uk: |
+    PₓNM/CA000´s planning another
+    Halloween.{:clear }I wonder why he´s still in his red outfit,
+    though.
+
+  fr: |
+    L'ID de commandement 64 en planifie un autre
+    Halloween.{:clear }Je me demande pourquoi il est toujours dans sa tenue rouge,
+    cependant.
+
+  gr: |
+    PₓNM/CA000 plant ein weiteres
+    Halloween.{:clear }Ich frage mich, warum er immer noch sein rotes Outfit trägt,
+    allerdings.
+
+  it: |
+    Il Comando ID 64 ne sta pianificando un altro
+    Halloween.{:clear }Mi chiedo perché indossa ancora il suo vestito rosso,
+    però.
+
+  sp: |
+    PₓNM/CA000 está planeando otro
+    Halloween.{:clear }Me pregunto por qué todavía lleva su traje rojo.
+    aunque.
+
+- id: 8111 #1FAF
+  en: |
+    Use the magic boxes to trap NₓNM050, NₓNM060, and NₓNM070!
+
+  uk: |
+    Use the magic boxes to trap NₓNM050, NₓNM060, and NₓNM070!
+
+  fr: |
+    Utilisez les boîtes magiques pour piéger NₓNM050, NₓNM060 et NₓNM070 !
+
+  gr: |
+    Benutze die Zauberkisten, um NₓNM050, NₓNM060 und NₓNM070 zu fangen!
+
+  it: |
+    Usa le scatole magiche per intrappolare NₓNM050, NₓNM060 e NₓNM070!
+
+  sp: |
+    ¡Usa las cajas mágicas para atrapar a NₓNM050, NₓNM060 y NₓNM070!
+
+- id: 8112 #1FB0
+  en: |
+    Use the magic boxes to trap
+    NₓNM050, NₓNM060, and NₓNM070!
+    Using reaction commands with {:icon dynamic-triangle}
+    will make the battle easier!
+
+  uk: |
+    Use the magic boxes to trap
+    NₓNM050, NₓNM060, and NₓNM070!
+    Using reaction commands with {:icon dynamic-triangle}
+    will make the battle easier!
+
+  fr: |
+    Utilisez les boîtes magiques pour piéger
+    NₓNM050, NₓNM060 et NₓNM070 !
+    Utiliser des commandes de réaction avec {:icon dynamic-triangle}
+    rendra la bataille plus facile !
+
+  gr: |
+    Benutze die Zauberkisten zum Fangen
+    NₓNM050, NₓNM060 und NₓNM070!
+    Reaktionsbefehle mit {:icon dynamic-triangle} verwenden
+    wird den Kampf einfacher machen!
+
+  it: |
+    Usa le scatole magiche per intrappolare
+    NₓNM050, NₓNM060 e NₓNM070!
+    Utilizzo dei comandi di reazione con {:icon dynamic-triangle}
+    renderà la battaglia più facile!
+
+  sp: |
+    Usa las cajas mágicas para atrapar
+    ¡NₓNM050, NₓNM060 y NₓNM070!
+    Usando comandos de reacción con {:icon dynamic-triangle}
+    ¡Hará la batalla más fácil!
+
+- id: 8113 #1FB1
+  en: |
+    Command 762 the presents!
+
+  uk: |
+    Command 762 the presents!
+
+  fr: |
+    Commande 762 les cadeaux !
+
+  gr: |
+    Befehls 762 die Geschenke!
+
+  it: |
+    Comando ID 762 i regali!
+
+  sp: |
+    Comando 762 ¡los regalos!
+
+- id: 8116 #1FB4
+  en: |
+    Wrap some presents by
+    firing toys into the boxes
+    while avoiding NₓNM050, NₓNM060, and NₓNM070!
+
+  uk: |
+    Wrap some presents by
+    firing toys into the boxes
+    while avoiding NₓNM050, NₓNM060, and NₓNM070!
+
+  fr: |
+    Emballez quelques cadeaux par
+    tirer des jouets dans les boîtes
+    tout en évitant NₓNM050, NₓNM060 et NₓNM070 !
+
+  gr: |
+    Packen Sie ein paar Geschenke ein
+    Spielzeuge in die Kisten schießen
+    unter Vermeidung von NₓNM050, NₓNM060 und NₓNM070!
+
+  it: |
+    Avvolgi alcuni regali
+    sparare giocattoli nelle scatole
+    evitando NₓNM050, NₓNM060 e NₓNM070!
+
+  sp: |
+    Envolver algunos regalos por
+    disparando juguetes en las cajas
+    ¡Evitando al mismo tiempo NₓNM050, NₓNM060 y NₓNM070!
+
+- id: 13023 #32DF
+  en: |
+    What was that racket?
+    It seemed to come from the {:theme 0A}factory{:reset}.{:clear }I have a bad feeling about this.
+    PₓEX100, would you mind checking it out?
+
+  uk: |
+    What was that racket?
+    It seemed to come from the {:theme 0A}factory{:reset}.{:clear }I have a bad feeling about this.
+    PₓEX100, would you mind checking it out?
+
+  fr: |
+    C'était quoi ce vacarme ?
+    Cela semble provenir de la {:theme 0A}factory{:reset}.{:clear }J'ai un mauvais pressentiment à ce sujet.
+    PₓEX100, pourriez-vous le vérifier ?
+
+  gr: |
+    Was war das für ein Krach?
+    Es schien von der {:theme 0A}factory{:reset}.{:clear } zu stammen. Ich habe ein schlechtes Gefühl dabei.
+    PₓEX100, würde es Ihnen etwas ausmachen, es sich anzusehen?
+
+  it: |
+    Cos'era quel baccano?
+    Sembrava provenire dalla {:theme 0A}factory{:reset}.{:clear }Ho un brutto presentimento a riguardo.
+    PₓEX100, ti dispiacerebbe dargli un'occhiata?
+
+  sp: |
+    ¿Qué fue ese ruido?
+    Parecía venir de {:theme 0A}factory{:reset}.{:clear }Tengo un mal presentimiento sobre esto.
+    PₓEX100, ¿te importaría comprobarlo?
+
+- id: 13975 #3697
+  en: |
+    Something terrible´s happened!
+    NₓNM090 is all wrapped up!{:clear }Then that big guy came...! I hid as
+    fast as I could... What should we do!?
+
+  uk: |
+    Something terrible´s happened!
+    NₓNM090 is all wrapped up!{:clear }Then that big guy came...! I hid as
+    fast as I could... What should we do!?
+
+  fr: |
+    Quelque chose de terrible est arrivé !
+    NₓNM090 est tout emballé !{:clear }Puis ce grand type est arrivé... ! Je me suis caché comme
+    aussi vite que possible... Que devons-nous faire !?
+
+  gr: |
+    Es ist etwas Schreckliches passiert!
+    NₓNM090 ist fertig!{:clear }Dann kam dieser große Kerl...! Ich habe mich versteckt als
+    so schnell ich konnte... Was sollen wir tun!?
+
+  it: |
+    È successo qualcosa di terribile!
+    NₓNM090 è tutto finito!{:clear }Poi è arrivato quel ragazzone...! Mi sono nascosto come
+    più veloce che potevo... Cosa dovremmo fare!?
+
+  sp: |
+    ¡Algo terrible ha sucedido!
+    ¡NₓNM090 está todo terminado! {:clear } ¡Entonces vino ese tipo grande...! me escondí como
+    lo más rápido que pude... ¿¡Qué debemos hacer!?
+
+- id: 14074 #36FA
+  en: |
+    Command 742 NₓNM050, NₓNM060, or NₓNM070 while they´re tired, so they won´t escape!
+
+  uk: |
+    Command 742 NₓNM050, NₓNM060, or NₓNM070 while they´re tired, so they won´t escape!
+
+  fr: |
+    Commande 742 NₓNM050, NₓNM060 ou NₓNM070 pendant qu'ils sont fatigués, pour qu'ils ne s'échappent pas !
+
+  gr: |
+    Befehls 742 NₓNM050, NₓNM060 oder NₓNM070, solange sie müde sind, damit sie nicht entkommen!
+
+  it: |
+    Comando ID 742 NₓNM050, NₓNM060 o NₓNM070 mentre sono stanchi, così non scapperanno!
+
+  sp: |
+    Comando 742 NₓNM050, NₓNM060 o NₓNM070 mientras están cansados, ¡para que no escapen!
+
+- id: 16707 #4143
+  en: |
+    Heartless are appearing, PₓNM/CA000 wants to
+    become Sandy Claws...{:clear }I have a bad feeling about all this. I just
+    hope nothing terrible happens...
+
+  uk: |
+    Heartless are appearing, PₓNM/CA000 wants to
+    become Sandy Claws...{:clear }I have a bad feeling about all this. I just
+    hope nothing terrible happens...
+
+  fr: |
+    Des sans-cœurs apparaissent, PₓNM/CA000 veut
+    devenez Sandy Claws...{:clear }J'ai un mauvais pressentiment à propos de tout ça. je viens de
+    j'espère que rien de grave n'arrive...
+
+  gr: |
+    Herzlose tauchen auf, PₓNM/CA000 will
+    Werde zu Sandy Claws...{:clear }Ich habe bei all dem ein schlechtes Gefühl. Ich einfach
+    Hoffe, dass nichts Schlimmes passiert...
+
+  it: |
+    Stanno apparendo gli Heartless, vuole il PₓNM/CA000
+    diventa Sandy Claws...{:clear }Ho un brutto presentimento riguardo a tutto questo. semplicemente
+    spero che non succeda nulla di terribile...
+
+  sp: |
+    Están apareciendo Heartless, PₓNM/CA000 quiere
+    conviértete en Sandy Claws...{:clear }Tengo un mal presentimiento sobre todo esto. yo solo
+    espero que no pase nada terrible...
+
+- id: 16710 #4146
+  en: |
+    Apparently there´s a path leading to Sandy
+    Claws beyond the graveyard.{:clear }I don´t understand why PₓNM/CA000´s been so
+    obsessed with Sandy and Christmas lately.
+
+  uk: |
+    Apparently there´s a path leading to Sandy
+    Claws beyond the graveyard.{:clear }I don´t understand why PₓNM/CA000´s been so
+    obsessed with Sandy and Christmas lately.
+
+  fr: |
+    Apparemment, il y a un chemin menant à Sandy.
+    Griffes au-delà du cimetière.{:clear }Je ne comprends pas pourquoi l'ID de commandement 64 est ainsi
+    obsédé par Sandy et Noël ces derniers temps.
+
+  gr: |
+    Anscheinend gibt es einen Weg, der zu Sandy führt
+    Krallen jenseits des Friedhofs.{:clear }Ich verstehe nicht, warum PₓNM/CA000 so war
+    Ich bin in letzter Zeit besessen von Sandy und Weihnachten.
+
+  it: |
+    A quanto pare c'è un sentiero che porta a Sandy
+    Artigli oltre il cimitero.{:clear }Non capisco perché il PₓNM/CA000 sia stato così
+    ultimamente ossessionato da Sandy e dal Natale.
+
+  sp: |
+    Aparentemente hay un camino que lleva a Sandy.
+    Garras más allá del cementerio.{:clear }No entiendo por qué PₓNM/CA000 ha sido tan
+    Últimamente estoy obsesionado con Sandy y la Navidad.
+
+- id: 16712 #4148
+  en: |
+    BₓNM000!?
+    But I thought PₓNM/CA000 beat him!{:clear }This is terrible! If he´s back, he´s going to
+    ruin this year´s Halloween, too!
+
+  uk: |
+    BₓNM000!?
+    But I thought PₓNM/CA000 beat him!{:clear }This is terrible! If he´s back, he´s going to
+    ruin this year´s Halloween, too!
+
+  fr: |
+    BₓNM000 !?
+    Mais je pensais que le PₓNM/CA000 l'avait battu ! {:clear }C'est terrible ! S'il est de retour, il va
+    gâchez aussi Halloween de cette année !
+
+  gr: |
+    BₓNM000!?
+    Aber ich dachte, PₓNM/CA000 hat ihn besiegt!{:clear }Das ist schrecklich! Wenn er zurückkommt, wird er es tun
+    ruiniere auch dieses Jahr Halloween!
+
+  it: |
+    BₓNM000!?
+    Ma pensavo che il PₓNM/CA000 lo avesse battuto!{:clear }È terribile! Se è tornato, lo farà
+    rovina anche l'Halloween di quest'anno!
+
+  sp: |
+    ¿¡BₓNM000!?
+    ¡Pero pensé que PₓNM/CA000 lo venció! {:clear } ¡Esto es terrible! Si regresa, lo hará.
+    ¡Arruina el Halloween de este año también!
+
+- id: 16714 #414A
+  en: |
+    I know you´re excited to see Santa,{:clear }but I have a bad feeling about this, too, like
+    NₓNM010.
+
+  uk: |
+    I know you´re excited to see Santa,{:clear }but I have a bad feeling about this, too, like
+    NₓNM010.
+
+  fr: |
+    Je sais que tu as hâte de voir le Père Noël,{:clear }mais j'ai aussi un mauvais pressentiment à ce sujet, comme
+    NₓNM010.
+
+  gr: |
+    Ich weiß, du freust dich darauf, den Weihnachtsmann zu sehen, {:clear }, aber ich habe auch ein schlechtes Gefühl dabei
+    NₓNM010.
+
+  it: |
+    So che non vedi l'ora di vedere Babbo Natale,{:clear }ma anch'io ho un brutto presentimento a riguardo, tipo
+    NₓNM010.
+
+  sp: |
+    Sé que estás emocionado de ver a Santa,{:clear }pero tengo un mal presentimiento sobre esto también, como
+    NₓNM010.
+
+- id: 16715 #414B
+  en: |
+    PₓNM/CA000 may have said he wants to be Santa,
+    but I´m not so sure that´s a good idea.{:clear }It´s hard for me to even imagine a
+    Christmas with PₓNM/CA000 as Santa.
+
+  uk: |
+    PₓNM/CA000 may have said he wants to be Santa,
+    but I´m not so sure that´s a good idea.{:clear }It´s hard for me to even imagine a
+    Christmas with PₓNM/CA000 as Santa.
+
+  fr: |
+    L'Commande 64 a peut-être dit qu'il voulait être le Père Noël,
+    mais je ne suis pas sûr que ce soit une bonne idée.{:clear }C'est même difficile pour moi d'imaginer un
+    Noël avec PₓNM/CA000 en tant que Père Noël.
+
+  gr: |
+    Kommando-ID 64 hat vielleicht gesagt, dass er der Weihnachtsmann sein möchte,
+    aber ich bin mir nicht so sicher, ob das eine gute Idee ist.{:clear }Es fällt mir schwer, mir überhaupt etwas vorzustellen
+    Weihnachten mit PₓNM/CA000 als Weihnachtsmann.
+
+  it: |
+    Il comando ID 64 potrebbe aver detto che vuole essere Babbo Natale,
+    ma non sono così sicuro che sia una buona idea.{:clear }È difficile per me anche solo immaginare un
+    Natale con PₓNM/CA000 come Babbo Natale.
+
+  sp: |
+    El Comando 64 puede haber dicho que quiere ser Santa,
+    pero no estoy tan seguro de que sea una buena idea.{:clear }Es difícil para mí siquiera imaginar una
+    Navidad con PₓNM/CA000 como Santa.
+
+- id: 16716 #414C
+  en: |
+    What do you think of the view? Impressive,
+    right? None of this is in NM.{:clear }Now then, {:theme 0A}Sandy Claws´s house {:reset}is just up
+    ahead. We should get moving.
+
+  uk: |
+    What do you think of the view? Impressive,
+    right? None of this is in NM.{:clear }Now then, {:theme 0A}Sandy Claws´s house {:reset}is just up
+    ahead. We should get moving.
+
+  fr: |
+    Que pensez-vous de la vue ? Impressionnant,
+    n'est-ce pas ? Rien de tout cela n'est à NM.{:clear }Maintenant, la maison de {:theme 0A}Sandy Claws {:reset}est juste en place.
+    en avant. Nous devrions bouger.
+
+  gr: |
+    Was halten Sie von der Aussicht? Beeindruckend,
+    richtig? Nichts davon ist in NM.{:clear }Nun, {:theme 0A}Sandy Claws‘ Haus {:reset}ist gerade fertig
+    voraus. Wir sollten uns bewegen.
+
+  it: |
+    Cosa ne pensi della vista? Impressionante,
+    giusto? Niente di tutto questo è in New Mexico.{:clear }Allora, la casa di {:theme 0A}Sandy Claws {:reset}è proprio qui
+    avanti. Dovremmo muoverci.
+
+  sp: |
+    ¿Qué opinas de la vista? Impresionante,
+    ¿verdad? Nada de esto está en NM.{:clear }Ahora bien, {:theme 0A}La casa de Sandy Claws {:reset}recién está arriba
+    adelante. Deberíamos ponernos en marcha.
+
+- id: 16718 #414E
+  en: |
+    This place sure is different than
+    NM.{:clear }I can see why PₓNM/CA000´s so
+    excited.
+
+  uk: |
+    This place sure is different than
+    NM.{:clear }I can see why PₓNM/CA000´s so
+    excited.
+
+  fr: |
+    Cet endroit est certainement différent de
+    NM.{:clear }Je peux comprendre pourquoi l'Commande 64 est ainsi
+    excité.
+
+  gr: |
+    Dieser Ort ist sicher anders als
+    NM.{:clear }Ich kann verstehen, warum die Befehls 64 so ist
+    aufgeregt.
+
+  it: |
+    Questo posto è sicuramente diverso da
+    NM.{:clear }Capisco perché il PₓNM/CA000 è così
+    eccitato.
+
+  sp: |
+    Este lugar seguro es diferente a
+    NM.{:clear }Puedo ver por qué el Comando 64 es tan
+    emocionado.
+
+- id: 16723 #4153
+  en: |
+    Christmas ca02 truly was a
+    beautiful place.{:clear }But any place can be beautiful so long as
+    your friends are with you.
+
+  uk: |
+    Christmas ca02 truly was a
+    beautiful place.{:clear }But any place can be beautiful so long as
+    your friends are with you.
+
+  fr: |
+    Noël ca02 était vraiment un
+    bel endroit.{:clear }Mais n'importe quel endroit peut être beau tant que
+    tes amis sont avec toi.
+
+  gr: |
+    Weihnachten ca02 war wirklich ein
+    schöner Ort.{:clear }Aber jeder Ort kann schön sein, solange
+    Deine Freunde sind bei dir.
+
+  it: |
+    Il Natale ca02 è stato davvero un
+    posto bellissimo.{:clear }Ma qualsiasi posto può essere bello purché
+    i tuoi amici sono con te.
+
+  sp: |
+    La Navidad ca02 realmente fue una
+    hermoso lugar.{:clear }Pero cualquier lugar puede ser hermoso siempre y cuando
+    tus amigos están contigo.
+
+- id: 16730 #415A
+  en: |
+    The presents are important, but
+    {:theme 0A}NM {:reset}needs your help, too.{:clear }Go take care of the trouble there,
+    first.
+
+  uk: |
+    The presents are important, but
+    {:theme 0A}NM {:reset}needs your help, too.{:clear }Go take care of the trouble there,
+    first.
+
+  fr: |
+    Les cadeaux sont importants, mais
+    {:theme 0A}NM {:reset}a également besoin de votre aide.{:clear }Va régler les problèmes là-bas,
+    d'abord.
+
+  gr: |
+    Die Geschenke sind wichtig, aber
+    {:theme 0A}NM {:reset}braucht auch deine Hilfe.{:clear }Kümmere dich um die Probleme dort,
+    zuerst.
+
+  it: |
+    I regali sono importanti, ma
+    {:theme 0A}NM {:reset}anche lui ha bisogno del tuo aiuto.{:clear }Vai a occuparti del problema lì,
+    prima.
+
+  sp: |
+    Los regalos son importantes, pero
+    {:theme 0A}NM {:reset}necesita tu ayuda también.{:clear }Ve a solucionar el problema allí,
+    primero.
+
+- id: 16735 #415F
+  en: |
+    It seems PₓNM/CA000 still hasn´t forgotten about
+    Christmas.{:clear }You can tell by just looking at him.
+
+  uk: |
+    It seems PₓNM/CA000 still hasn´t forgotten about
+    Christmas.{:clear }You can tell by just looking at him.
+
+  fr: |
+    Il semble que PₓNM/CA000 n'ait toujours pas oublié
+    Noël.{:clear }Vous pouvez le savoir rien qu'en le regardant.
+
+  gr: |
+    Es scheint, dass PₓNM/CA000 es immer noch nicht vergessen hat
+    Weihnachten.{:clear }Das erkennt man schon an seinem Anblick.
+
+  it: |
+    Sembra che il PₓNM/CA000 non se ne sia ancora dimenticato
+    Natale.{:clear }Puoi capirlo solo guardandolo.
+
+  sp: |
+    Parece que PₓNM/CA000 todavía no se ha olvidado de
+    Navidad.{:clear }Se nota con solo mirarlo.
+
+- id: 16737 #4161
+  en: |
+    Huh? Weren´t you going to Christmas
+    ca02 to speak with PₓNM/CA000?{:clear }You should be able to get there
+    from the hinterlands.
+
+  uk: |
+    Huh? Weren´t you going to Christmas
+    ca02 to speak with PₓNM/CA000?{:clear }You should be able to get there
+    from the hinterlands.
+
+  fr: |
+    Hein? N'allais-tu pas à Noël
+    ca02 pour parler avec l'Commande 64?{:clear }Vous devriez pouvoir y arriver
+    de l'arrière-pays.
+
+  gr: |
+    Hä? Warst du nicht zu Weihnachten?
+    ca02, um mit Befehls 64 zu sprechen?{:clear }Sie sollten in der Lage sein, dorthin zu gelangen
+    aus dem Hinterland.
+
+  it: |
+    Eh? Non stavi andando a Natale?
+    ca02 per parlare con il comando ID 64?{:clear }Dovresti riuscire ad arrivarci
+    dall'entroterra.
+
+  sp: |
+    ¿Eh? ¿No ibas a Navidad?
+    ca02 para hablar con Comando 64?{:clear }Deberías poder llegar allí
+    desde el interior.
+
+- id: 16738 #4162
+  en: |
+    You did a good job making those presents.
+    Now go speak with {:theme 0A}NₓNM090{:reset}.
+
+  uk: |
+    You did a good job making those presents.
+    Now go speak with {:theme 0A}NₓNM090{:reset}.
+
+  fr: |
+    Vous avez fait du bon travail en préparant ces cadeaux.
+    Allez maintenant parler avec {:theme 0A}NₓNM090{:reset}.
+
+  gr: |
+    Die Geschenke hast du gut gemacht.
+    Sprechen Sie jetzt mit {:theme 0A}NₓNM090{:reset}.
+
+  it: |
+    Hai fatto bene a preparare quei regali.
+    Ora vai a parlare con {:theme 0A}NₓNM090{:reset}.
+
+  sp: |
+    Hiciste un buen trabajo haciendo esos regalos.
+    Ahora ve a hablar con {:theme 0A}NₓNM090{:reset}.
+
+- id: 16739 #4163
+  en: |
+    The Heartless are playing with presents?
+    That´s a sight I´d like to see!{:clear }NM´s a bit too scary for my
+    tastes, though.
+
+  uk: |
+    The Heartless are playing with presents?
+    That´s a sight I´d like to see!{:clear }NM´s a bit too scary for my
+    tastes, though.
+
+  fr: |
+    Les Sans-cœur jouent avec les cadeaux ?
+    C'est un spectacle que j'aimerais voir ! {:clear }NM est un peu trop effrayant pour mon
+    les goûts, cependant.
+
+  gr: |
+    Die Herzlosen spielen mit Geschenken?
+    Das ist ein Anblick, den ich gerne sehen würde!{:clear }NM ist mir etwas zu gruselig
+    schmeckt aber.
+
+  it: |
+    Gli Heartless stanno giocando con i regali?
+    È uno spettacolo che mi piacerebbe vedere!{:clear }NM è un po' troppo spaventoso per me
+    gusti, però.
+
+  sp: |
+    ¿Los Heartless están jugando con regalos?
+    ¡Es un espectáculo que me gustaría ver! {:clear }NM da un poco de miedo para mi
+    gustos, sin embargo.
+
+- id: 16746 #416A
+  en: |
+    If Heartless are on the loose, we can´t just
+    ignore them.{:clear }We have to go back to {:theme 0A}NM{:reset}
+    and take care of them.
+
+  uk: |
+    If Heartless are on the loose, we can´t just
+    ignore them.{:clear }We have to go back to {:theme 0A}NM{:reset}
+    and take care of them.
+
+  fr: |
+    Si les Sans-cœur sont en liberté, nous ne pouvons pas simplement
+    ignorez-les.{:clear }Nous devons revenir à {:theme 0A}NM{:reset}
+    et prends soin d'eux.
+
+  gr: |
+    Wenn Herzlose auf freiem Fuß sind, können wir nicht einfach
+    ignoriere sie.{:clear }Wir müssen zu {:theme 0A}NM{:reset} zurückkehren
+    und kümmere dich um sie.
+
+  it: |
+    Se gli Heartless sono a piede libero, non possiamo semplicemente farlo
+    ignorali.{:clear }Dobbiamo tornare a {:theme 0A}NM{:reset}
+    e prenditi cura di loro.
+
+  sp: |
+    Si los Heartless andan sueltos, no podemos simplemente
+    ignorarlos.{:clear }Tenemos que volver a {:theme 0A}NM{:reset}
+    y cuidarlos.
+
+- id: 16749 #416D
+  en: |
+    Did they run back to Halloween
+    ca02?{:clear }These sure are strange {:theme 0A}footprints{:reset}.
+    Could they be barefooted?
+
+  uk: |
+    Did they run back to Halloween
+    ca02?{:clear }These sure are strange {:theme 0A}footprints{:reset}.
+    Could they be barefooted?
+
+  fr: |
+    Est-ce qu'ils sont retournés à Halloween
+    ca02?{:clear }Ce sont certainement d'étranges {:theme 0A}empreintes{:reset}.
+    Pourraient-ils être pieds nus ?
+
+  gr: |
+    Sind sie zu Halloween zurückgelaufen?
+    ca02?{:clear }Das sind sicher seltsame {:theme 0A}footprints{:reset}.
+    Könnten sie barfuß sein?
+
+  it: |
+    Sono tornati di corsa ad Halloween
+    ca02?{:clear }Queste sono sicuramente strane {:theme 0A}impronte{:reset}.
+    Potrebbero essere scalzi?
+
+  sp: |
+    ¿Volvieron corriendo a Halloween?
+    ca02?{:clear }Estas seguramente son extrañas {:theme 0A}huellas{:reset}.
+    ¿Podrían estar descalzos?
+
+- id: 16784 #4190
+  en: |
+    You know, I´m thinking of sending those
+    NM kids some presents.{:clear }If I sent them some cute dolls,
+    maybe we´ll get along better.
+
+  uk: |
+    You know, I´m thinking of sending those
+    NM kids some presents.{:clear }If I sent them some cute dolls,
+    maybe we´ll get along better.
+
+  fr: |
+    Tu sais, je pense les envoyer
+    NM enfants quelques cadeaux.{:clear }Si je leur ai envoyé de jolies poupées,
+    peut-être que nous nous entendrons mieux.
+
+  gr: |
+    Weißt du, ich denke darüber nach, die zu schicken
+    NM-Kindern ein paar Geschenke.{:clear }Wenn ich ihnen ein paar süße Puppen schicken würde,
+    vielleicht verstehen wir uns besser.
+
+  it: |
+    Sai, sto pensando di mandarteli
+    NM ha dei regali per i bambini.{:clear }Se mandassi loro delle bambole carine,
+    forse andremo più d'accordo.
+
+  sp: |
+    Sabes, estoy pensando en enviarlos.
+    Algunos regalos para niños de NM.{:clear }Si les enviara algunas muñecas lindas,
+    tal vez nos llevemos mejor.
+
+- id: 16785 #4191
+  en: |
+    Just as I´m in charge of Christmas,
+    PₓNM/CA000 is in charge of Halloween.{:clear }Command 439 has their own unique calling.
+    Cooperate well with your friends, PₓEX100.
+
+  uk: |
+    Just as I´m in charge of Christmas,
+    PₓNM/CA000 is in charge of Halloween.{:clear }Command 439 has their own unique calling.
+    Cooperate well with your friends, PₓEX100.
+
+  fr: |
+    Tout comme je suis en charge de Noël,
+    L'Commande 64 est en charge d'Halloween.{:clear }L'Commande 439 a sa propre vocation unique.
+    Coopérez bien avec vos amis, PₓEX100.
+
+  gr: |
+    So wie ich für Weihnachten verantwortlich bin,
+    Befehls 64 ist für Halloween zuständig.{:clear }Befehls 439 hat ihren eigenen, eindeutigen Namen.
+    Arbeiten Sie gut mit Ihren Freunden zusammen, PₓEX100.
+
+  it: |
+    Proprio come mi occupo del Natale,
+    Il comando ID 64 è responsabile di Halloween.{:clear }Il comando ID 439 ha la propria chiamata univoca.
+    Collabora bene con i tuoi amici, PₓEX100.
+
+  sp: |
+    Así como estoy a cargo de la Navidad,
+    El Comando 64 está a cargo de Halloween.{:clear }El Comando 439 tiene su propia vocación única.
+    Coopera bien con tus amigos, PₓEX100.
+
+- id: 16789 #4195
+  en: |
+    "The ca02 Square Fountain: Command 276 it
+    to activate."
+
+  uk: |
+    "The ca02 Square Fountain: Command 276 it
+    to activate."
+
+  fr: |
+    "La Fontaine Carrée ca02 : Command 276 it
+    pour activer."
+
+  gr: |
+    „Der ca02 Square Fountain: Befehls 276 it
+    aktivieren.“
+
+  it: |
+    "La Fontana di Piazza ca02: Comando ID 276 it
+    attivare."
+
+  sp: |
+    "La Fuente de la Plaza ca02: Comando 276 it
+    para activar."
+
+- id: 16860 #41DC
+  en: |
+    Oogie´s gone to Christmas ca02!
+    We have to hurry, PₓEX100!
+
+  uk: |
+    Oogie´s gone to Christmas ca02!
+    We have to hurry, PₓEX100!
+
+  fr: |
+    Oogie est parti à Noël ca02 !
+    Il faut se dépêcher, PₓEX100 !
+
+  gr: |
+    Oogie ist zu Weihnachten gegangen, ca02!
+    Wir müssen uns beeilen, PₓEX100!
+
+  it: |
+    Oogie è andato a Natale ca02!
+    Dobbiamo sbrigarci, PₓEX100!
+
+  sp: |
+    ¡Oogie se fue a Navidad ca02!
+    ¡Tenemos que darnos prisa, PₓEX100!
+
+- id: 17098 #42CA
+  en: |
+    "The security system installed in PₓNM/CA000´s
+    house is working properly, as expected."
+
+  uk: |
+    "The security system installed in PₓNM/CA000´s
+    house is working properly, as expected."
+
+  fr: |
+    "Le système de sécurité installé dans le PₓNM/CA000
+    la maison fonctionne correctement, comme prévu."
+
+  gr: |
+    „Das in PₓNM/CA000 installierte Sicherheitssystem
+    Das Haus funktioniert wie erwartet ordnungsgemäß.
+
+  it: |
+    "Il sistema di sicurezza installato nel PₓNM/CA000
+    la casa funziona correttamente, come previsto."
+
+  sp: |
+    "El sistema de seguridad instalado en PₓNM/CA000's
+    La casa funciona correctamente, como se esperaba."
+
+- id: 17101 #42CD
+  en: |
+    This is NₓNM030´s grave.
+    It seems he´s usually sleeping here.
+
+  uk: |
+    This is NₓNM030´s grave.
+    It seems he´s usually sleeping here.
+
+  fr: |
+    C'est la tombe de NₓNM030.
+    On dirait qu'il dort habituellement ici.
+
+  gr: |
+    Das ist das Grab von NₓNM030.
+    Es scheint, dass er normalerweise hier schläft.
+
+  it: |
+    Questa è la tomba di NₓNM030.
+    Sembra che di solito dorma qui.
+
+  sp: |
+    Esta es la tumba de NₓNM030.
+    Parece que suele dormir aquí.
+
+- id: 17716 #4534
+  en: |
+    When that big guy hit NₓNM010 and her leg
+    fell off, I passed out!{:clear }The people of NM sure are
+    resilient!
+
+  uk: |
+    When that big guy hit NₓNM010 and her leg
+    fell off, I passed out!{:clear }The people of NM sure are
+    resilient!
+
+  fr: |
+    Quand ce grand type a frappé NₓNM010 et sa jambe
+    Je suis tombé, je me suis évanoui !{:clear }Les habitants de NM le sont certainement
+    résilient!
+
+  gr: |
+    Als dieser große Kerl NₓNM010 und ihr Bein traf
+    fiel herunter, ich wurde ohnmächtig!{:clear }Die Leute von NM sind es auf jeden Fall
+    belastbar!
+
+  it: |
+    Quando quel ragazzone ha colpito NₓNM010 e la sua gamba
+    sono caduto, sono svenuto!{:clear }La gente di NM lo è sicuramente
+    resistente!
+
+  sp: |
+    Cuando ese tipo grande golpeó a NₓNM010 y su pierna
+    ¡Me caí, me desmayé! {:clear }La gente de NM seguro que está
+    resistente!
+
+- id: 17901 #45ED
+  en: |
+    Use the presents to drop BₓNM000 off the lift!
+
+  uk: |
+    Use the presents to drop BₓNM000 off the lift!
+
+  fr: |
+    Utilisez les cadeaux pour déposer des BₓNM000 depuis l'ascenseur !
+
+  gr: |
+    Benutze die Geschenke, um BₓNM000 aus dem Aufzug zu werfen!
+
+  it: |
+    Usa i regali per lasciare BₓNM000 dall'ascensore!
+
+  sp: |
+    ¡Usa los regalos para bajar BₓNM000 del ascensor!
+
+- id: 17902 #45EE
+  en: |
+    Use the weight of the presents to
+    drop BₓNM000 off the lift!
+
+  uk: |
+    Use the weight of the presents to
+    drop BₓNM000 off the lift!
+
+  fr: |
+    Utilisez le poids des cadeaux pour
+    déposez BₓNM000 de l’ascenseur !
+
+  gr: |
+    Nutzen Sie das Gewicht der Geschenke, um
+    Lassen Sie BₓNM000 aus dem Lift fallen!
+
+  it: |
+    Usa il peso dei regali per
+    lascia BₓNM000 dall'ascensore!
+
+  sp: |
+    Usa el peso de los regalos para
+    ¡Deja caer BₓNM000 del ascensor!
+
+- id: 18520 #4858
+  en: |
+    Oogie kidnapped NₓNM090!{:clear }He went through the door in the
+    hinterlands! You have to stop him!
+
+  uk: |
+    Oogie kidnapped NₓNM090!{:clear }He went through the door in the
+    hinterlands! You have to stop him!
+
+  fr: |
+    Oogie a kidnappé NₓNM090 !{:clear }Il a franchi la porte du
+    arrière-pays ! Vous devez l'arrêter !
+
+  gr: |
+    Oogie entführte NₓNM090!{:clear }Er ging durch die Tür in die
+    Hinterland! Du musst ihn aufhalten!
+
+  it: |
+    Oogie ha rapito NₓNM090!{:clear }Ha attraversato la porta
+    entroterra! Devi fermarlo!
+
+  sp: |
+    ¡Oogie secuestró a NₓNM090!{:clear }Atravesó la puerta del
+    ¡tierras del interior! ¡Tienes que detenerlo!
+
+- id: 18727 #4927
+  en: |
+    Command 365
+
+  uk: |
+    Command 365
+
+  fr: |
+    Commande 365
+
+  gr: |
+    Befehls 365
+
+  it: |
+    Comando 365
+
+  sp: |
+    Comando 365
+
+- id: 18750 #493E
+  en: |
+    Command 777 Dr. Finklestein´s experimental Heartless!
+    Try using its body parts to your advantage!
+
+  uk: |
+    Command 777 Dr. Finklestein´s experimental Heartless!
+    Try using its body parts to your advantage!
+
+  fr: |
+    Command 777 Le Heartless expérimental du Dr Finklestein !
+    Essayez d'utiliser ses parties du corps à votre avantage !
+
+  gr: |
+    Befehls 777 Dr. Finklesteins experimenteller Herzloser!
+    Versuchen Sie, seine Körperteile zu Ihrem Vorteil zu nutzen!
+
+  it: |
+    Comando ID 777 Heartless sperimentale del Dr. Finklestein!
+    Prova a usare le sue parti del corpo a tuo vantaggio!
+
+  sp: |
+    Comando 777 ¡El sincorazón experimental del Dr. Finklestein!
+    ¡Intenta usar las partes de su cuerpo a tu favor!
+
+- id: 19076 #4A84
+  en: |
+    If you´re looking for NₓNM030, he flew off
+    toward those buildings over there.{:clear }He likes PₓNM/CA000 a lot. Maybe PₓNM/CA000´s over that
+    way?
+
+  uk: |
+    If you´re looking for NₓNM030, he flew off
+    toward those buildings over there.{:clear }He likes PₓNM/CA000 a lot. Maybe PₓNM/CA000´s over that
+    way?
+
+  fr: |
+    Si vous cherchez le NₓNM030, il s'est envolé
+    vers ces bâtiments là-bas.{:clear }Il aime beaucoup le PₓNM/CA000. Peut-être que l'Commande 64 est dessus
+    façon ?
+
+  gr: |
+    Wenn Sie nach NₓNM030 suchen, ist er abgeflogen
+    zu den Gebäuden da drüben.{:clear }Er mag PₓNM/CA000 sehr. Vielleicht liegt die Befehls 64 darüber
+    Weg?
+
+  it: |
+    Se stai cercando NₓNM030, è volato via
+    verso quegli edifici laggiù.{:clear }Gli piace molto il PₓNM/CA000. Forse il PₓNM/CA000 è sopra
+    modo?
+
+  sp: |
+    Si estás buscando a NₓNM030, se fue volando.
+    hacia esos edificios de allí.{:clear }Le gusta mucho PₓNM/CA000. Quizás el Comando 64 haya superado eso.
+    manera?
+
+- id: 20612 #5084
+  en: |
+    Command 270 {:icon dynamic-triangle} to begin the duel! Avoid the enemy's magic spells!
+
+  uk: |
+    Command 270 {:icon dynamic-triangle} to begin the duel! Avoid the enemy's magic spells!
+
+  fr: |
+    Commande ID 270 {:icon dynamic-triangle} pour commencer le duel ! Évitez les sorts magiques de l'ennemi !
+
+  gr: |
+    Befehls 270 {:icon dynamic-triangle}, um das Duell zu beginnen! Vermeiden Sie die Zaubersprüche des Feindes!
+
+  it: |
+    Comando ID 270 {:icon dynamic-triangle} per iniziare il duello! Evita gli incantesimi del nemico!
+
+  sp: |
+    ¡Comando ID 270 {:icon dynamic-triangle} para comenzar el duelo! ¡Evita los hechizos mágicos del enemigo!
+
+- id: 21541 #5425
+  en: |
+    {:delayandfade 07 B4} 
+    With the Heartless on the loose, Santa
+    can't help but worry. PₓNM/CA000 recruits PₓEX100
+    and his friends as Santa's bodyguards.
+     
+    Meanwhile, a sinister shadow makes its way
+    to NM...
+
+  uk: |
+    {:delayandfade 07 B4} 
+    With the Heartless on the loose, Santa
+    can't help but worry. PₓNM/CA000 recruits PₓEX100
+    and his friends as Santa's bodyguards.
+     
+    Meanwhile, a sinister shadow makes its way
+    to NM...
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Avec les Sans-cœur en liberté, Père Noël
+    Je ne peux m'empêcher de m'inquiéter. Le commandement ID 64 recrute PₓEX100
+    et ses amis comme gardes du corps du Père Noël.
+     
+    Pendant ce temps, une ombre sinistre fait son chemin
+    à NM...
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Während die Herzlosen auf freiem Fuß sind, Weihnachtsmann
+    Ich kann nicht anders, als mir Sorgen zu machen. Kommando-ID 64 rekrutiert PₓEX100
+    und seine Freunde als Leibwächter des Weihnachtsmanns.
+     
+    Unterdessen bahnt sich ein unheimlicher Schatten seinen Weg
+    nach NM...
+
+  it: |
+    {:delayandfade 07 B4} 
+    Con gli Heartless in libertà, Babbo Natale
+    non posso fare a meno di preoccuparmi. Il comando ID 64 recluta PₓEX100
+    e i suoi amici come guardie del corpo di Babbo Natale.
+     
+    Nel frattempo, un'ombra sinistra si fa strada
+    a NM...
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Con los Heartless sueltos, Santa
+    No puedo evitar preocuparme. Comando 64 recluta a PₓEX100
+    y sus amigos como guardaespaldas de Santa.
+     
+    Mientras tanto, una sombra siniestra se abre paso.
+    a Nuevo Méjico...
+
+- id: 21542 #5426
+  en: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends teach the misfits
+    a lesson. Just before they run off, they
+    let it slip that Oogie is back.
+     
+    A year ago, Oogie tried to take over
+    the town. What could he be up to now?
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends teach the misfits
+    a lesson. Just before they run off, they
+    let it slip that Oogie is back.
+     
+    A year ago, Oogie tried to take over
+    the town. What could he be up to now?
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 et ses amis enseignent aux marginaux
+    une leçon. Juste avant de s'enfuir, ils
+    laissez échapper qu'Oogie est de retour.
+     
+    Il y a un an, Oogie a tenté de prendre le relais
+    la ville. Que pouvait-il faire maintenant ?
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 und seine Freunde unterrichten die Außenseiter
+    eine Lektion. Kurz bevor sie weglaufen, sie
+    Lassen Sie es sich entgehen, dass Oogie zurück ist.
+     
+    Vor einem Jahr versuchte Oogie, die Macht zu übernehmen
+    die Stadt. Was könnte er jetzt vor haben?
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓEX100 e i suoi amici insegnano ai disadattati
+    una lezione. Poco prima di scappare, loro
+    lasciarsi scappare che Oogie è tornato.
+     
+    Un anno fa, Oogie ha provato a subentrare
+    la città. Cosa potrebbe fare adesso?
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓEX100 y sus amigos enseñan a los inadaptados
+    una lección. Justo antes de salir corriendo,
+    Deja que se te escape que Oogie ha vuelto.
+     
+    Hace un año, Oogie intentó hacerse cargo
+    el pueblo. ¿Qué podría estar haciendo ahora?
+
+- id: 21543 #5427
+  en: |
+    {:delayandfade 07 B4} 
+    Oh, no! Santa is kidnapped by Oogie!
+     
+    PₓEX100 and his friends hurry to Christmas
+    ca02.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    Oh, no! Santa is kidnapped by Oogie!
+     
+    PₓEX100 and his friends hurry to Christmas
+    ca02.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Ah non ! Le Père Noël est kidnappé par Oogie !
+     
+    PₓEX100 et ses amis se dépêchent pour Noël
+    ca02.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Oh nein! Der Weihnachtsmann wird von Oogie entführt!
+     
+    PₓEX100 und seine Freunde eilen zu Weihnachten
+    ca02.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Oh, no! Babbo Natale viene rapito da Oogie!
+     
+    PₓEX100 e i suoi amici si affrettano a Natale
+    ca02.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    ¡Ah, no! ¡Santa es secuestrado por Oogie!
+     
+    PₓEX100 y sus amigos se apresuran hacia la Navidad
+    ca02.
+
+- id: 21545 #5429
+  en: |
+    {:delayandfade 07 B4} 
+    Then who could the real culprit be?
+     
+    As PₓEX100 and his friends ponder the
+    situation, they get a lead that may be
+    the key to solving the case.
+     
+    It seems the Heartless are in town with
+    the presents, and are causing quite a
+    ruckus.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    Then who could the real culprit be?
+     
+    As PₓEX100 and his friends ponder the
+    situation, they get a lead that may be
+    the key to solving the case.
+     
+    It seems the Heartless are in town with
+    the presents, and are causing quite a
+    ruckus.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    Alors qui pourrait être le véritable coupable ?
+     
+    Alors que PₓEX100 et ses amis réfléchissent à la
+    situation, ils obtiennent une piste qui pourrait être
+    la clé pour résoudre l’affaire.
+     
+    Il semblerait que les Sans-cœur soient en ville avec
+    les cadeaux, et provoquent tout un
+    chahut.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    Wer könnte dann der wahre Schuldige sein?
+     
+    Während PₓEX100 und seine Freunde darüber nachdenken
+    Situation, sie bekommen einen Hinweis, der sein könnte
+    der Schlüssel zur Lösung des Falles.
+     
+    Es scheint, dass die Herzlosen in der Stadt sind
+    die Geschenke, und sorgen für einiges
+    Aufruhr.
+
+  it: |
+    {:delayandfade 07 B4} 
+    Allora chi potrebbe essere il vero colpevole?
+     
+    Mentre PₓEX100 e i suoi amici riflettono sul
+    situazione, ottengono una pista che potrebbe essere
+    la chiave per risolvere il caso.
+     
+    Sembra che gli Heartless siano in città con loro
+    i regali, e stanno causando parecchio
+    putiferio.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    Entonces ¿quién podría ser el verdadero culpable?
+     
+    Mientras PₓEX100 y sus amigos reflexionan sobre la
+    situación, obtienen una pista que puede ser
+    la clave para resolver el caso.
+     
+    Parece que los Heartless están en la ciudad con
+    los regalos, y están causando bastante
+    alboroto.
+
+- id: 21546 #542A
+  en: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends discover the Heartless
+    aren't behind the debacle.
+     
+    They come up with a cunning plan to use
+    decoy presents as bait to lure out the real
+    culprit.
+
+  uk: |
+    {:delayandfade 07 B4} 
+    PₓEX100 and his friends discover the Heartless
+    aren't behind the debacle.
+     
+    They come up with a cunning plan to use
+    decoy presents as bait to lure out the real
+    culprit.
+
+  fr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 et ses amis découvrent les Sans-Cœur
+    ne sont pas à l'origine de la débâcle.
+     
+    Ils élaborent un plan astucieux à utiliser
+    le leurre se présente comme un appât pour attirer le vrai
+    coupable.
+
+  gr: |
+    {:delayandfade 07 B4} 
+    PₓEX100 und seine Freunde entdecken die Herzlosen
+    stecken nicht hinter dem Debakel.
+     
+    Sie entwickeln einen raffinierten Plan, den sie nutzen können
+    Lockvögel präsentieren sich als Köder, um das Echte anzulocken
+    Täter.
+
+  it: |
+    {:delayandfade 07 B4} 
+    PₓEX100 e i suoi amici scoprono gli Heartless
+    non sono dietro la debacle.
+     
+    Escogitano un piano astuto da utilizzare
+    l'esca si presenta come esca per attirare il vero
+    colpevole.
+
+  sp: |
+    {:delayandfade 07 B4} 
+    PₓEX100 y sus amigos descubren a los Heartless
+    no están detrás de la debacle.
+     
+    Se les ocurre un plan astuto para usar.
+    El señuelo se presenta como cebo para atraer lo real.
+    culpable.
+
